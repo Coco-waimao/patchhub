@@ -206,17 +206,15 @@
         }
     </style>
 
-    <!-- Product Structured Data. Quote-based, made-to-order item: no fixed price,
-         no verifiable reviews and no published return/shipping policy. Google requires
-         offers.price > 0 for merchant listings, so the Offer and AggregateRating are
-         deliberately omitted rather than filling guessed values. The canonical URL is
-         the real index.html, not the old non-existent demo URL. -->
+    <!-- Service Structured Data: B2B custom manufacturing is quote-based with no fixed SKU price.
+         Using Schema.org Service avoids GSC Product snippets / Merchant listings missing-price errors. -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Product",
-        "@id": "https://www.chinapatchfactory.com/product/Embroidered-Patches/index.html#product",
-        "name": "Custom Embroidered Patches",
+        "@type": "Service",
+        "@id": "https://www.chinapatchfactory.com/product/Embroidered-Patches/index.html#service",
+        "name": "Custom Embroidered Patch Manufacturing",
+        "serviceType": "Custom Embroidered Patches",
         "description": "Custom embroidered patches in 50%, 75% or 100% thread coverage, with merrowed or heat-cut borders. Free digital proof in 12 hours, no minimum order.",
         "url": "https://www.chinapatchfactory.com/product/Embroidered-Patches/index.html",
         "image": [
@@ -225,24 +223,17 @@
             "https://www.chinapatchfactory.com/imgs/blog/merrowed-border-patch-overlock-stitch-detail.jpg"
         ],
         "category": "Custom Patches > Embroidered Patches",
-        "material": "Polyester twill with rayon or polyester embroidery thread",
-        "brand": { "@type": "Brand", "name": "ChinaPatchFactory" },
-        "manufacturer": {
-            "@type": "Organization",
-            "name": "ChinaPatchFactory",
-            "url": "https://www.chinapatchfactory.com",
-            "areaServed": "Worldwide"
+        "brand": {
+            "@type": "Brand",
+            "name": "ChinaPatchFactory"
         },
-        "additionalProperty": [
-            { "@type": "PropertyValue", "name": "Thread coverage", "value": "50%, 75% or 100%" },
-            { "@type": "PropertyValue", "name": "Thread colours", "value": "Up to 12 per design" },
-            { "@type": "PropertyValue", "name": "Size range", "value": "0.5 to 12 inches" },
-            { "@type": "PropertyValue", "name": "Border options", "value": "Merrowed, hot cut, laser cut, embroidered, frayed" },
-            { "@type": "PropertyValue", "name": "Base fabric", "value": "Polyester twill, felt, ballistic nylon, camouflage, reflective" },
-            { "@type": "PropertyValue", "name": "Colour matching", "value": "Pantone to thread shade" },
-            { "@type": "PropertyValue", "name": "Minimum order", "value": "None" },
-            { "@type": "PropertyValue", "name": "Digital proof", "value": "Within 12 hours" }
-        ]
+        "provider": {
+            "@type": "Organization",
+            "@id": "https://www.chinapatchfactory.com/aboutus.html#organization",
+            "name": "ChinaPatchFactory",
+            "url": "https://www.chinapatchfactory.com/"
+        },
+        "areaServed": "Worldwide"
     }
     </script>
 
@@ -320,10 +311,21 @@
         "name": "Custom Embroidered Patches | Free Proof | ChinaPatchFactory",
         "description": "Custom embroidered patches in 50%, 75% or 100% thread coverage, with merrowed or heat-cut borders. Free digital proof in 12 hours, no minimum order.",
         "inLanguage": "en",
-        "isPartOf": { "@type": "WebSite", "@id": "https://www.chinapatchfactory.com/#website", "name": "ChinaPatchFactory" },
-        "about": { "@id": "https://www.chinapatchfactory.com/product/Embroidered-Patches/index.html#product" },
-        "breadcrumb": { "@id": "https://www.chinapatchfactory.com/product/Embroidered-Patches/index.html#breadcrumb" },
-        "primaryImageOfPage": { "@type": "ImageObject", "url": "https://www.chinapatchfactory.com/imgs/products/embroidered-patches.jpg" }
+        "isPartOf": {
+            "@type": "WebSite",
+            "@id": "https://www.chinapatchfactory.com/#website",
+            "name": "ChinaPatchFactory"
+        },
+        "about": {
+            "@id": "https://www.chinapatchfactory.com/product/Embroidered-Patches/index.html#service"
+        },
+        "breadcrumb": {
+            "@id": "https://www.chinapatchfactory.com/product/Embroidered-Patches/index.html#breadcrumb"
+        },
+        "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://www.chinapatchfactory.com/imgs/products/embroidered-patches.jpg"
+        }
     }
     </script>
 </head>

@@ -3,78 +3,326 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chenille Patches | Varsity Letterman Style | ChinaPatchFactory</title>
-    <meta name="description" content="Soft, textured chenille patches perfect for letterman jackets, varsity apparel, and vintage-style designs. Classic collegiate look.">
-    <meta name="keywords" content="chenille patches, varsity patches, letterman patches, chenille letters, vintage patches, collegiate patches">
+    <title>Custom Chenille Patches | Varsity | ChinaPatchFactory</title>
+    <meta name="description" content="Custom chenille patches for varsity letterman jackets, streetwear, and sports teams. Fuzzy yarn on layered felt, free 12H proof, no minimum order.">
+    <meta name="keywords" content="custom chenille patches, varsity chenille patches, letterman jacket patches, chenille letters, custom varsity letters, layered felt patches, hybrid chenille embroidery, chenille patch manufacturer">
     <meta name="author" content="ChinaPatchFactory">
     <meta name="robots" content="index, follow">
-    
+
     <!-- Open Graph -->
-    <meta property="og:title" content="Chenille Patches | Varsity Letterman Style | ChinaPatchFactory">
-    <meta property="og:description" content="Soft, textured chenille patches perfect for letterman jackets, varsity apparel, and vintage-style designs. Classic collegiate look.">
-    <meta property="og:type" content="product">
+    <meta property="og:title" content="Custom Chenille Patches | Varsity | ChinaPatchFactory">
+    <meta property="og:description" content="Custom chenille patches for varsity letterman jackets, streetwear, and sports teams. Fuzzy yarn on layered felt, free 12H proof, no minimum order.">
+    <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.chinapatchfactory.com/product/Chenille-Patches/index.html">
-    <meta property="og:image" content="../../imgs/products/chenille-patches.jpg">
-    
+    <meta property="og:image" content="https://www.chinapatchfactory.com/imgs/products/chenille-patches.jpg">
+
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Chenille Patches | Varsity Letterman Style | ChinaPatchFactory">
-    <meta name="twitter:description" content="Soft, textured chenille patches perfect for letterman jackets, varsity apparel, and vintage-style designs. Classic collegiate look.">
-    
+    <meta name="twitter:title" content="Custom Chenille Patches | Varsity | ChinaPatchFactory">
+    <meta name="twitter:description" content="Custom chenille patches for varsity letterman jackets, streetwear, and sports teams. Fuzzy yarn on layered felt, free 12H proof, no minimum order.">
+
     <!-- Canonical URL -->
     <link rel="canonical" href="https://www.chinapatchfactory.com/product/Chenille-Patches/index.html">
-    
+
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="../../favicon.ico">
-    
+
     <!-- Styles -->
     <link rel="stylesheet" href="../../css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Structured Data -->
-        <!-- Product Structured Data. Quote-based, made-to-order items: no fixed price,
-         no verifiable reviews and no published return/shipping policy. Google requires
-         offers.price > 0 for merchant listings, so the Offer and AggregateRating are
-         deliberately omitted rather than filling guessed values. -->
+
+    <!-- Page-specific styles. The page frame reuses global components (hero, section-header,
+         why-us-card, about-stats, process-steps, cta-section). Only lp-* extras live here. -->
+    <style>
+        .lp-wrap { max-width: 1180px; margin: 0 auto; padding: 0 1.5rem; }
+        .lp-section { padding: 5rem 0; }
+        .lp-section--alt { background-color: var(--bg-light); }
+        .lp-section .section-header { margin-bottom: 3rem; }
+        .lp-body p { line-height: 1.75; }
+        .lp-body a:not(.btn) { color: var(--primary-color); text-decoration: underline; text-underline-offset: 3px; }
+        .lp-body a:not(.btn):hover { color: var(--primary-dark); }
+        .lp-lead { font-size: 1.1rem; color: var(--text-light); max-width: 820px; margin: 0 auto 1.25rem; }
+        .lp-section .section-header p { max-width: 820px; margin-left: auto; margin-right: auto; }
+        .lp-eyebrow { display: inline-block; font-size: .8rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--primary-color); margin-bottom: 1rem; }
+        .lp-eyebrow--light { color: rgba(255,255,255,.85); }
+        .lp-grid { display: grid; gap: 1.75rem; }
+        .lp-grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .lp-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        .lp-grid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        .lp-card { background: #fff; padding: 2rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); transition: var(--transition); }
+        .lp-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+        .lp-card h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: .75rem; }
+        .lp-card p { color: var(--text-light); margin-bottom: 0; }
+        .lp-card ul { margin-top: .9rem; }
+        .lp-card li { position: relative; padding-left: 1.3rem; margin-bottom: .45rem; color: var(--text-light); font-size: .94rem; }
+        .lp-card li::before { content: '✓'; position: absolute; left: 0; color: var(--accent-color); font-weight: 700; }
+        .lp-card-icon { width: 60px; height: 60px; background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; }
+        .lp-card-icon i { font-size: 1.5rem; color: #fff; }
+        .lp-tag { display: inline-block; font-size: .75rem; font-weight: 800; padding: .3rem .75rem; border-radius: 999px; background: #eff6ff; color: var(--primary-color); margin-bottom: .9rem; text-transform: uppercase; letter-spacing: .04em; }
+        .lp-tag--amber { background: #fef3c7; color: #b45309; }
+        .lp-center { text-align: center; }
+        .lp-cta-row { margin-top: 2.25rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem; }
+        .lp-cta-note { font-size: .9rem; color: var(--text-muted); }
+        .lp-body .lp-cta-row .btn { text-decoration: none; }
+
+        /* Hero proof badge, same floating-badge base as the homepage price badge */
+        .lp-proof-badge { bottom: -18px; left: -22px; text-align: center; padding: .9rem 1.35rem; }
+        .lp-badge-big { display: block; font-size: 1.9rem; font-weight: 800; color: var(--primary-color); line-height: 1; }
+        .lp-badge-small { display: block; font-size: .78rem; color: var(--text-light); text-transform: uppercase; letter-spacing: .05em; margin-top: .25rem; }
+
+        /* Stats band */
+        .lp-stats .stats-grid { gap: 1.5rem; }
+        .lp-stats .stat-number { font-size: 2.8rem; }
+        .lp-stats .stat-label { font-size: 1rem; opacity: .92; }
+
+        /* Spec builder */
+        .lp-builder { background: linear-gradient(135deg, #eff6ff 0%, #e0e7ff 100%); border-top: 1px solid #dbeafe; border-bottom: 1px solid #dbeafe; }
+        .lp-builder-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+        .lp-builder-panel { background: #fff; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); padding: 2rem; }
+        .lp-builder-panel h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: 1.25rem; }
+        .lp-field { margin-bottom: 1.15rem; }
+        .lp-field label { display: block; font-size: .88rem; font-weight: 700; color: var(--text-dark); margin-bottom: .4rem; }
+        .lp-field select { width: 100%; padding: .7rem .8rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-light); color: var(--text-dark); font-size: .95rem; font-family: inherit; }
+        .lp-field select:focus { outline: 2px solid var(--primary-color); outline-offset: 1px; }
+        .lp-seg { display: flex; gap: .5rem; flex-wrap: wrap; }
+        .lp-seg button { flex: 1 1 90px; padding: .6rem .5rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: #fff; color: var(--text-light); font-size: .9rem; font-weight: 600; font-family: inherit; cursor: pointer; }
+        .lp-seg button.is-active { background: var(--primary-color); border-color: var(--primary-color); color: #fff; }
+        .lp-spec-out { background: var(--bg-light); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1rem 1.1rem; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .84rem; line-height: 1.7; color: var(--text-dark); white-space: pre-wrap; margin: 0 0 1.1rem; }
+        .lp-index { display: flex; align-items: center; justify-content: space-between; gap: 1rem; background: #eff6ff; border-radius: var(--radius-md); padding: .9rem 1.1rem; margin-bottom: .9rem; }
+        .lp-index span { font-size: .9rem; font-weight: 700; color: var(--text-dark); }
+        .lp-index strong { font-size: 1.65rem; font-weight: 800; color: var(--primary-color); }
+        .lp-index-note { font-size: .84rem; color: var(--text-muted); margin: 0 0 1rem; }
+        .lp-advice { background: #fef3c7; border-left: 4px solid var(--secondary-color); border-radius: var(--radius-md); padding: 1rem 1.15rem; margin-bottom: 1.25rem; }
+        .lp-advice h4 { font-size: .9rem; font-weight: 800; color: #b45309; margin-bottom: .35rem; }
+        .lp-advice p { font-size: .88rem; color: var(--text-dark); margin: 0; }
+        .lp-builder-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+        .lp-builder .btn { text-decoration: none; }
+
+        /* Gallery */
+        .lp-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+        .lp-gallery .product-card { border-radius: var(--radius-lg); }
+        .lp-gallery .product-image { height: 220px; }
+        .lp-gallery .product-info { padding: 1.1rem 1.25rem; }
+        .lp-gallery .product-info h3 { font-size: 1rem; margin-bottom: .35rem; }
+        .lp-gallery .product-info p { font-size: .88rem; color: var(--text-light); margin: 0; }
+
+        /* Tables */
+        .lp-table-wrap { overflow-x: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); background: #fff; }
+        .lp-table { width: 100%; border-collapse: collapse; min-width: 680px; font-size: .93rem; }
+        .lp-table th, .lp-table td { padding: .95rem 1.1rem; text-align: left; border-bottom: 1px solid var(--border-color); vertical-align: top; line-height: 1.65; }
+        .lp-table thead th { background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%); color: #fff; font-weight: 700; font-size: .84rem; text-transform: uppercase; letter-spacing: .04em; }
+        .lp-table tbody tr:hover { background: #f8fbff; }
+        .lp-table tbody tr:last-child td { border-bottom: 0; }
+        .lp-table td:first-child { font-weight: 700; color: var(--text-dark); }
+        .lp-table td { color: var(--text-light); }
+
+        /* Glossary */
+        .lp-glossary { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+        .lp-glossary-item { background: #fff; border-radius: var(--radius-lg); padding: 1.5rem 1.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid var(--primary-color); }
+        .lp-glossary-item dt { font-size: 1.03rem; font-weight: 800; color: var(--text-dark); margin-bottom: .45rem; }
+        .lp-glossary-item dd { font-size: .92rem; color: var(--text-light); line-height: 1.7; margin: 0; }
+
+        /* Size visual */
+        .lp-size-visual { background: #fff; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); padding: 1.75rem; margin-bottom: 2rem; }
+        .lp-size-visual svg { width: 100%; height: auto; display: block; }
+        .lp-size-figcaption { font-size: .85rem; color: var(--text-muted); text-align: center; margin-top: .75rem; }
+        .lp-size-cards .size-card { box-shadow: var(--shadow-md); }
+
+        /* Installation / care */
+        .lp-params { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin-bottom: 1.75rem; }
+        .lp-param { background: #fff; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); padding: 1.5rem; text-align: center; }
+        .lp-param .lp-param-value { display: block; font-size: 1.75rem; font-weight: 800; color: var(--primary-color); margin-bottom: .3rem; }
+        .lp-param .lp-param-label { font-size: .83rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--text-light); }
+
+        /* Checklist */
+        .lp-checklist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+        .lp-check { display: flex; gap: 1rem; background: #fff; border-radius: var(--radius-md); padding: 1.15rem 1.35rem; box-shadow: var(--shadow-sm); }
+        .lp-check i { color: var(--accent-color); font-size: 1.1rem; margin-top: .15rem; flex-shrink: 0; }
+        .lp-check strong { display: block; font-size: .96rem; color: var(--text-dark); margin-bottom: .2rem; }
+        .lp-check span { font-size: .88rem; color: var(--text-light); line-height: 1.6; }
+
+        /* Compliance */
+        .lp-compliance { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+        .lp-compliance .why-us-card { text-align: left; padding: 2rem; }
+        .lp-compliance .why-us-icon { margin: 0 0 1.25rem; width: 64px; height: 64px; }
+        .lp-compliance .why-us-icon i { font-size: 1.6rem; }
+
+        /* Ordering process: keep all four steps on one row */
+        .lp-process .process-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.75rem; align-items: start; }
+        .lp-process .process-step { max-width: none; }
+        .lp-process .process-arrow { display: none; }
+
+        /* Timeline */
+        .lp-timeline { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; position: relative; }
+        .lp-tl { background: #fff; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); padding: 1.5rem; border-top: 4px solid var(--primary-color); }
+        .lp-tl-time { font-size: .78rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--primary-color); margin-bottom: .6rem; }
+        .lp-tl h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: .5rem; }
+        .lp-tl p { font-size: .88rem; color: var(--text-light); margin: 0; line-height: 1.65; }
+
+        /* Use cases */
+        .lp-usecase { padding: 0; overflow: hidden; }
+        .lp-usecase img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+        .lp-usecase-body { padding: 1.35rem 1.5rem 1.5rem; }
+        .lp-usecase h3 { font-size: 1.08rem; }
+        .lp-usecase-link { display: inline-block; margin-top: 1rem; font-size: .88rem; font-weight: 800; }
+
+        /* FAQ */
+        .lp-faq-group { max-width: 860px; margin: 0 auto 1.75rem; }
+        .lp-faq-group h3 { font-size: .88rem; text-transform: uppercase; letter-spacing: .1em; color: var(--primary-color); margin-bottom: .85rem; }
+        .lp-faq details { background: #fff; border-radius: var(--radius-md); box-shadow: var(--shadow-sm); margin-bottom: .65rem; overflow: hidden; }
+        .lp-faq summary { cursor: pointer; padding: 1.05rem 1.3rem; font-weight: 700; font-size: .98rem; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+        .lp-faq summary::-webkit-details-marker { display: none; }
+        .lp-faq summary::after { content: "\f067"; font-family: "Font Awesome 6 Free"; font-weight: 900; font-size: .8rem; color: var(--primary-color); flex-shrink: 0; }
+        .lp-faq details[open] summary::after { content: "\f068"; }
+        .lp-faq details[open] summary { border-bottom: 1px solid var(--border-color); }
+        .lp-faq details p { padding: 1.05rem 1.3rem 1.15rem; margin: 0; font-size: .94rem; color: var(--text-light); }
+
+        /* Related */
+        .lp-related { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
+        .lp-related a { display: block; background: #fff; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-sm); text-decoration: none !important; transition: var(--transition); }
+        .lp-related a:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+        .lp-related img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+        .lp-related span { display: block; padding: .9rem 1.1rem; font-weight: 700; font-size: .93rem; color: var(--text-dark); }
+
+        @media (max-width: 980px) {
+            .lp-builder-grid, .lp-grid--4, .lp-gallery, .lp-timeline, .lp-related, .lp-process .process-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .lp-grid--3, .lp-compliance, .lp-params { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .lp-proof-badge { left: 0; }
+        }
+        .lp-table-hint { display: none; font-size: .8rem; color: var(--text-muted); margin-bottom: .6rem; }
+        @media (max-width: 640px) {
+            .lp-section { padding: 3.25rem 0; }
+            .lp-builder-grid, .lp-grid--2, .lp-grid--3, .lp-grid--4, .lp-gallery, .lp-glossary, .lp-checklist, .lp-params, .lp-compliance, .lp-timeline, .lp-related, .lp-size-cards.size-cards, .lp-process .process-steps { grid-template-columns: 1fr; }
+            .lp-stats .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .lp-table-hint { display: block; }
+            .hero-content { gap: 2rem; }
+            .header-content { gap: .5rem; }
+            .logo-text { font-size: 1.1rem; }
+            .header-actions { gap: .5rem; flex-shrink: 0; }
+            .header-actions .btn { padding: .5rem .7rem; font-size: .78rem; }
+        }
+    </style>
+
+    <!-- Service Structured Data: B2B custom manufacturing is quote-based with no fixed SKU price.
+         Using Schema.org Service avoids GSC Product snippets / Merchant listings missing-price errors. -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Product",
-        "name": "Chenille Patches",
-        "image": "../../imgs/products/chenille-patches.jpg",
-        "description": "Soft, textured chenille patches perfect for letterman jackets, varsity apparel, and vintage-style designs. Classic collegiate look.",
+        "@type": "Service",
+        "@id": "https://www.chinapatchfactory.com/product/Chenille-Patches/index.html#service",
+        "name": "Custom Chenille Patch Manufacturing",
+        "serviceType": "Custom Chenille Patches",
+        "description": "Custom chenille patches for varsity letterman jackets, streetwear, and sports teams. Fuzzy yarn on layered felt, free 12H proof, no minimum order.",
+        "url": "https://www.chinapatchfactory.com/product/Chenille-Patches/index.html",
+        "image": [
+            "https://www.chinapatchfactory.com/imgs/products/chenille-patches.jpg",
+            "https://www.chinapatchfactory.com/imgs/blog/close-up-chenille-patch-texture-fuzzy-yarn-stitched-details--ea1a0846.jpg",
+            "https://www.chinapatchfactory.com/imgs/blog/varsity-jacket-chenille-letter-patches-classic-collegiate-st-f8e9b9dd.jpg"
+        ],
+        "category": "Custom Patches > Chenille Patches",
         "brand": {
             "@type": "Brand",
             "name": "ChinaPatchFactory"
-        }
+        },
+        "provider": {
+            "@type": "Organization",
+            "@id": "https://www.chinapatchfactory.com/aboutus.html#organization",
+            "name": "ChinaPatchFactory",
+            "url": "https://www.chinapatchfactory.com/"
+        },
+        "areaServed": "Worldwide"
     }
     </script>
-    
-    <!-- Breadcrumb Structured Data -->
+
+    <!-- FAQPage: questions and answers match the visible FAQ below -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "What are custom chenille patches and how are they made?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Custom chenille patches are plush, loop-pile emblems tufted from heavy acrylic or wool-blend yarn onto a felt base using specialized chenille embroidery machines. The machine forms dense moss-stitch loops that create the signature fuzzy varsity texture, while chain stitches lock down interior outlines and layered felt borders frame the finished shape." }
+            },
+            {
+                "@type": "Question",
+                "name": "What is the difference between pure chenille and hybrid chenille patches?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Pure chenille uses moss-stitch yarn across the entire face and works best for bold varsity letters, numbers, and simple silhouettes. Hybrid chenille combines plush yarn fields with flat satin or tatami embroidery on the same multi-head machine, allowing crisp small text, mascot facial features, graduation years, and sharp outlines that fuzzy yarn alone cannot hold." }
+            },
+            {
+                "@type": "Question",
+                "name": "How many felt layers should I choose for a varsity letterman jacket?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Double-layered felt is the classic high school and collegiate standard: a top felt sheet carries the chenille yarn while a contrasting second felt layer creates a clean stepped border around the letter. Triple-layered felt adds a second contrasting halo for bold championship jackets and heavyweight streetwear, while single felt keeps weight down for caps and lighter hoodies." }
+            },
+            {
+                "@type": "Question",
+                "name": "Can small text or detailed logos be stitched in chenille?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Chenille yarn is much thicker than standard embroidery thread, so moss-stitch strokes need to be at least 4 mm to 5 mm wide to stay legible. Whenever your artwork includes small school names, thin lines, or intricate mascot eyes, we automatically map those zones to flat embroidery or tight chain-stitch accents on your free 12-hour digital proof." }
+            },
+            {
+                "@type": "Question",
+                "name": "Which backing is best for wool letterman jackets versus hoodies?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Sew-on plain felt backing is strongly recommended for traditional Melton wool varsity jackets, leather sleeves, and heavy outerwear because heat-seal adhesives cannot bond reliably to thick wool or leather. Heavy-duty iron-on backing works well on cotton hoodies, denim, and canvas totes, though tack-stitching the corners adds permanent security on large patches over 5 inches." }
+            },
+            {
+                "@type": "Question",
+                "name": "How should garments with chenille patches be washed and cared for?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Spot-cleaning with cold water and mild detergent or professional dry cleaning is safest for wool letterman jackets. For cotton hoodies and sweatshirts with sewn chenille patches, turn the garment inside out, wash on a gentle cold cycle, and air dry flat to prevent yarn pilling, felt shrinkage, or flattening of the plush moss pile." }
+            },
+            {
+                "@type": "Question",
+                "name": "Is there a minimum order quantity for custom chenille patches?",
+                "acceptedAnswer": { "@type": "Answer", "text": "No. We have zero minimum order quantity, so you can order a single varsity letter or prototype sample before committing to a full team or retail drop. You receive a free digital proof within 12 hours of submitting your artwork, with unlimited revisions before we digitize the chenille file." }
+            },
+            {
+                "@type": "Question",
+                "name": "What drives wholesale pricing on custom chenille patches?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Unit cost is governed by patch dimensions, felt layer count, pure versus hybrid embroidery stitch density, specialty yarns such as wool blend or metallic lurex, backing selection, and order volume. Larger batches amortize machine setup and laser felt-cutting time across more units, lowering the per-piece price significantly at 100 and 500 pieces." }
+            }
+        ]
+    }
+    </script>
+
+    <!-- BreadcrumbList -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
+        "@id": "https://www.chinapatchfactory.com/product/Chenille-Patches/index.html#breadcrumb",
         "itemListElement": [
-            {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://www.chinapatchfactory.com"
-            },
-            {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Products",
-                "item": "https://www.chinapatchfactory.com/product.html"
-            },
-            {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "Chenille Patches",
-                "item": "https://www.chinapatchfactory.com/product/Chenille-Patches/index.html"
-            }
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.chinapatchfactory.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.chinapatchfactory.com/product.html" },
+            { "@type": "ListItem", "position": 3, "name": "Custom Chenille Patches", "item": "https://www.chinapatchfactory.com/product/Chenille-Patches/index.html" }
         ]
+    }
+    </script>
+
+    <!-- WebPage -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://www.chinapatchfactory.com/product/Chenille-Patches/index.html#webpage",
+        "url": "https://www.chinapatchfactory.com/product/Chenille-Patches/index.html",
+        "name": "Custom Chenille Patches | Varsity | ChinaPatchFactory",
+        "description": "Custom chenille patches for varsity letterman jackets, streetwear, and sports teams. Fuzzy yarn on layered felt, free 12H proof, no minimum order.",
+        "inLanguage": "en",
+        "isPartOf": {
+            "@type": "WebSite",
+            "@id": "https://www.chinapatchfactory.com/#website",
+            "name": "ChinaPatchFactory"
+        },
+        "about": {
+            "@id": "https://www.chinapatchfactory.com/product/Chenille-Patches/index.html#service"
+        },
+        "breadcrumb": {
+            "@id": "https://www.chinapatchfactory.com/product/Chenille-Patches/index.html#breadcrumb"
+        },
+        "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://www.chinapatchfactory.com/imgs/products/chenille-patches.jpg"
+        }
     }
     </script>
 </head>
@@ -116,7 +364,7 @@
                     </ul>
                 </nav>
                 <div class="header-actions">
-                    <a href="../../index.html#quote" class="btn btn-primary">Get Free Quote</a>
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Get Free Quote</a>
                     <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
                         <span></span>
                         <span></span>
@@ -136,360 +384,747 @@
                     <li class="separator"><i class="fas fa-chevron-right"></i></li>
                     <li><a href="../../product.html">Products</a></li>
                     <li class="separator"><i class="fas fa-chevron-right"></i></li>
-                    <li aria-current="page">Chenille Patches</li>
+                    <li aria-current="page">Custom Chenille Patches</li>
                 </ol>
             </nav>
         </div>
     </div>
 
-    <!-- Product Detail Section -->
-    <section class="product-detail">
-        <div class="container">
-            <div class="product-detail-grid">
-                <!-- Product Images -->
-                <div class="product-images">
-                    <div class="main-image">
-                        <img src="../../imgs/products/chenille-patches.jpg" alt="Chenille Patches" id="mainImage">
-                    </div>
-                    <div class="thumbnail-gallery">
-                        <div class="thumbnail active" data-image="../../imgs/products/chenille-patches.jpg">
-                            <img src="../../imgs/products/chenille-patches.jpg" alt="Chenille Patches 1">
-                        </div>
-                        <!--
-                        <div class="thumbnail" data-image="../../imgs/products/embroidered-patches.jpg">
-                        <img src="../../imgs/products/embroidered-patches.jpg" alt="Chenille Patches 2">
-                        </div>
-                        -->
-                        <!--
-                        <div class="thumbnail" data-image="../../imgs/products/woven-patches.jpg">
-                        <img src="../../imgs/products/woven-patches.jpg" alt="Chenille Patches 3">
-                        </div>
-                        -->
-                        <!--
-                        <div class="thumbnail" data-image="../../imgs/products/leather-patches.jpg">
-                        <img src="../../imgs/products/leather-patches.jpg" alt="Chenille Patches 4">
-                        </div>
-                        -->
-                    </div>
-                </div>
+    <main id="main-content" class="lp-body">
 
-                <!-- Product Info -->
-                <div class="product-info-detail">
-                    <div class="product-header">
-                        <span class="product-category-tag">Specialty</span>
+        <!-- 1. Hero -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>Custom Chenille Patches<br> <span class="highlight">Varsity &amp; Streetwear</span></h1>
+                        <p class="hero-subtitle">Plush moss-stitch yarn tufted onto multi-layer felt for authentic letterman jackets, athletic programs, and heavyweight streetwear collections. Sharp chain-stitch borders, optional flat embroidery inserts, and factory-direct pricing.</p>
+                        <div class="hero-features">
+                            <div class="feature-item"><i class="fas fa-layer-group"></i><span>2–3 Layer Felt</span></div>
+                            <div class="feature-item"><i class="fas fa-tshirt"></i><span>Moss &amp; Chain Stitch</span></div>
+                            <div class="feature-item"><i class="fas fa-boxes"></i><span>No Minimum Qty</span></div>
+                        </div>
+                        <div class="hero-cta">
+                            <a href="../../index.html#quote" class="btn btn-primary btn-large" data-seo="cta">Get Free Quote <i class="fas fa-arrow-right"></i></a>
+                            <a href="#spec-builder" class="btn btn-secondary btn-large" data-seo="cta">Build Your Patch Spec</a>
+                        </div>
+                        <div class="trust-badges">
+                            <div class="badge"><i class="fas fa-bolt"></i><span>12H Free Proof</span></div>
+                            <div class="badge"><i class="fas fa-industry"></i><span>Factory Direct</span></div>
+                            <div class="badge"><i class="fas fa-shield-alt"></i><span>Quality Guarantee</span></div>
+                        </div>
                     </div>
-                    
-                    <h1>Chenille Patches</h1>
-                    
-                    <p class="product-short-desc">Soft, textured chenille patches perfect for letterman jackets, varsity apparel, and vintage-style designs. Classic collegiate look with retro appeal.</p>
-                    
-                    <div class="product-actions">
-                        <a href="../../index.html#quote" class="btn btn-primary btn-large">
-                            <i class="fas fa-calculator"></i> Get Custom Quote
-                        </a>
-                        <a href="../../index.html#quote" class="btn btn-outline btn-large">
-                            <i class="fas fa-paper-plane"></i> Request Free Sample
-                        </a>
-                    </div>
-
-                    <div class="product-benefits">
-                        <div class="benefit-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>No minimum order quantity</span>
-                        </div>
-                        <div class="benefit-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Free digital proof in 12 hours</span>
-                        </div>
-                        <div class="benefit-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Factory direct wholesale prices</span>
-                        </div>
-                        <div class="benefit-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Worldwide shipping via DHL/FedEx</span>
+                    <div class="hero-image">
+                        <div class="hero-image-wrapper">
+                            <img src="../../imgs/products/chenille-patches.jpg" alt="Custom chenille patches showing plush tufted varsity yarn on layered felt backing" fetchpriority="high">
+                            <div class="floating-badge lp-proof-badge">
+                                <span class="lp-badge-big">12H</span>
+                                <span class="lp-badge-small">Free digital proof</span>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Product Tabs -->
-    <section class="product-tabs-section">
-        <div class="container">
-            <div class="product-tabs">
-                <div class="tab-nav">
-                    <button class="tab-nav-btn active" data-tab="overview">Overview</button>
-                    <button class="tab-nav-btn" data-tab="specifications">Specifications</button>
-                    <button class="tab-nav-btn" data-tab="reviews">Reviews &amp; Samples</button>
-                    <button class="tab-nav-btn" data-tab="faq">FAQ</button>
+        <!-- 2. Service stats band -->
+        <section class="about-stats lp-stats" aria-label="Service commitments">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item"><span class="stat-number">12H</span><span class="stat-label">Free Digital Proof</span></div>
+                    <div class="stat-item"><span class="stat-number">0</span><span class="stat-label">Minimum Order Qty</span></div>
+                    <div class="stat-item"><span class="stat-number">2–3</span><span class="stat-label">Felt Backing Layers</span></div>
+                    <div class="stat-item"><span class="stat-number">100%</span><span class="stat-label">Factory Direct</span></div>
                 </div>
+            </div>
+        </section>
 
-                <div class="tab-content">
-                    <!-- Overview Tab -->
-                    <div class="tab-panel active" id="overview">
-                        <div class="overview-grid">
-                            <div class="overview-content">
-                                <h2>About Chenille Patches</h2>
-                                <p>Chenille Patches offer a unique and distinctive solution for your custom patch needs. With soft textured feel and exceptional quality, these patches are perfect for applications that demand something beyond the ordinary.</p>
-                                
-                                <p>At ChinaPatchFactory, we specialize in creating chenille patches with attention to detail and quality craftsmanship. Whether you're looking for varsity letterman or schools & universities, our chenille patches deliver outstanding results. Learn more about chenille fabric on <a href='https://en.wikipedia.org/wiki/Chenille_fabric' target='_blank' rel='noopener noreferrer'>Wikipedia</a>.</p>
-                                
-                                <h3>Key Features</h3>
-                                <ul class="feature-list">
-                                    <li><i class="fas fa-check"></i> <strong>Soft Textured Feel:</strong> Plush chenille yarn creates fuzzy, tactile surface</li>
-                                    <li><i class="fas fa-check"></i> <strong>Vintage Aesthetic:</strong> Classic varsity and retro styling</li>
-                                    <li><i class="fas fa-check"></i> <strong>Bold Letters:</strong> Perfect for large initials and varsity letters</li>
-                                    <li><i class="fas fa-check"></i> <strong>Two-Tone Design:</strong> Chenille with embroidered outline for definition</li>
-                                    <li><i class="fas fa-check"></i> <strong>Nostalgic Appeal:</strong> Evokes classic American collegiate tradition</li>
-                                    
-                                </ul>
-
-                                <h3>Best Uses</h3>
-                                <div class="use-cases">
-                                    <div class="use-case">
-                                        <i class="fas fa-graduation-cap"></i>
-                                        <span>Varsity Letterman</span>
-                                    </div>
-                                    <div class="use-case">
-                                        <i class="fas fa-university"></i>
-                                        <span>Schools & Universities</span>
-                                    </div>
-                                    <div class="use-case">
-                                        <i class="fas fa-futbol"></i>
-                                        <span>Sports Teams</span>
-                                    </div>
-                                    <div class="use-case">
-                                        <i class="fas fa-music"></i>
-                                        <span>Marching Bands</span>
-                                    </div>
-                                    <div class="use-case">
-                                        <i class="fas fa-clock"></i>
-                                        <span>Vintage & Retro</span>
-                                    </div>
-                                    <div class="use-case">
-                                        <i class="fas fa-hat-cowboy"></i>
-                                        <span>Jackets & Apparel</span>
-                                    </div>
-                                    
-                                </div>
-                            </div>
-                            <div class="overview-image">
-                                <img src="../../imgs/products/chenille-patches.jpg" alt="Chenille Patches Detail">
-                            </div>
-                        </div>
+        <!-- 3. Why Custom Chenille Patches -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Collegiate Craft, Modern Scale</span>
+                    <h2>Why Brands and Schools Choose Custom Chenille Patches</h2>
+                    <p>Unlike flat thread embroidery, <a href="https://en.wikipedia.org/wiki/Chenille_fabric" target="_blank" rel="noopener">chenille</a> patches are built from thick, continuous yarn loops pulled through a dense felt substrate. The result is an unmistakable high-loft carpet texture that carries across a stadium or a retail rack.</p>
+                </div>
+                <div class="lp-grid lp-grid--4">
+                    <div class="why-us-card">
+                        <div class="why-us-icon"><i class="fas fa-feather-alt"></i></div>
+                        <h3>Plush moss-stitch loft</h3>
+                        <p>Heavy acrylic or wool-blend yarn is looped densely across the face at 3 mm to 4 mm pile height, giving varsity letters and mascots tactile volume that standard thread cannot imitate.</p>
                     </div>
-
-                    <!-- Specifications Tab -->
-                    <div class="tab-panel" id="specifications">
-                        <h2>Technical Specifications</h2>
-                        <div class="specs-grid">
-                            <div class="spec-card">
-                                <h3>Materials</h3>
-                                <table class="spec-table">
-                                    <tr>
-                                        <td>Chenille Yarn</td>
-                                        <td>100% polyester or acrylic</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Base Fabric</td>
-                                        <td>Felt or twill backing</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Outline Thread</td>
-                                        <td>Polyester embroidery thread</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Yarn Height</td>
-                                        <td>Standard 3mm pile</td>
-                                    </tr>
-                                    
-                                </table>
-                            </div>
-                            <div class="spec-card">
-                                <h3>Size & Dimensions</h3>
-                                <table class="spec-table">
-                                    <tr>
-                                        <td>Minimum Size</td>
-                                        <td>2" x 2"</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Maximum Size</td>
-                                        <td>18" x 18"</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Standard Letters</td>
-                                        <td>4", 6", 8", 10"</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Custom Shapes</td>
-                                        <td>Available upon request</td>
-                                    </tr>
-                                    
-                                </table>
-                            </div>
-                            <div class="spec-card">
-                                <h3>Design Options</h3>
-                                <table class="spec-table">
-                                    <tr>
-                                        <td>Full Chenille</td>
-                                        <td>Entire design in chenille</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Chenille + Embroidery</td>
-                                        <td>Chenille fill with embroidered outline</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Multiple Colors</td>
-                                        <td>Chenille in multiple colors</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Appliqué</td>
-                                        <td>Layered fabric elements</td>
-                                    </tr>
-                                    
-                                </table>
-                            </div>
-                            <div class="spec-card">
-                                <h3>Border Options</h3>
-                                <table class="spec-table">
-                                    <tr>
-                                        <td>Satin Stitch</td>
-                                        <td>Classic embroidered border</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Chain Stitch</td>
-                                        <td>Decorative vintage border</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Blanket Stitch</td>
-                                        <td>Traditional edge finish</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Felt Edge</td>
-                                        <td>Raw felt edge option</td>
-                                    </tr>
-                                    
-                                </table>
-                            </div>
-                            
-                        </div>
+                    <div class="why-us-card">
+                        <div class="why-us-icon"><i class="fas fa-layer-group"></i></div>
+                        <h3>Layered felt structure</h3>
+                        <p>Stacked wool or polyester felt sheets create crisp stepped colour halos around the yarn. Laser-cut felt edges stay clean without requiring a bulky merrow border.</p>
                     </div>
-
-                    <!-- Reviews panel: no unverifiable ratings or testimonials are published. -->
-                    <div class="tab-panel" id="reviews">
-                        <h2>Reviews &amp; Samples</h2>
-                        <p style="margin-bottom:1rem;">We do not publish star ratings or customer testimonials until we have verifiable, consented feedback behind them. Instead of a number we cannot substantiate, here is what we can put in your hands before you commit: a free digital proof within 12 hours, a physical pre-production sample on request, and a written spec sheet for your exact size, colours and backing.</p>
-                        <p>Every patch is made to order against an approved proof, so the run you receive matches the sample you signed off. Ask for a sample or a reference job in your quote request.</p>
-                        <a href="../../index.html#quote" class="btn btn-primary">Request a Sample &amp; Quote</a>
+                    <div class="why-us-card">
+                        <div class="why-us-icon"><i class="fas fa-draw-polygon"></i></div>
+                        <h3>Chain-stitch precision</h3>
+                        <p>Tight looped chain stitches outline the moss-stitch zones, anchor contrasting felt layers together, and add crisp cursive scripts or sports accents around the perimeter.</p>
                     </div>
-
-                    <!-- FAQ Tab -->
-                    <div class="tab-panel" id="faq">
-                        <h2>Frequently Asked Questions</h2>
-                        <div class="faq-list">
-                            <div class="faq-item">
-                                <button class="faq-question">
-                                    <span>What is chenille?</span>
-                                    <i class="fas fa-chevron-down"></i>
-                                </button>
-                                <div class="faq-answer">
-                                    <p>Chenille is a type of yarn with a fuzzy, caterpillar-like texture. When used in patches, it creates a soft, plush, three-dimensional appearance. Chenille patches have been a classic for varsity letterman jackets since the early 1900s, giving them that iconic vintage look.</p>
-                                </div>
-                            </div>
-                            <div class="faq-item">
-                                <button class="faq-question">
-                                    <span>How are chenille patches made?</span>
-                                    <i class="fas fa-chevron-down"></i>
-                                </button>
-                                <div class="faq-answer">
-                                    <p>Chenille patches are made by stitching loops of chenille yarn through a fabric base (usually felt or twill). The loops are then cut to create the fuzzy texture. Most chenille patches also have an embroidered outline around the chenille elements to give them definition and prevent fraying.</p>
-                                </div>
-                            </div>
-                            <div class="faq-item">
-                                <button class="faq-question">
-                                    <span>Can chenille patches be washed?</span>
-                                    <i class="fas fa-chevron-down"></i>
-                                </button>
-                                <div class="faq-answer">
-                                    <p>Yes, but they require special care. We recommend hand washing or using the gentle cycle, and air drying. Never put chenille patches in a dryer - the heat can damage the yarn and cause shrinkage. With proper care, chenille patches will last for many years.</p>
-                                </div>
-                            </div>
-                            <div class="faq-item">
-                                <button class="faq-question">
-                                    <span>What sizes do chenille letters come in?</span>
-                                    <i class="fas fa-chevron-down"></i>
-                                </button>
-                                <div class="faq-answer">
-                                    <p>Chenille letters are typically made in larger sizes due to the nature of the material. The most common sizes are 4", 6", 8", and 10" for varsity letters. We can make custom sizes as well, but we generally recommend nothing smaller than 2" for chenille to show off the texture properly.</p>
-                                </div>
-                            </div>
-                            
-                        </div>
+                    <div class="why-us-card">
+                        <div class="why-us-icon"><i class="fas fa-award"></i></div>
+                        <h3>Heritage meets streetwear</h3>
+                        <p>Originally engineered for American collegiate letterman jackets, custom chenille patches now anchor heavyweight hoodies, bomber backs, luxury knits, and limited-edition merch drops.</p>
                     </div>
                 </div>
+                <p class="lp-lead lp-center" style="margin-top:2rem;">Want to see how schools and apparel labels pair chenille letters, sleeve numbers, and mascot crests across a full jacket layout? Read our <a href="../../blog/chenille-patches-varsity-style.html">varsity chenille patches style guide</a> before finalizing your artwork.</p>
+            </div>
+        </section>
+
+        <!-- 4. Interactive Chenille Patch Spec Builder -->
+        <section class="lp-section lp-builder" id="spec-builder">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Interactive Tool</span>
+                    <h2>Chenille Patch Spec Builder</h2>
+                    <p>Felt layering, hybrid embroidery inserts, and oversized back mascots change production cost dramatically. Configure your build below to generate a factory-ready specification, a relative cost index, and candid production notes.</p>
+                </div>
+                <div class="lp-builder-grid">
+                    <div class="lp-builder-panel">
+                        <h3><i class="fas fa-sliders-h" style="color:var(--primary-color);margin-right:.5rem;"></i> Configure your chenille build</h3>
+                        <div class="lp-field">
+                            <label for="lpSize">Patch size (longest side)</label>
+                            <select id="lpSize">
+                                <option value="2">2 inches — sleeve year, mini icon or cap front</option>
+                                <option value="3">3 inches — sleeve number or small chest crest</option>
+                                <option value="4.5" selected>4.5 inches — classic chest varsity letter</option>
+                                <option value="6">6 inches — large varsity letter or chest mascot</option>
+                                <option value="8">8 inches — oversized hoodie chest or small back</option>
+                                <option value="10">10 inches — full varsity jacket back mascot</option>
+                                <option value="12">12 inches — statement oversized back piece</option>
+                            </select>
+                        </div>
+                        <div class="lp-field">
+                            <label>Patch style</label>
+                            <div class="lp-seg" id="lpStyle">
+                                <button type="button" class="is-active" data-value="letter">Classic Block Letter</button>
+                                <button type="button" data-value="mascot">Mascot &amp; Crest</button>
+                                <button type="button" data-value="hybrid">Hybrid + Flat Emb.</button>
+                            </div>
+                        </div>
+                        <div class="lp-field">
+                            <label>Felt backing layers</label>
+                            <div class="lp-seg" id="lpFelt">
+                                <button type="button" data-value="single">Single Felt</button>
+                                <button type="button" class="is-active" data-value="double">Double Layered</button>
+                                <button type="button" data-value="triple">Triple-Layered</button>
+                            </div>
+                        </div>
+                        <div class="lp-field">
+                            <label for="lpYarn">Yarn type</label>
+                            <select id="lpYarn">
+                                <option value="acrylic" selected>Standard acrylic yarn (vibrant, colourfast)</option>
+                                <option value="wool">Wool-blend yarn (heritage matte varsity loft)</option>
+                                <option value="metallic">Acrylic + metallic lurex accent yarn</option>
+                            </select>
+                        </div>
+                        <div class="lp-field">
+                            <label for="lpBacking">Backing &amp; attachment</label>
+                            <select id="lpBacking">
+                                <option value="sew" selected>Sew-on (plain felt back — best for wool jackets)</option>
+                                <option value="iron">Heavy-duty iron-on / heat seal</option>
+                                <option value="velcro">Hook &amp; loop (Velcro style)</option>
+                                <option value="peel">Peel-and-stick adhesive</option>
+                            </select>
+                        </div>
+                        <div class="lp-field">
+                            <label for="lpQty">Order quantity</label>
+                            <select id="lpQty">
+                                <option value="10">1–24 pieces (sample or small squad)</option>
+                                <option value="50" selected>25–99 pieces (team or capsule drop)</option>
+                                <option value="250">100–499 pieces (wholesale run)</option>
+                                <option value="1000">500+ pieces (bulk production)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="lp-builder-panel">
+                        <h3><i class="fas fa-clipboard-list" style="color:var(--primary-color);margin-right:.5rem;"></i> Your specification</h3>
+                        <pre class="lp-spec-out" id="lpSpecOut" aria-live="polite"></pre>
+                        <div class="lp-index">
+                            <span>Relative unit-cost index</span>
+                            <strong id="lpIndex">1.00×</strong>
+                        </div>
+                        <p class="lp-index-note">Relative index only, not a binding quote. Baseline 1.00× equals a 4.5-inch classic block letter, double-layered felt, standard acrylic yarn, sew-on backing, in a 25–99 piece run.</p>
+                        <div class="lp-advice">
+                            <h4><i class="fas fa-lightbulb"></i> Production advice</h4>
+                            <p id="lpAdvice"></p>
+                        </div>
+                        <div class="lp-builder-actions">
+                            <button type="button" class="btn btn-outline" id="lpCopy"><i class="fas fa-copy"></i> Copy spec</button>
+                            <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Send spec for a quote <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <p class="lp-index-note" id="lpCopyNote" style="margin-top:.8rem;margin-bottom:0;"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Real Production Gallery -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Production Samples</span>
+                    <h2>Custom Chenille Patches Gallery: Real Tufted Craftsmanship</h2>
+                    <p>Inspect how yarn density, chain-stitch edging, and multi-layer felt contrast read in real photography—from macro moss-stitch loops to full letterman jacket builds.</p>
+                </div>
+                <div class="lp-gallery">
+                    <article class="product-card">
+                        <div class="product-image"><img src="../../imgs/blog/close-up-chenille-patch-texture-fuzzy-yarn-stitched-details--ea1a0846.jpg" alt="Close-up macro photograph of fuzzy chenille patch moss-stitch yarn loops and chain-stitch border" loading="lazy"></div>
+                        <div class="product-info"><h3>Macro moss-stitch texture</h3><p>Tight, uniform yarn loops bordered by a crisp chain-stitch edge on dense felt.</p></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="../../imgs/blog/varsity-jacket-chenille-letter-patches-classic-collegiate-st-f8e9b9dd.jpg" alt="Classic collegiate varsity jacket featuring layered felt custom chenille letter patches" loading="lazy"></div>
+                        <div class="product-info"><h3>Classic varsity letters</h3><p>Double-layered contrast felt framing a bold collegiate chest letter.</p></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="../../imgs/blog/varsity-letterman-jacket-multiple-chenille-patches-letters-c-bbd17500.jpg" alt="Varsity letterman jacket decorated with multiple chenille letters, numbers, and crests" loading="lazy"></div>
+                        <div class="product-info"><h3>Multi-patch jacket layout</h3><p>Coordinated chest letters, sleeve numerals, and championship crests built as one matched kit.</p></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="../../imgs/blog/school-university-patches-hero.jpg" alt="School and university custom chenille and collegiate crest patches" loading="lazy"></div>
+                        <div class="product-info"><h3>University &amp; campus emblems</h3><p>Traditional school colourways matched to athletic department brand standards.</p></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="../../imgs/blog/sports-team-patches-design-hero.jpg" alt="Custom sports team chenille and hybrid embroidered mascot patches" loading="lazy"></div>
+                        <div class="product-info"><h3>Athletic team mascots</h3><p>Hybrid chenille bodies paired with flat embroidery for sharp eyes, claws, and team lettering.</p></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="../../imgs/blog/vintage-retro-patches-collection.jpg" alt="Collection of vintage and retro style custom chenille patches for streetwear" loading="lazy"></div>
+                        <div class="product-info"><h3>Retro streetwear drops</h3><p>Heritage off-white felt and muted yarn palettes tailored for heavyweight fleece and denim.</p></div>
+                    </article>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Start Your Chenille Design <i class="fas fa-arrow-right"></i></a>
+                    <span class="lp-cta-note">Free digital proof within 12 hours. Unlimited revisions before production.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Pure Chenille vs Hybrid Chenille + Flat Embroidery -->
+        <section class="lp-section lp-section--alt">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Stitch Architecture</span>
+                    <h2>Pure Chenille vs. Hybrid Chenille + Flat Embroidery</h2>
+                    <p>Every chenille project starts with one engineering choice: run pure moss-stitch yarn across the whole design, or combine chenille tufting with standard flat embroidery on a combo machine. Choosing correctly prevents muddy text and keeps your logo razor-sharp.</p>
+                </div>
+                <div class="lp-grid lp-grid--2">
+                    <div class="lp-card">
+                        <span class="lp-tag">Pure Chenille · Heritage Varsity</span>
+                        <h3>Pure moss-stitch chenille</h3>
+                        <p>The entire face of the patch is filled with plush chenille loops, framed by chain-stitch outlines and stepped felt borders. This is the authentic 1950s letterman construction—bold, soft, and readable from across a gym or field. Because chenille yarn is thick, pure chenille works best when every stroke in the artwork is wide and uncluttered.</p>
+                        <ul>
+                            <li>Ideal for block varsity letters, two-digit jersey numbers, and bold Greek letters</li>
+                            <li>Lowest digitizing complexity and fastest multi-head run time</li>
+                            <li>Maximum plush coverage with authentic collegiate texture</li>
+                            <li>Requires minimum 4 mm–5 mm stroke widths to prevent loops from colliding</li>
+                        </ul>
+                    </div>
+                    <div class="lp-card">
+                        <span class="lp-tag lp-tag--amber">Hybrid · Combo Embroidery</span>
+                        <h3>Hybrid chenille + flat embroidery</h3>
+                        <p>Our dual-head machines combine chenille needles and standard 40-weight embroidery needles in a single hooping. Large background zones, mascot fur, or letter bodies get plush moss-stitch loft, while small school names, graduation years, sports equipment icons, and mascot facial details are stitched in crisp satin or tatami embroidery directly on top of or beside the felt.</p>
+                        <ul>
+                            <li>Solves the small-text limitation without shrinking your varsity aesthetic</li>
+                            <li>Creates dramatic high-low texture contrast between plush yarn and glossy thread</li>
+                            <li>Standard specification for detailed animal mascots, streetwear logos, and championship crests</li>
+                            <li>Eliminates the need for separate sewn-on nameplates or metal inserts</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Get a Pure or Hybrid Recommendation <i class="fas fa-arrow-right"></i></a>
+                    <span class="lp-cta-note">Send your logo—our digitizers will mark exactly which zones belong in chenille versus flat thread.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Felt Backing Layers & Chain-Stitch Outlines -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Substrate Engineering</span>
+                    <h2>Felt Backing Layers &amp; Chain-Stitch Outlines</h2>
+                    <p>The base of a chenille patch is dense industrial <a href="https://en.wikipedia.org/wiki/Felt" target="_blank" rel="noopener">felt</a> rather than woven twill. Because compressed felt does not unravel when cut, we can stack multiple contrast colours to build crisp stepped borders around the tufted yarn.</p>
+                </div>
+                <div class="lp-grid lp-grid--3">
+                    <div class="lp-card">
+                        <div class="lp-card-icon"><i class="fas fa-square"></i></div>
+                        <h3>Single-layer felt</h3>
+                        <p>Chenille yarn is stitched onto one 1.5 mm felt sheet, laser-trimmed with a 2 mm to 3 mm margin around the yarn. Lighter and more flexible than multi-layer builds, making it the smart choice for dad hats, beanies, lightweight French terry hoodies, and curved tote pockets.</p>
+                    </div>
+                    <div class="lp-card">
+                        <div class="lp-card-icon"><i class="fas fa-clone"></i></div>
+                        <h3>Double-layered felt (varsity standard)</h3>
+                        <p>The stitched top felt is laminated and lock-stitched onto a contrasting second felt base that extends 2 mm to 3 mm beyond the first layer. This classic two-tone halo frames school colours cleanly and gives letterman chest patches the rigid body that resists curling on Melton wool.</p>
+                    </div>
+                    <div class="lp-card">
+                        <div class="lp-card-icon"><i class="fas fa-layer-group"></i></div>
+                        <h3>Triple-layered contrast felt</h3>
+                        <p>Three stacked felt layers—typically matching primary, secondary, and trim school colours—create a bold two-step outline totaling 5.5 mm to 7.0 mm in thickness. Popular for state championship jackets, oversized back mascots, and luxury streetwear outerwear.</p>
+                    </div>
+                </div>
+                <div class="info-box" style="margin-top:2rem;">
+                    <h4>How chain-stitch outlines lock the patch together</h4>
+                    <p>Around the perimeter of every moss-stitch block, our machines run a tight <a href="https://en.wikipedia.org/wiki/Chain_stitch" target="_blank" rel="noopener">chain stitch</a> using the same chenille yarn. Chain stitching serves two functions: visually, it creates a crisp braided border that separates yarn from felt; structurally, it tacks the top felt securely to the bottom felt layers so edges never delaminate during sewing or wear. Chain stitch can also be used alone for retro cursive names on jacket chests.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Yarn Options & Specialty Effects -->
+        <section class="lp-section lp-section--alt">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Material &amp; Yarn Palette</span>
+                    <h2>Yarn Options &amp; Specialty Chenille Effects</h2>
+                    <p>Standard acrylic chenille covers 80% of school and streetwear orders, but changing the yarn fibre or dye finish transforms the tactile feel and visual weight of a collection.</p>
+                </div>
+                <div class="lp-grid lp-grid--3">
+                    <div class="lp-card"><div class="lp-card-icon"><i class="fas fa-palette"></i></div><h3>Standard acrylic yarn</h3><p>Colourfast, lightweight, and available in 100+ stock collegiate shades. Resists fading under stadium lights and holds crisp loop recovery better than cotton, making it the default for athletic programs and retail hoodies.</p></div>
+                    <div class="lp-card"><div class="lp-card-icon"><i class="fas fa-certificate"></i></div><h3>Wool-blend varsity yarn</h3><p>Blends natural wool with acrylic for a richer, slightly matte heritage finish and denser hand feel. Preferred by premium outerwear labels and traditional Ivy League or vintage-inspired letterman jacket makers.</p></div>
+                    <div class="lp-card"><div class="lp-card-icon"><i class="fas fa-star"></i></div><h3>Metallic lurex accents</h3><p>Gold, silver, or copper metallic filaments twisted into the chenille yarn or run as a chain-stitch perimeter outline. Adds subtle championship shimmer without the stiffness of all-metal bullion.</p></div>
+                    <div class="lp-card"><div class="lp-card-icon"><i class="fas fa-bolt"></i></div><h3>Neon &amp; high-vis yarns</h3><p>Fluorescent safety yellow, electric pink, and cyber green acrylic yarns engineered for streetwear capsules, festival merch, and youth sports teams that want maximum contrast on dark wool or fleece.</p></div>
+                    <div class="lp-card"><div class="lp-card-icon"><i class="fas fa-history"></i></div><h3>Distressed vintage palette</h3><p>Cream, oatmeal, faded burgundy, and forest green yarn pairings matched with off-white felt to replicate 1970s and 1980s archive letterman patches straight out of the factory box.</p></div>
+                    <div class="lp-card"><div class="lp-card-icon"><i class="fas fa-swatchbook"></i></div><h3>Multi-colour yarn blocking</h3><p>Up to 6 distinct chenille yarn colours in a single patch—allowing split-letter designs, striped mascots, and multi-tone emblems without sacrificing loop density at colour junctions.</p></div>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Request Yarn &amp; Felt Swatch Matching <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Size & Varsity Placement Guide -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Sizing &amp; Varsity Placement</span>
+                    <h2>Chenille Patch Sizes &amp; Letterman Jacket Placement</h2>
+                    <p>Because chenille loops require physical space to stand upright, chenille patches run larger than woven or PVC badges. Classic <a href="https://en.wikipedia.org/wiki/Letterman_(sports)" target="_blank" rel="noopener">letterman</a> jackets follow well-established proportions across the chest, sleeves, and back panel.</p>
+                </div>
+                <div class="lp-size-visual">
+                    <svg viewBox="0 0 900 165" role="img" aria-label="Custom chenille patch size scale from 2 inches to 12 inches with typical varsity placements">
+                        <rect x="0" y="0" width="900" height="165" fill="#ffffff"/>
+                        <line x1="55" y1="78" x2="845" y2="78" stroke="#dbeafe" stroke-width="6" stroke-linecap="round"/>
+                        <line x1="55" y1="78" x2="845" y2="78" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+                        <circle cx="55" cy="78" r="9" fill="#2563eb"/>
+                        <circle cx="240" cy="78" r="9" fill="#2563eb"/>
+                        <circle cx="450" cy="78" r="9" fill="#2563eb"/>
+                        <circle cx="655" cy="78" r="9" fill="#2563eb"/>
+                        <circle cx="845" cy="78" r="9" fill="#2563eb"/>
+                        <text x="55" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">2"–3"</text>
+                        <text x="240" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">4.5"–6"</text>
+                        <text x="450" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">6"–8"</text>
+                        <text x="655" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">8"–10"</text>
+                        <text x="845" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">10"–12"</text>
+                        <text x="55" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#6b7280">Sleeve numbers / caps</text>
+                        <text x="240" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#6b7280">Chest varsity letters</text>
+                        <text x="450" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#6b7280">Hoodie chest / pockets</text>
+                        <text x="655" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#6b7280">Jacket back mascots</text>
+                        <text x="845" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#6b7280">Full back statements</text>
+                        <text x="450" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#9ca3af">Measured on the longest dimension including outer felt border. Custom shapes up to 12 inches.</text>
+                    </svg>
+                    <p class="lp-size-figcaption">Standard sizing bands for custom chenille patches from sleeve numerals to full letterman back mascots.</p>
+                </div>
+                <div class="size-cards lp-size-cards">
+                    <div class="size-card"><div class="size-icon"><i class="fas fa-hashtag"></i></div><h4>Sleeve numbers &amp; years</h4><p class="size-range">2" – 3"</p><p style="color:var(--text-light);font-size:.9rem;margin:0;">Graduation years ("26"), jersey digits, and cap fronts. Keep shapes bold and single or double felt.</p></div>
+                    <div class="size-card"><div class="size-icon"><i class="fas fa-font"></i></div><h4>Classic chest letters</h4><p class="size-range">4.5" – 6"</p><p style="color:var(--text-light);font-size:.9rem;margin:0;">The traditional left-chest varsity letter. High schools typically spec 5"–6"; fashion labels prefer 4.5".</p></div>
+                    <div class="size-card"><div class="size-icon"><i class="fas fa-shield-alt"></i></div><h4>Sleeve crests &amp; hoodies</h4><p class="size-range">6" – 8"</p><p style="color:var(--text-light);font-size:.9rem;margin:0;">Center-chest hoodie graphics, championship shields, and oversized tote bag emblems.</p></div>
+                    <div class="size-card"><div class="size-icon"><i class="fas fa-dragon"></i></div><h4>Full back mascots</h4><p class="size-range">8" – 12"</p><p style="color:var(--text-light);font-size:.9rem;margin:0;">Statement back pieces for varsity jackets and bombers. Always spec sew-on backing for weight support.</p></div>
+                </div>
+                <p class="lp-lead lp-center" style="margin-top:2rem;">Need help calculating exact width-to-height ratios for irregular mascot silhouettes? Check our <a href="../../blog/patch-size-guide-dimensions.html">patch size and dimensions guide</a> for step-by-step measurement rules.</p>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Get a Size Check on Your Art <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Backing & Attachment Guide -->
+        <section class="lp-section lp-section--alt">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Attachment Engineering</span>
+                    <h2>Backing &amp; Attachment Guide for Chenille Patches</h2>
+                    <p>Chenille patches are thicker and heavier than standard embroidered badges. Matching the backing to your garment fabric prevents peeling corners and protects wool or leather shells.</p>
+                </div>
+                <p class="lp-table-hint"><i class="fas fa-arrow-right"></i> Swipe sideways to see all columns</p>
+                <div class="lp-table-wrap">
+                    <table class="lp-table">
+                        <thead><tr><th>Backing option</th><th>How it attaches</th><th>Best garment / use</th><th>Production watch-out</th></tr></thead>
+                        <tbody>
+                            <tr><td>Sew-on (plain felt back)</td><td>Lock-stitched around the outer felt margin on a standard or heavy-duty sewing machine</td><td>Melton wool varsity jackets, leather sleeves, heavyweight hoodies, back mascots (6"+)</td><td>Industry standard for true letterman jackets; zero heat risk to wool or leather</td></tr>
+                            <tr><td>Heavy-duty iron-on (heat seal)</td><td>Thick thermal EVA adhesive film laminated to the bottom felt layer, pressed with heat</td><td>Cotton sweatshirts, denim jackets, canvas totes, retail DIY patch packs</td><td>Not suitable for wool, leather, or nylon; large patches (&gt;5") still benefit from corner tack-stitches</td></tr>
+                            <tr><td>Hook &amp; loop (Velcro style)</td><td>Stiff hook sheet sewn onto the felt back, mating with a loop panel on the garment</td><td>Interchangeable club jackets, streetwear modular outerwear, backpacks</td><td>Adds ~1.5 mm thickness; specify whether you need hook only or both hook and loop sides</td></tr>
+                            <tr><td>Peel-and-stick adhesive</td><td>High-tack 3M-grade pressure-sensitive adhesive liner</td><td>One-day campus events, notebooks, laptop sleeves, hard retail packaging</td><td>Semi-permanent only; not washable on apparel</td></tr>
+                            <tr><td>Safety pin / clutch back</td><td>Bar pin or clutch hardware affixed to a reinforced felt base</td><td>Blazers, rental outerwear, commemorative displays where sewing is avoided</td><td>Best kept to 4 inches or smaller so the patch does not droop forward</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Confirm Your Backing Option <i class="fas fa-arrow-right"></i></a>
+                    <span class="lp-cta-note">Tell us your garment fabric (wool, leather, fleece, denim) and we will spec the safest backing.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. Care & Washing Guidelines -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Application &amp; Care</span>
+                    <h2>Applying &amp; Caring for Custom Chenille Patches</h2>
+                    <p>Because chenille patches combine looped yarn and dense felt, heat pressing and laundering require more care than flat twill badges. Share these factory guidelines with your apparel decorators and end customers.</p>
+                </div>
+                <div class="lp-params">
+                    <div class="lp-param"><span class="lp-param-value">160–170°C</span><span class="lp-param-label">Heat press (from reverse)</span></div>
+                    <div class="lp-param"><span class="lp-param-value">Cold / Gentle</span><span class="lp-param-label">Inside-out wash only</span></div>
+                    <div class="lp-param"><span class="lp-param-value">Air Dry Flat</span><span class="lp-param-label">Never tumble dry high</span></div>
+                </div>
+                <div class="lp-grid lp-grid--2">
+                    <div class="lp-card">
+                        <h3><i class="fas fa-fire" style="color:var(--primary-color);margin-right:.5rem;"></i> Pressing heavy-duty iron-on chenille</h3>
+                        <p>Never press a hot iron directly onto the fuzzy chenille yarn—high pressure and direct heat can flatten or glaze acrylic loops. Place a pressing cloth over the face, or press from the inside (reverse side) of the garment at 160°C–170°C (320°F–338°F) for 25–30 seconds with medium firm pressure. Allow the adhesive to cool flat for 2 minutes before moving the garment.</p>
+                    </div>
+                    <div class="lp-card">
+                        <h3><i class="fas fa-exclamation-triangle" style="color:var(--secondary-color);margin-right:.5rem;"></i> Sewing onto Melton wool &amp; leather</h3>
+                        <p>For authentic varsity jackets with 24 oz Melton wool bodies and genuine or faux leather sleeves, always sew through the outermost felt border using matching thread. Stitch 2 mm inside the outer laser-cut felt edge so the seam disappears into the felt margin without crushing the adjacent chain stitch.</p>
+                    </div>
+                </div>
+                <div class="lp-grid lp-grid--2" style="margin-top:1.75rem;">
+                    <div class="lp-card">
+                        <h3><i class="fas fa-tint-slash" style="color:var(--accent-color);margin-right:.5rem;"></i> Laundering &amp; pile preservation</h3>
+                        <p>Spot-clean wool jackets with a damp cloth and mild soap, or use professional dry cleaning. For sewn chenille on cotton hoodies, turn the garment inside out, wash cold on a delicate cycle inside a mesh laundry bag, and lay flat to dry. High-heat tumble drying shrinks wool felt and pills acrylic loops.</p>
+                    </div>
+                    <div class="lp-card">
+                        <h3><i class="fas fa-broom" style="color:var(--primary-color);margin-right:.5rem;"></i> Fluffing &amp; long-term storage</h3>
+                        <p>If chenille loops compress during shipping or folded storage, a light pass with a handheld garment steamer (held 2 inches away, no direct contact) followed by a gentle brush with a soft suede or garment brush immediately restores full upright moss-stitch loft.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 12. Technical Specification Table -->
+        <section class="lp-section lp-section--alt">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Factory Specifications</span>
+                    <h2>Custom Chenille Patch Technical Specifications</h2>
+                    <p>Review our standard manufacturing tolerances before finalizing your tech pack. Custom yarn dyeing and oversized panel builds are available upon review at the digital proof stage.</p>
+                </div>
+                <p class="lp-table-hint"><i class="fas fa-arrow-right"></i> Swipe sideways to see all columns</p>
+                <div class="lp-table-wrap">
+                    <table class="lp-table">
+                        <thead><tr><th>Specification</th><th>Standard production range</th><th>Engineering notes</th></tr></thead>
+                        <tbody>
+                            <tr><td>Yarn fibre</td><td>100% acrylic (standard), wool-acrylic blend, metallic lurex</td><td>Multi-ply twisted chenille yarn engineered for loop resilience</td></tr>
+                            <tr><td>Stitch types</td><td>Moss stitch (loop pile) + chain stitch + optional flat embroidery</td><td>Combo dual-head machines register flat satin/tatami details seamlessly</td></tr>
+                            <tr><td>Felt substrate</td><td>Single (1.5 mm), double (3.0 mm), or triple-layer (4.5 mm) felt</td><td>Industrial wool-blend or polyester felt; laser-cut with sealed, non-fray edges</td></tr>
+                            <tr><td>Finished thickness</td><td>4.5 mm to 7.0 mm total height</td><td>Includes felt base plus 3.0 mm–4.0 mm upright moss-stitch loft</td></tr>
+                            <tr><td>Size range</td><td>2.0 inches to 12.0 inches (longest side)</td><td>Larger jacket back panels available by custom quote</td></tr>
+                            <tr><td>Min. chenille stroke</td><td>4.0 mm to 5.0 mm line width</td><td>Thinner elements automatically convert to chain stitch or flat embroidery</td></tr>
+                            <tr><td>Colour capacity</td><td>Up to 6 chenille yarn colours + 9 flat embroidery thread colours</td><td>Matched against our factory yarn card and Pantone references</td></tr>
+                            <tr><td>Backing options</td><td>Sew-on plain felt, heavy-duty iron-on, hook &amp; loop, 3M peel-and-stick, pin</td><td>Sew-on recommended for wool jackets, leather sleeves, and pieces over 5 inches</td></tr>
+                            <tr><td>Artwork formats</td><td>AI, EPS, PDF, SVG, or 300 DPI PNG/JPG</td><td>Vector artwork speeds up felt laser-cut pathing; free redraw for sketches</td></tr>
+                            <tr><td>Proof &amp; MOQ</td><td>Free digital proof in 12 hours; zero minimum order</td><td>Unlimited revisions prior to machine digitizing and felt cutting</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Submit Your Tech Pack <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 13. Artwork Requirements Checklist -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Design Readiness</span>
+                    <h2>Artwork Requirements for Custom Chenille Patches</h2>
+                    <p>Because chenille yarn is significantly thicker than 40-weight embroidery thread, artwork prepared for screen printing often needs smart simplification before digitizing. Use this checklist to avoid delays.</p>
+                </div>
+                <div class="lp-checklist">
+                    <div class="lp-check"><i class="fas fa-check-circle"></i><div><strong>Minimum 4 mm–5 mm stroke width for moss loops</strong><span>Chenille needles punch heavy yarn loops that need at least 4 mm of width to sit cleanly. Narrow strokes will choke or blur into neighboring colours.</span></div></div>
+                    <div class="lp-check"><i class="fas fa-check-circle"></i><div><strong>Route fine text to flat embroidery inserts</strong><span>Any lettering under 10 mm tall, mascot eyes, or thin interior outlines should be flagged for flat satin embroidery or tight chain stitching on a hybrid build.</span></div></div>
+                    <div class="lp-check"><i class="fas fa-check-circle"></i><div><strong>Plan 2 mm–3 mm per layered felt border</strong><span>Each felt layer needs 2 mm to 3 mm of visible reveal around the patch silhouette. Account for this outer margin when calculating finished width and height.</span></div></div>
+                    <div class="lp-check"><i class="fas fa-check-circle"></i><div><strong>Use solid colour blocks, not gradients</strong><span>Yarn colours cannot blend like ink. Split shading into 2 or 3 crisp tonal blocks—or pair solid chenille fills with flat-embroidered highlight details.</span></div></div>
+                    <div class="lp-check"><i class="fas fa-check-circle"></i><div><strong>Avoid tiny negative-space cutouts</strong><span>Tiny enclosed holes inside letters (like a small "A" or "e") fill in with fuzzy pile. We either widen the cutout or use contrasting felt to keep the counter open.</span></div></div>
+                    <div class="lp-check"><i class="fas fa-check-circle"></i><div><strong>Provide vector files when possible</strong><span>AI, PDF, or EPS files let us generate laser-cut felt paths directly from your curves. Rough sketches or photos are still welcome—we redraw them free.</span></div></div>
+                    <div class="lp-check"><i class="fas fa-check-circle"></i><div><strong>Call out yarn vs. felt Pantone codes</strong><span>Specify which colours belong to the fuzzy yarn, which belong to the top felt, and which belong to the outer contrast felt layer so there is zero guesswork.</span></div></div>
+                    <div class="lp-check"><i class="fas fa-check-circle"></i><div><strong>State garment placement &amp; fabric</strong><span>Telling us whether the patch goes on a Melton wool sleeve, cotton hoodie, or structured cap lets us dial in felt stiffness and backing correctly.</span></div></div>
+                </div>
+                <div class="info-box">
+                    <h4>Not sure how to convert your logo for chenille?</h4>
+                    <p>You do not need to re-engineer your artwork yourself. Upload your existing logo or mascot file and our in-house digitizers will send back a free 12-hour digital proof separating moss-stitch zones, chain-stitch borders, flat embroidery inserts, and stepped felt layers for your approval.</p>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Get Your Free 12H Proof <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 14. Ordering Process & Production Timeline -->
+        <section class="lp-section lp-section--alt lp-process">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Workflow &amp; Lead Time</span>
+                    <h2>How to Order Custom Chenille Patches</h2>
+                    <p>Direct factory production in four transparent stages—from initial artwork review to inspected bulk cartons shipped worldwide.</p>
+                </div>
+                <div class="process-steps">
+                    <div class="process-step">
+                        <span class="step-number">1</span>
+                        <div class="step-icon"><i class="fas fa-paper-plane"></i></div>
+                        <h3>Send artwork &amp; specs</h3>
+                        <p>Share your logo, letter font, target size, felt layer count, backing, and quantity. Sketches, varsity font references, and vector files are all accepted.</p>
+                    </div>
+                    <i class="fas fa-chevron-right process-arrow"></i>
+                    <div class="process-step">
+                        <span class="step-number">2</span>
+                        <div class="step-icon"><i class="fas fa-palette"></i></div>
+                        <h3>Approve 12H digital proof</h3>
+                        <p>Within 12 hours we return a scaled proof mapping moss-stitch zones, chain-stitch borders, flat embroidery inserts, and felt colours. Revisions are free and unlimited.</p>
+                    </div>
+                    <i class="fas fa-chevron-right process-arrow"></i>
+                    <div class="process-step">
+                        <span class="step-number">3</span>
+                        <div class="step-icon"><i class="fas fa-industry"></i></div>
+                        <h3>Tuft, layer &amp; laser cut</h3>
+                        <p>We digitize the chenille file, tuft yarn onto top felt, laminate contrast felt layers, apply your chosen backing, and laser-cut every perimeter cleanly.</p>
+                    </div>
+                    <i class="fas fa-chevron-right process-arrow"></i>
+                    <div class="process-step">
+                        <span class="step-number">4</span>
+                        <div class="step-icon"><i class="fas fa-shipping-fast"></i></div>
+                        <h3>QC &amp; express delivery</h3>
+                        <p>Every patch is inspected for loop density, felt alignment, and clean backing before tracked DHL or FedEx dispatch directly to your door or cut-and-sew factory.</p>
+                    </div>
+                </div>
+                <div class="lp-timeline" style="margin-top:2.5rem;">
+                    <div class="lp-tl"><div class="lp-tl-time">Within 12 hours</div><h3>Digital proof</h3><p>Full colour, felt-layer, and hybrid stitch layout sent for your sign-off with zero obligation.</p></div>
+                    <div class="lp-tl"><div class="lp-tl-time">Days 1–3</div><h3>Digitizing &amp; sample photo</h3><p>Chenille needle programming and physical sew-out photo approval available on request for brand programs.</p></div>
+                    <div class="lp-tl"><div class="lp-tl-time">Days 4–10</div><h3>Bulk production</h3><p>Multi-head tufting, felt lamination, backing application, laser trimming, and piece-by-piece QC.</p></div>
+                    <div class="lp-tl"><div class="lp-tl-time">3–5 business days</div><h3>Global express shipping</h3><p>Tracked air courier via DHL or FedEx worldwide, sorted by letter, size, or team roster if needed.</p></div>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Lock In Your Delivery Date <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 15. Wholesale Cost Drivers -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Wholesale Pricing Structure</span>
+                    <h2>Factory Direct Pricing &amp; Wholesale Cost Drivers</h2>
+                    <p>Because we operate our own chenille and combo-embroidery lines in China, you pay direct manufacturing cost without distributor markups. Understanding the six levers below helps you hit your target retail or athletic budget.</p>
+                </div>
+                <div class="lp-grid lp-grid--2">
+                    <div class="lp-card">
+                        <h3>What drives chenille unit cost</h3>
+                        <ul>
+                            <li>Surface area: a 10-inch back mascot consumes roughly 4× the yarn and felt of a 4.5-inch chest letter</li>
+                            <li>Felt layer count: double and triple-layered felt add material, lamination, and extra laser-cutting passes</li>
+                            <li>Hybrid embroidery density: adding detailed flat satin/tatami zones increases machine cycle time</li>
+                            <li>Specialty yarns: wool-blend and metallic lurex yarns carry a modest premium over standard acrylic</li>
+                            <li>Backing hardware: heavy-duty heat seal, Velcro hook-and-loop, or clutch pins add lamination steps</li>
+                            <li>Order volume: digitizing and machine setup amortize steeply as quantities cross 100 and 500 pieces</li>
+                        </ul>
+                    </div>
+                    <div class="lp-card">
+                        <h3>How wholesale tiers scale</h3>
+                        <p>We accept orders from a single sample up to 10,000+ retail units. Here is how production economics shift across common B2B volume bands:</p>
+                        <ul>
+                            <li>1–24 pieces: prototype sampling, custom individual varsity letters, and small squad awards</li>
+                            <li>25–99 pieces: high school varsity teams, Greek chapters, and boutique streetwear capsules</li>
+                            <li>100–499 pieces: standard wholesale tier where unit cost drops sharply for retail collections</li>
+                            <li>500+ pieces: bulk apparel manufacturing programs with dedicated loom scheduling and lowest unit pricing</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="lp-table-hint"><i class="fas fa-arrow-right"></i> Swipe sideways to see all columns</p>
+                <div class="lp-table-wrap" style="margin-top:1.75rem;">
+                    <table class="lp-table">
+                        <thead><tr><th>Order factor</th><th>Sample / small team run (1–49 pcs)</th><th>Wholesale / apparel brand run (100+ pcs)</th></tr></thead>
+                        <tbody>
+                            <tr><td>Digitizing &amp; setup impact</td><td>Spread over fewer pieces; ideal for validating loft and colour</td><td>Negligible per-unit impact across bulk production</td></tr>
+                            <tr><td>Custom roster names / numbers</td><td>Supported—individual player numbers or graduation years</td><td>Batch-grouped efficiently for school and league fulfillment</td></tr>
+                            <tr><td>Pre-production physical sample</td><td>Available before full batch commitment</td><td>Standard QC checkpoint with high-res studio approval photos</td></tr>
+                            <tr><td>Minimum order quantity</td><td>Zero MOQ</td><td>Zero MOQ</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Request an Exact Wholesale Quote <i class="fas fa-arrow-right"></i></a>
+                    <span class="lp-cta-note">Zero minimum order. Free digital proof and exact itemized pricing within 12 hours.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 16. Use Cases Matrix -->
+        <section class="lp-section lp-section--alt">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Built for Every Program</span>
+                    <h2>Custom Chenille Patches Across Six Core Applications</h2>
+                    <p>From championship letterman jackets to heavyweight fleece drops, each program demands a slightly different combination of size, felt layering, and backing.</p>
+                </div>
+                <div class="lp-grid lp-grid--3">
+                    <div class="lp-card lp-usecase">
+                        <img src="../../imgs/blog/varsity-jacket-chenille-letter-patches-classic-collegiate-st-f8e9b9dd.jpg" alt="Varsity letterman jacket wearing custom chenille chest letters" loading="lazy">
+                        <div class="lp-usecase-body"><h3>Varsity letterman jackets</h3><p>5"–6" double or triple-layered chest letters, 2.5" sleeve graduation years, and 10" back mascots on plain sew-on felt built specifically for 24 oz Melton wool.</p><a class="lp-usecase-link" href="../../index.html#quote" data-seo="cta">Quote varsity jackets →</a></div>
+                    </div>
+                    <div class="lp-card lp-usecase">
+                        <img src="../../imgs/blog/school-university-patches-hero.jpg" alt="High school and university athletic chenille patches" loading="lazy">
+                        <div class="lp-usecase-body"><h3>High school &amp; university athletics</h3><p>Official campus letters, award chevrons, and sport-specific inserts matched to school Pantone guidelines. Explore our <a href="../../blog/school-university-patches.html">school and university patches guide</a> for award-program planning.</p><a class="lp-usecase-link" href="../../index.html#quote" data-seo="cta">Quote school programs →</a></div>
+                    </div>
+                    <div class="lp-card lp-usecase">
+                        <img src="../../imgs/blog/varsity-letterman-jacket-multiple-chenille-patches-letters-c-bbd17500.jpg" alt="Streetwear outerwear styled with oversized custom chenille patches" loading="lazy">
+                        <div class="lp-usecase-body"><h3>Streetwear hoodies &amp; outerwear</h3><p>Oversized 6"–12" hybrid chenille graphics, wool-blend yarns, and distressed cream felt palettes engineered for 450 GSM French terry hoodies and satin bombers.</p><a class="lp-usecase-link" href="../../index.html#quote" data-seo="cta">Quote streetwear drops →</a></div>
+                    </div>
+                    <div class="lp-card lp-usecase">
+                        <img src="../../imgs/blog/school-university-patches-blazer.jpg" alt="Collegiate blazer and fraternity crest chenille patches" loading="lazy">
+                        <div class="lp-usecase-body"><h3>Sorority, fraternity &amp; Greek letters</h3><p>Triple-layered Greek letters, chapter crests, and crossing-year sleeve patches with metallic lurex chain-stitch outlines for blazers, sweaters, and paddles.</p><a class="lp-usecase-link" href="../../index.html#quote" data-seo="cta">Quote Greek letters →</a></div>
+                    </div>
+                    <div class="lp-card lp-usecase">
+                        <img src="../../imgs/blog/sports-team-patches-design-hero.jpg" alt="Sports team mascot and championship banner chenille patches" loading="lazy">
+                        <div class="lp-usecase-body"><h3>Championship banners &amp; teams</h3><p>High-impact mascot emblems and tournament shields for youth leagues, club teams, and arena banners. See our <a href="../../blog/sports-team-patches-design.html">sports team patch design guide</a> for layout tips.</p><a class="lp-usecase-link" href="../../index.html#quote" data-seo="cta">Quote team mascots →</a></div>
+                    </div>
+                    <div class="lp-card lp-usecase">
+                        <img src="../../imgs/blog/vintage-retro-patches-collection.jpg" alt="Retro custom chenille patches for tote bags, caps, and merchandise" loading="lazy">
+                        <div class="lp-usecase-body"><h3>Tote bags, caps &amp; retail merch</h3><p>Single-layer felt 2.5"–4" chenille icons with heavy-duty iron-on or sew-on backings that add instant tactile shelf value to canvas totes, beanies, and dad hats.</p><a class="lp-usecase-link" href="../../index.html#quote" data-seo="cta">Quote merch patches →</a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 17. Chenille vs Standard Embroidery vs 3D Puff Comparison Table -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Side-by-Side Comparison</span>
+                    <h2>Chenille vs. Standard Embroidery vs. 3D Puff Patches</h2>
+                    <p>Not every dimensional logo belongs in chenille. Compare chenille against standard flat embroidery and 3D puff embroidery to pick the right construction for your artwork and budget.</p>
+                </div>
+                <p class="lp-table-hint"><i class="fas fa-arrow-right"></i> Swipe sideways to see all columns</p>
+                <div class="lp-table-wrap">
+                    <table class="lp-table">
+                        <thead><tr><th>Decision factor</th><th>Custom Chenille Patches</th><th>Standard Embroidered Patches</th><th>3D Puff Embroidered Patches</th></tr></thead>
+                        <tbody>
+                            <tr><td>Surface texture &amp; loft</td><td>Plush, fuzzy carpet-like moss-stitch loops (3–4 mm pile)</td><td>Classic flat stitched thread sheen (1–1.5 mm)</td><td>Smooth, tight satin thread raised over EVA foam (2–3 mm)</td></tr>
+                            <tr><td>Fine detail &amp; small text</td><td>Low in pure chenille (4–5 mm min); high in hybrid combo</td><td>Good down to ~4 mm letter height</td><td>Moderate; puff foam needs bold strokes (3 mm+ width)</td></tr>
+                            <tr><td>Base &amp; border finish</td><td>1–3 layered laser-cut felt with chain-stitch outline</td><td>Twill base with merrow or laser-cut satin border</td><td>Twill base with merrow or laser-cut border</td></tr>
+                            <tr><td>Typical size range</td><td>2" to 12" (sweet spot 4.5"–10")</td><td>1" to 6" (sweet spot 2"–4")</td><td>2" to 5" (sweet spot 2.5"–3.5")</td></tr>
+                            <tr><td>Garment feel &amp; weight</td><td>Heavy, bold, structured collegiate presence</td><td>Lightweight, flexible across all fabrics</td><td>Firm raised lettering, ideal for structured caps</td></tr>
+                            <tr><td>Best applications</td><td>Varsity jackets, hoodies, streetwear, large mascots</td><td>Work uniforms, clubs, detailed crests, everyday merch</td><td>Snapback hats, sports caps, bold team logos</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Ask Which Construction Fits Best <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 18. Terminology Glossary -->
+        <section class="lp-section lp-section--alt">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Factory Glossary</span>
+                    <h2>Chenille Patch Manufacturing Terminology</h2>
+                    <p>Knowing the exact workshop terms helps you communicate clearly with apparel factories, digitizers, and athletic directors when approving proofs.</p>
+                </div>
+                <dl class="lp-glossary">
+                    <div class="lp-glossary-item"><dt>Moss stitch</dt><dd>The signature high-loft looped stitch that gives chenille patches their fuzzy, carpet-like face. A specialized hooked needle pulls heavy yarn through the felt base and leaves upright loops locked in place across the fill area.</dd></div>
+                    <div class="lp-glossary-item"><dt>Chain stitch</dt><dd>A flat, continuous braided stitch formed with the same chenille yarn. Used to border moss-stitch blocks, sew contrasting felt layers together, and create vintage cursive scripts on varsity jacket fronts.</dd></div>
+                    <div class="lp-glossary-item"><dt>Varsity letter (chenille letter)</dt><dd>A traditional collegiate block monogram—typically 4.5 to 6 inches tall—built from moss-stitch yarn on double or triple-layered felt, worn on the left chest of a letterman jacket to signify athletic or academic achievement.</dd></div>
+                    <div class="lp-glossary-item"><dt>Felt layering (double / triple felt)</dt><dd>Stacking two or three contrasting sheets of industrial wool or polyester felt beneath the chenille stitching so each lower sheet extends 2 mm to 3 mm past the one above, forming a crisp stepped halo without a merrow edge.</dd></div>
+                    <div class="lp-glossary-item"><dt>Chenille yarn</dt><dd>A thick, multi-ply fuzzy yarn—most commonly 100% colourfast acrylic or a heritage wool-acrylic blend—engineered specifically for high-speed chenille tufting machines so loops stay dense and resist shedding.</dd></div>
+                    <div class="lp-glossary-item"><dt>Hybrid chenille (combo embroidery)</dt><dd>A single patch combining plush chenille yarn fields with standard 40-weight flat satin or tatami embroidery, allowing sharp small text, graduation years, and intricate mascot eyes inside a varsity badge.</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- 19. Visible FAQ (3 groups, 8 items matching JSON-LD word-for-word) -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">FAQ</span>
+                    <h2>Custom Chenille Patches: Frequently Asked Questions</h2>
+                    <p>Straight answers on chenille construction, artwork limits, garment attachment, and factory-direct ordering.</p>
+                </div>
+                <div class="lp-faq">
+                    <div class="lp-faq-group">
+                        <h3>General</h3>
+                        <details open>
+                            <summary>What are custom chenille patches and how are they made?</summary>
+                            <p>Custom chenille patches are plush, loop-pile emblems tufted from heavy acrylic or wool-blend yarn onto a felt base using specialized chenille embroidery machines. The machine forms dense moss-stitch loops that create the signature fuzzy varsity texture, while chain stitches lock down interior outlines and layered felt borders frame the finished shape.</p>
+                        </details>
+                        <details>
+                            <summary>What is the difference between pure chenille and hybrid chenille patches?</summary>
+                            <p>Pure chenille uses moss-stitch yarn across the entire face and works best for bold varsity letters, numbers, and simple silhouettes. Hybrid chenille combines plush yarn fields with flat satin or tatami embroidery on the same multi-head machine, allowing crisp small text, mascot facial features, graduation years, and sharp outlines that fuzzy yarn alone cannot hold.</p>
+                        </details>
+                        <details>
+                            <summary>How many felt layers should I choose for a varsity letterman jacket?</summary>
+                            <p>Double-layered felt is the classic high school and collegiate standard: a top felt sheet carries the chenille yarn while a contrasting second felt layer creates a clean stepped border around the letter. Triple-layered felt adds a second contrasting halo for bold championship jackets and heavyweight streetwear, while single felt keeps weight down for caps and lighter hoodies.</p>
+                        </details>
+                    </div>
+                    <div class="lp-faq-group">
+                        <h3>Design &amp; Care</h3>
+                        <details>
+                            <summary>Can small text or detailed logos be stitched in chenille?</summary>
+                            <p>Chenille yarn is much thicker than standard embroidery thread, so moss-stitch strokes need to be at least 4 mm to 5 mm wide to stay legible. Whenever your artwork includes small school names, thin lines, or intricate mascot eyes, we automatically map those zones to flat embroidery or tight chain-stitch accents on your free 12-hour digital proof.</p>
+                        </details>
+                        <details>
+                            <summary>Which backing is best for wool letterman jackets versus hoodies?</summary>
+                            <p>Sew-on plain felt backing is strongly recommended for traditional Melton wool varsity jackets, leather sleeves, and heavy outerwear because heat-seal adhesives cannot bond reliably to thick wool or leather. Heavy-duty iron-on backing works well on cotton hoodies, denim, and canvas totes, though tack-stitching the corners adds permanent security on large patches over 5 inches.</p>
+                        </details>
+                        <details>
+                            <summary>How should garments with chenille patches be washed and cared for?</summary>
+                            <p>Spot-cleaning with cold water and mild detergent or professional dry cleaning is safest for wool letterman jackets. For cotton hoodies and sweatshirts with sewn chenille patches, turn the garment inside out, wash on a gentle cold cycle, and air dry flat to prevent yarn pilling, felt shrinkage, or flattening of the plush moss pile.</p>
+                        </details>
+                    </div>
+                    <div class="lp-faq-group">
+                        <h3>Ordering &amp; Pricing</h3>
+                        <details>
+                            <summary>Is there a minimum order quantity for custom chenille patches?</summary>
+                            <p>No. We have zero minimum order quantity, so you can order a single varsity letter or prototype sample before committing to a full team or retail drop. You receive a free digital proof within 12 hours of submitting your artwork, with unlimited revisions before we digitize the chenille file.</p>
+                        </details>
+                        <details>
+                            <summary>What drives wholesale pricing on custom chenille patches?</summary>
+                            <p>Unit cost is governed by patch dimensions, felt layer count, pure versus hybrid embroidery stitch density, specialty yarns such as wool blend or metallic lurex, backing selection, and order volume. Larger batches amortize machine setup and laser felt-cutting time across more units, lowering the per-piece price significantly at 100 and 500 pieces.</p>
+                        </details>
+                    </div>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Still Have a Question? Ask Us <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Related Products (outside article body) -->
+    <section class="lp-section lp-section--alt" aria-label="Related products">
+        <div class="lp-wrap">
+            <div class="section-header"><h2 style="font-size:1.9rem;">Explore Other Custom Patch Types</h2></div>
+            <div class="lp-related">
+                <a href="../../product/Embroidered-Patches/index.html"><img src="../../imgs/products/embroidered-patches.jpg" alt="Custom embroidered patches" loading="lazy"><span>Embroidered Patches</span></a>
+                <a href="../../product/3D-Puff-Embroidered-Patches/index.html"><img src="../../imgs/products/3d-embroidered-patches.jpg" alt="Custom 3D puff embroidered patches" loading="lazy"><span>3D Puff Patches</span></a>
+                <a href="../../product/Metal-Patches/index.html"><img src="../../imgs/products/metal-patches.jpg" alt="Custom metal patches" loading="lazy"><span>Metal Patches</span></a>
+                <a href="../../product/Sequin-Patches/index.html"><img src="../../imgs/products/sequin-patches.jpg" alt="Custom sequin patches" loading="lazy"><span>Sequin Patches</span></a>
             </div>
         </div>
     </section>
 
-    <!-- Related Products -->
-    <section class="related-products">
-        <div class="container">
-            <h2>Related Products</h2>
-            <div class="products-grid">
-                <article class="product-card">
-                    <div class="product-image">
-                        <img src="../../imgs/products/embroidered-patches.jpg" alt="Embroidered Patches" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <h3>Embroidered Patches</h3>
-                        <p>Classic embroidered patches</p>
-                        <a href="../Embroidered-Patches/index.html" class="btn btn-outline">View Details</a>
-                    </div>
-                </article>
-                <article class="product-card">
-                    <div class="product-image">
-                        <img src="../../imgs/products/3d-embroidered-patches.jpg" alt="3D Puff Embroidered" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <h3>3D Puff Embroidered</h3>
-                        <p>Dimensional embroidery</p>
-                        <a href="../3D-Puff-Embroidered-Patches/index.html" class="btn btn-outline">View Details</a>
-                    </div>
-                </article>
-                <article class="product-card">
-                    <div class="product-image">
-                        <img src="../../imgs/products/leather-patches.jpg" alt="Leather Patches" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <h3>Leather Patches</h3>
-                        <p>Premium genuine leather</p>
-                        <a href="../Leather-Patches/index.html" class="btn btn-outline">View Details</a>
-                    </div>
-                </article>
-                <article class="product-card">
-                    <div class="product-image">
-                        <img src="../../imgs/products/woven-patches.jpg" alt="Woven Patches" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <h3>Woven Patches</h3>
-                        <p>High detail, thinner profile</p>
-                        <a href="../Woven-Patches/index.html" class="btn btn-outline">View Details</a>
-                    </div>
-                </article>
-                
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
+    <!-- Final CTA -->
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
-                <h2>Ready to Order Your Chenille Patches?</h2>
-                <p>Get a free quote with digital proof within 12 hours. No minimum order required!</p>
-                <a href="../../index.html#quote" class="btn btn-primary btn-large">Get Free Quote <i class="fas fa-arrow-right"></i></a>
+                <h2>Ready to Make Your Custom Chenille Patches?</h2>
+                <p>Send your varsity letter, mascot, or streetwear logo with your target size and felt layers. We will reply within 12 hours with a free digital proof and an exact factory-direct quote. Zero minimum order.</p>
+                <a href="../../index.html#quote" class="btn btn-white btn-large" data-seo="cta">Get Free Quote <i class="fas fa-arrow-right"></i></a>
             </div>
         </div>
     </section>
@@ -513,10 +1148,14 @@
                     <h4>Products</h4>
                     <ul>
                         <li><a href="../../product/Embroidered-Patches/index.html">Embroidered Patches</a></li>
+                        <li><a href="../../product/3D-Puff-Embroidered-Patches/index.html">3D Puff Patches</a></li>
                         <li><a href="../../product/Woven-Patches/index.html">Woven Patches</a></li>
                         <li><a href="../../product/PVC-Silicone-Patches/index.html">PVC Patches</a></li>
                         <li><a href="../../product/Leather-Patches/index.html">Leather Patches</a></li>
                         <li><a href="../../product/Printed-Patches/index.html">Printed Patches</a></li>
+                        <li><a href="../../product/Chenille-Patches/index.html">Chenille Patches</a></li>
+                        <li><a href="../../product/Metal-Patches/index.html">Metal Patches</a></li>
+                        <li><a href="../../product/Sequin-Patches/index.html">Sequin Patches</a></li>
                     </ul>
                 </div>
                 <div class="footer-links">
@@ -552,29 +1191,156 @@
 
     <script src="../../js/main.js"></script>
     <script>
-        // Product Image Gallery
-        document.querySelectorAll('.thumbnail').forEach(thumb => {
-            thumb.addEventListener('click', function() {
-                const newImage = this.getAttribute('data-image');
-                document.getElementById('mainImage').src = newImage;
-                
-                document.querySelectorAll('.thumbnail').forEach(t => t.classList.remove('active'));
-                this.classList.add('active');
+    (function () {
+        var $ = function (id) { return document.getElementById(id); };
+        var size = $('lpSize'), yarn = $('lpYarn'), backing = $('lpBacking'), qty = $('lpQty');
+        var styleButtons = document.querySelectorAll('#lpStyle button');
+        var feltButtons = document.querySelectorAll('#lpFelt button');
+        var style = 'letter';
+        var felt = 'double';
+        var out = $('lpSpecOut'), indexEl = $('lpIndex'), advice = $('lpAdvice'), note = $('lpCopyNote');
+
+        var sizeLabel = {
+            '2': '2 inches (sleeve year / cap)',
+            '3': '3 inches (sleeve number / mini crest)',
+            '4.5': '4.5 inches (classic chest letter)',
+            '6': '6 inches (large varsity letter)',
+            '8': '8 inches (hoodie chest / small back)',
+            '10': '10 inches (full jacket back mascot)',
+            '12': '12 inches (oversized statement back)'
+        };
+        var styleLabel = {
+            'letter': 'Classic Block Letter (pure chenille)',
+            'mascot': 'Mascot & Crest (multi-colour chenille)',
+            'hybrid': 'Hybrid Chenille + Flat Embroidery'
+        };
+        var feltLabel = {
+            'single': 'Single-layer felt (1.5 mm base)',
+            'double': 'Double-layered contrast felt (3.0 mm base)',
+            'triple': 'Triple-layered varsity felt (4.5 mm base)'
+        };
+        var yarnLabel = {
+            'acrylic': 'Standard acrylic chenille yarn',
+            'wool': 'Wool-blend heritage varsity yarn',
+            'metallic': 'Acrylic + metallic lurex accent yarn'
+        };
+        var backingLabel = {
+            'sew': 'Sew-on (plain felt back)',
+            'iron': 'Heavy-duty iron-on / heat seal',
+            'velcro': 'Hook & loop (Velcro style)',
+            'peel': 'Peel-and-stick adhesive'
+        };
+        var qtyLabel = {
+            '10': '1–24 pieces (sample / small squad)',
+            '50': '25–99 pieces (team / capsule)',
+            '250': '100–499 pieces (wholesale)',
+            '1000': '500+ pieces (bulk production)'
+        };
+
+        var sizeFactor = { '2': 0.62, '3': 0.78, '4.5': 1.00, '6': 1.32, '8': 1.85, '10': 2.55, '12': 3.30 };
+        var styleFactor = { 'letter': 1.00, 'mascot': 1.15, 'hybrid': 1.24 };
+        var feltFactor = { 'single': 0.90, 'double': 1.00, 'triple': 1.14 };
+        var yarnFactor = { 'acrylic': 1.00, 'wool': 1.18, 'metallic': 1.12 };
+        var backingFactor = { 'sew': 1.00, 'iron': 1.06, 'velcro': 1.20, 'peel': 1.08 };
+        var qtyFactor = { '10': 1.45, '50': 1.00, '250': 0.78, '1000': 0.62 };
+
+        function buildAdvice() {
+            var tips = [];
+            var inch = parseFloat(size.value);
+            if (inch <= 3 && style !== 'letter') {
+                tips.push('At 2–3 inches, moss-stitch loops have limited room for complex mascot details. Switch to Hybrid + Flat Embroidery so small lines stay sharp.');
+            }
+            if (inch <= 3 && felt === 'triple') {
+                tips.push('Triple-layered felt adds 6–9 mm of stepped border width, which can crowd a 2–3 inch patch. Single or double felt keeps proportions cleaner.');
+            }
+            if (inch >= 8 && backing.value === 'iron') {
+                tips.push('Oversized 8–12 inch back patches are heavy. We strongly recommend sew-on backing (or tack-stitching the perimeter after pressing) so corners never lift.');
+            }
+            if (backing.value === 'peel') {
+                tips.push('Peel-and-stick adhesive is for non-washable surfaces or temporary events. Choose sew-on or iron-on for jackets and hoodies.');
+            }
+            if (backing.value === 'velcro') {
+                tips.push('Hook-and-loop adds extra thickness on top of layered felt. Single or double felt pairs best with Velcro so the badge stays flexible.');
+            }
+            if (yarn.value === 'wool') {
+                tips.push('Wool-blend yarn delivers authentic vintage matte loft—recommend spot-cleaning or dry cleaning to preserve the natural fibre.');
+            }
+            if (qty.value === '10') {
+                tips.push('No minimum order applies. Approving a small sample run locks in your digitized chenille file for fast, lower-cost reorders later.');
+            }
+            if (qty.value === '1000') {
+                tips.push('Bulk 500+ runs qualify for dedicated multi-head machine scheduling and roster/size carton sorting.');
+            }
+            if (!tips.length) {
+                tips.push('Well-balanced varsity specification: clean felt-to-yarn proportions, crisp moss-stitch legibility, and straightforward factory production.');
+            }
+            return tips.join(' ');
+        }
+
+        function render() {
+            var spec = [
+                'Product     : Custom Chenille Patches',
+                'Size        : ' + sizeLabel[size.value],
+                'Style       : ' + styleLabel[style],
+                'Felt Layers : ' + feltLabel[felt],
+                'Yarn Type   : ' + yarnLabel[yarn.value],
+                'Backing     : ' + backingLabel[backing.value],
+                'Quantity    : ' + qtyLabel[qty.value],
+                'Proof / MOQ : Free 12H digital proof · Zero MOQ'
+            ].join('\n');
+            out.textContent = spec;
+            var factor = sizeFactor[size.value] * styleFactor[style] * feltFactor[felt] * yarnFactor[yarn.value] * backingFactor[backing.value] * qtyFactor[qty.value];
+            indexEl.textContent = factor.toFixed(2) + '×';
+            advice.textContent = buildAdvice();
+            note.textContent = '';
+            return spec;
+        }
+
+        [size, yarn, backing, qty].forEach(function (el) { el.addEventListener('change', render); });
+
+        styleButtons.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                styleButtons.forEach(function (b) { b.classList.remove('is-active'); });
+                btn.classList.add('is-active');
+                style = btn.getAttribute('data-value');
+                render();
             });
         });
 
-        // Product Tabs
-        document.querySelectorAll('.tab-nav-btn').forEach(btn => {
-            btn.addEventListener('click', function() {
-                const tabId = this.getAttribute('data-tab');
-                
-                document.querySelectorAll('.tab-nav-btn').forEach(b => b.classList.remove('active'));
-                document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-                
-                this.classList.add('active');
-                document.getElementById(tabId).classList.add('active');
+        feltButtons.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                feltButtons.forEach(function (b) { b.classList.remove('is-active'); });
+                btn.classList.add('is-active');
+                felt = btn.getAttribute('data-value');
+                render();
             });
         });
+
+        $('lpCopy').addEventListener('click', function () {
+            var text = render();
+            var done = function () { note.textContent = 'Spec copied. Paste it into the Project Details field of the quote form.'; };
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
+            } else {
+                fallbackCopy(text, done);
+            }
+        });
+
+        function fallbackCopy(text, done) {
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'absolute';
+            ta.style.left = '-9999px';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); done(); }
+            catch (e) { note.textContent = 'Copy was blocked by the browser. Select the spec text above and copy it manually.'; }
+            document.body.removeChild(ta);
+        }
+
+        render();
+    })();
     </script>
 </body>
 </html>

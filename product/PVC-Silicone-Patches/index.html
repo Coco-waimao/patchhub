@@ -203,18 +203,15 @@
         }
     </style>
 
-    <!-- Product Structured Data. This is a quote-based, made-to-order item with no fixed
-         price, no verifiable reviews and no published return/shipping policy. Google requires
-         offers.price > 0 for merchant listings, so the Offer is deliberately omitted rather
-         than filling a guessed, zero or "from" price (which would be a structured-data
-         violation). The Product entity still carries name, image, material, brand, maker
-         and technical specs; merchant-listing rich results are intentionally not claimed. -->
+    <!-- Service Structured Data: B2B custom manufacturing is quote-based with no fixed SKU price.
+         Using Schema.org Service avoids GSC Product snippets / Merchant listings missing-price errors. -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Product",
-        "@id": "https://www.chinapatchfactory.com/product/PVC-Silicone-Patches/index.html#product",
-        "name": "Custom PVC Patches",
+        "@type": "Service",
+        "@id": "https://www.chinapatchfactory.com/product/PVC-Silicone-Patches/index.html#service",
+        "name": "Custom PVC Patch Manufacturing",
+        "serviceType": "Custom PVC Patches",
         "description": "Custom PVC patches in 2D or 3D, waterproof and built for outdoor gear. Free digital proof in 12 hours, no minimum order, factory direct pricing.",
         "url": "https://www.chinapatchfactory.com/product/PVC-Silicone-Patches/index.html",
         "image": [
@@ -223,22 +220,17 @@
             "https://www.chinapatchfactory.com/imgs/blog/pvc-patches-on-outdoor-gear-backpack-showing-practical-appli-de3d308e.jpg"
         ],
         "category": "Custom Patches > PVC Patches",
-        "material": "Soft polyvinyl chloride (PVC)",
-        "brand": { "@type": "Brand", "name": "ChinaPatchFactory" },
-        "manufacturer": {
-            "@type": "Organization",
-            "name": "ChinaPatchFactory",
-            "url": "https://www.chinapatchfactory.com",
-            "areaServed": "Worldwide"
+        "brand": {
+            "@type": "Brand",
+            "name": "ChinaPatchFactory"
         },
-        "additionalProperty": [
-            { "@type": "PropertyValue", "name": "Maximum colors", "value": "12 per design" },
-            { "@type": "PropertyValue", "name": "Thickness", "value": "2.5 mm to 3.5 mm" },
-            { "@type": "PropertyValue", "name": "Size range", "value": "0.5 to 8 inches" },
-            { "@type": "PropertyValue", "name": "Color matching", "value": "Pantone" },
-            { "@type": "PropertyValue", "name": "Minimum order", "value": "None" },
-            { "@type": "PropertyValue", "name": "Digital proof", "value": "Within 12 hours" }
-        ]
+        "provider": {
+            "@type": "Organization",
+            "@id": "https://www.chinapatchfactory.com/aboutus.html#organization",
+            "name": "ChinaPatchFactory",
+            "url": "https://www.chinapatchfactory.com/"
+        },
+        "areaServed": "Worldwide"
     }
     </script>
 
@@ -316,10 +308,21 @@
         "name": "Custom PVC Patches | Free Proof, No MOQ | ChinaPatchFactory",
         "description": "Custom PVC patches in 2D or 3D, waterproof and built for outdoor gear. Free digital proof in 12 hours, no minimum order, factory direct pricing.",
         "inLanguage": "en",
-        "isPartOf": { "@type": "WebSite", "@id": "https://www.chinapatchfactory.com/#website", "name": "ChinaPatchFactory" },
-        "about": { "@id": "https://www.chinapatchfactory.com/product/PVC-Silicone-Patches/index.html#product" },
-        "breadcrumb": { "@id": "https://www.chinapatchfactory.com/product/PVC-Silicone-Patches/index.html#breadcrumb" },
-        "primaryImageOfPage": { "@type": "ImageObject", "url": "https://www.chinapatchfactory.com/imgs/products/pvc-patches.jpg" }
+        "isPartOf": {
+            "@type": "WebSite",
+            "@id": "https://www.chinapatchfactory.com/#website",
+            "name": "ChinaPatchFactory"
+        },
+        "about": {
+            "@id": "https://www.chinapatchfactory.com/product/PVC-Silicone-Patches/index.html#service"
+        },
+        "breadcrumb": {
+            "@id": "https://www.chinapatchfactory.com/product/PVC-Silicone-Patches/index.html#breadcrumb"
+        },
+        "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://www.chinapatchfactory.com/imgs/products/pvc-patches.jpg"
+        }
     }
     </script>
 </head>

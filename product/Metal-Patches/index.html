@@ -3,78 +3,326 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Metal Patches | Premium Luxury Branding | ChinaPatchFactory</title>
-    <meta name="description" content="Premium metal patches with embossed or debossed designs. Perfect for high-end branding, luxury products, and collectible items.">
-    <meta name="keywords" content="metal patches, metal badges, metal emblems, embossed patches, debossed patches, luxury patches, metal labels">
+    <title>Custom Metal Patches | Luxury Badges | ChinaPatchFactory</title>
+    <meta name="description" content="Custom metal patches &amp; labels in zinc alloy, brass, and stainless steel. Embossed, engraved, or enamel finish, free 12H proof, no minimum order.">
+    <meta name="keywords" content="custom metal patches, metal clothing labels, zinc alloy badges, custom brass patches, stainless steel logo plates, embossed metal patches, engraved metal tags, luxury handbag hardware, prong-back metal labels, metal patch manufacturer">
     <meta name="author" content="ChinaPatchFactory">
     <meta name="robots" content="index, follow">
-    
+
     <!-- Open Graph -->
-    <meta property="og:title" content="Metal Patches | Premium Luxury Branding | ChinaPatchFactory">
-    <meta property="og:description" content="Premium metal patches with embossed or debossed designs. Perfect for high-end branding, luxury products, and collectible items.">
-    <meta property="og:type" content="product">
+    <meta property="og:title" content="Custom Metal Patches | Luxury Badges | ChinaPatchFactory">
+    <meta property="og:description" content="Custom metal patches &amp; labels in zinc alloy, brass, and stainless steel. Embossed, engraved, or enamel finish, free 12H proof, no minimum order.">
+    <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.chinapatchfactory.com/product/Metal-Patches/index.html">
-    <meta property="og:image" content="../../imgs/products/metal-patches.jpg">
-    
+    <meta property="og:image" content="https://www.chinapatchfactory.com/imgs/products/metal-patches.jpg">
+
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Metal Patches | Premium Luxury Branding | ChinaPatchFactory">
-    <meta name="twitter:description" content="Premium metal patches with embossed or debossed designs. Perfect for high-end branding, luxury products, and collectible items.">
-    
+    <meta name="twitter:title" content="Custom Metal Patches | Luxury Badges | ChinaPatchFactory">
+    <meta name="twitter:description" content="Custom metal patches &amp; labels in zinc alloy, brass, and stainless steel. Embossed, engraved, or enamel finish, free 12H proof, no minimum order.">
+
     <!-- Canonical URL -->
     <link rel="canonical" href="https://www.chinapatchfactory.com/product/Metal-Patches/index.html">
-    
+
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="../../favicon.ico">
-    
+
     <!-- Styles -->
     <link rel="stylesheet" href="../../css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Structured Data -->
-        <!-- Product Structured Data. Quote-based, made-to-order items: no fixed price,
-         no verifiable reviews and no published return/shipping policy. Google requires
-         offers.price > 0 for merchant listings, so the Offer and AggregateRating are
-         deliberately omitted rather than filling guessed values. -->
+
+    <!-- Page-specific styles. The page frame reuses global components (hero, section-header,
+         why-us-card, about-stats, process-steps, cta-section). Only lp-* extras live here. -->
+    <style>
+        .lp-wrap { max-width: 1180px; margin: 0 auto; padding: 0 1.5rem; }
+        .lp-section { padding: 5rem 0; }
+        .lp-section--alt { background-color: var(--bg-light); }
+        .lp-section .section-header { margin-bottom: 3rem; }
+        .lp-body p { line-height: 1.75; }
+        .lp-body a:not(.btn) { color: var(--primary-color); text-decoration: underline; text-underline-offset: 3px; }
+        .lp-body a:not(.btn):hover { color: var(--primary-dark); }
+        .lp-lead { font-size: 1.1rem; color: var(--text-light); max-width: 820px; margin: 0 auto 1.25rem; }
+        .lp-section .section-header p { max-width: 820px; margin-left: auto; margin-right: auto; }
+        .lp-eyebrow { display: inline-block; font-size: .8rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--primary-color); margin-bottom: 1rem; }
+        .lp-eyebrow--light { color: rgba(255,255,255,.85); }
+        .lp-grid { display: grid; gap: 1.75rem; }
+        .lp-grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .lp-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        .lp-grid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        .lp-card { background: #fff; padding: 2rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); transition: var(--transition); }
+        .lp-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+        .lp-card h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: .75rem; }
+        .lp-card p { color: var(--text-light); margin-bottom: 0; }
+        .lp-card ul { margin-top: .9rem; }
+        .lp-card li { position: relative; padding-left: 1.3rem; margin-bottom: .45rem; color: var(--text-light); font-size: .94rem; }
+        .lp-card li::before { content: '✓'; position: absolute; left: 0; color: var(--accent-color); font-weight: 700; }
+        .lp-card-icon { width: 60px; height: 60px; background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%); border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; }
+        .lp-card-icon i { font-size: 1.5rem; color: #fff; }
+        .lp-tag { display: inline-block; font-size: .75rem; font-weight: 800; padding: .3rem .75rem; border-radius: 999px; background: #eff6ff; color: var(--primary-color); margin-bottom: .9rem; text-transform: uppercase; letter-spacing: .04em; }
+        .lp-tag--amber { background: #fef3c7; color: #b45309; }
+        .lp-center { text-align: center; }
+        .lp-cta-row { margin-top: 2.25rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem; }
+        .lp-cta-note { font-size: .9rem; color: var(--text-muted); }
+        .lp-body .lp-cta-row .btn { text-decoration: none; }
+
+        /* Hero proof badge, same floating-badge base as the homepage price badge */
+        .lp-proof-badge { bottom: -18px; left: -22px; text-align: center; padding: .9rem 1.35rem; }
+        .lp-badge-big { display: block; font-size: 1.9rem; font-weight: 800; color: var(--primary-color); line-height: 1; }
+        .lp-badge-small { display: block; font-size: .78rem; color: var(--text-light); text-transform: uppercase; letter-spacing: .05em; margin-top: .25rem; }
+
+        /* Stats band */
+        .lp-stats .stats-grid { gap: 1.5rem; }
+        .lp-stats .stat-number { font-size: 2.8rem; }
+        .lp-stats .stat-label { font-size: 1rem; opacity: .92; }
+
+        /* Spec builder */
+        .lp-builder { background: linear-gradient(135deg, #eff6ff 0%, #e0e7ff 100%); border-top: 1px solid #dbeafe; border-bottom: 1px solid #dbeafe; }
+        .lp-builder-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+        .lp-builder-panel { background: #fff; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg); padding: 2rem; }
+        .lp-builder-panel h3 { font-size: 1.25rem; font-weight: 700; margin-bottom: 1.25rem; }
+        .lp-field { margin-bottom: 1.15rem; }
+        .lp-field label { display: block; font-size: .88rem; font-weight: 700; color: var(--text-dark); margin-bottom: .4rem; }
+        .lp-field select { width: 100%; padding: .7rem .8rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: var(--bg-light); color: var(--text-dark); font-size: .95rem; font-family: inherit; }
+        .lp-field select:focus { outline: 2px solid var(--primary-color); outline-offset: 1px; }
+        .lp-seg { display: flex; gap: .5rem; flex-wrap: wrap; }
+        .lp-seg button { flex: 1 1 90px; padding: .6rem .5rem; border: 1px solid var(--border-color); border-radius: var(--radius-md); background: #fff; color: var(--text-light); font-size: .88rem; font-weight: 600; font-family: inherit; cursor: pointer; }
+        .lp-seg button.is-active { background: var(--primary-color); border-color: var(--primary-color); color: #fff; }
+        .lp-spec-out { background: var(--bg-light); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1rem 1.1rem; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .84rem; line-height: 1.7; color: var(--text-dark); white-space: pre-wrap; margin: 0 0 1.1rem; }
+        .lp-index { display: flex; align-items: center; justify-content: space-between; gap: 1rem; background: #eff6ff; border-radius: var(--radius-md); padding: .9rem 1.1rem; margin-bottom: .9rem; }
+        .lp-index span { font-size: .9rem; font-weight: 700; color: var(--text-dark); }
+        .lp-index strong { font-size: 1.65rem; font-weight: 800; color: var(--primary-color); }
+        .lp-index-note { font-size: .84rem; color: var(--text-muted); margin: 0 0 1rem; }
+        .lp-advice { background: #fef3c7; border-left: 4px solid var(--secondary-color); border-radius: var(--radius-md); padding: 1rem 1.15rem; margin-bottom: 1.25rem; }
+        .lp-advice h4 { font-size: .9rem; font-weight: 800; color: #b45309; margin-bottom: .35rem; }
+        .lp-advice p { font-size: .88rem; color: var(--text-dark); margin: 0; }
+        .lp-builder-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+        .lp-builder .btn { text-decoration: none; }
+
+        /* Gallery */
+        .lp-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+        .lp-gallery .product-card { border-radius: var(--radius-lg); }
+        .lp-gallery .product-image { height: 220px; }
+        .lp-gallery .product-info { padding: 1.1rem 1.25rem; }
+        .lp-gallery .product-info h3 { font-size: 1rem; margin-bottom: .35rem; }
+        .lp-gallery .product-info p { font-size: .88rem; color: var(--text-light); margin: 0; }
+
+        /* Tables */
+        .lp-table-wrap { overflow-x: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); background: #fff; }
+        .lp-table { width: 100%; border-collapse: collapse; min-width: 680px; font-size: .93rem; }
+        .lp-table th, .lp-table td { padding: .95rem 1.1rem; text-align: left; border-bottom: 1px solid var(--border-color); vertical-align: top; line-height: 1.65; }
+        .lp-table thead th { background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%); color: #fff; font-weight: 700; font-size: .84rem; text-transform: uppercase; letter-spacing: .04em; }
+        .lp-table tbody tr:hover { background: #f8fbff; }
+        .lp-table tbody tr:last-child td { border-bottom: 0; }
+        .lp-table td:first-child { font-weight: 700; color: var(--text-dark); }
+        .lp-table td { color: var(--text-light); }
+
+        /* Glossary */
+        .lp-glossary { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+        .lp-glossary-item { background: #fff; border-radius: var(--radius-lg); padding: 1.5rem 1.75rem; box-shadow: var(--shadow-sm); border-left: 4px solid var(--primary-color); }
+        .lp-glossary-item dt { font-size: 1.03rem; font-weight: 800; color: var(--text-dark); margin-bottom: .45rem; }
+        .lp-glossary-item dd { font-size: .92rem; color: var(--text-light); line-height: 1.7; margin: 0; }
+
+        /* Size visual */
+        .lp-size-visual { background: #fff; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); padding: 1.75rem; margin-bottom: 2rem; }
+        .lp-size-visual svg { width: 100%; height: auto; display: block; }
+        .lp-size-figcaption { font-size: .85rem; color: var(--text-muted); text-align: center; margin-top: .75rem; }
+        .lp-size-cards .size-card { box-shadow: var(--shadow-md); }
+
+        /* Installation / care */
+        .lp-params { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin-bottom: 1.75rem; }
+        .lp-param { background: #fff; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); padding: 1.5rem; text-align: center; }
+        .lp-param .lp-param-value { display: block; font-size: 1.75rem; font-weight: 800; color: var(--primary-color); margin-bottom: .3rem; }
+        .lp-param .lp-param-label { font-size: .83rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--text-light); }
+
+        /* Checklist */
+        .lp-checklist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+        .lp-check { display: flex; gap: 1rem; background: #fff; border-radius: var(--radius-md); padding: 1.15rem 1.35rem; box-shadow: var(--shadow-sm); }
+        .lp-check i { color: var(--accent-color); font-size: 1.1rem; margin-top: .15rem; flex-shrink: 0; }
+        .lp-check strong { display: block; font-size: .96rem; color: var(--text-dark); margin-bottom: .2rem; }
+        .lp-check span { font-size: .88rem; color: var(--text-light); line-height: 1.6; }
+
+        /* Compliance */
+        .lp-compliance { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+        .lp-compliance .why-us-card { text-align: left; padding: 2rem; }
+        .lp-compliance .why-us-icon { margin: 0 0 1.25rem; width: 64px; height: 64px; }
+        .lp-compliance .why-us-icon i { font-size: 1.6rem; }
+
+        /* Ordering process: keep all four steps on one row */
+        .lp-process .process-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.75rem; align-items: start; }
+        .lp-process .process-step { max-width: none; }
+        .lp-process .process-arrow { display: none; }
+
+        /* Timeline */
+        .lp-timeline { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; position: relative; }
+        .lp-tl { background: #fff; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); padding: 1.5rem; border-top: 4px solid var(--primary-color); }
+        .lp-tl-time { font-size: .78rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--primary-color); margin-bottom: .6rem; }
+        .lp-tl h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: .5rem; }
+        .lp-tl p { font-size: .88rem; color: var(--text-light); margin: 0; line-height: 1.65; }
+
+        /* Use cases */
+        .lp-usecase { padding: 0; overflow: hidden; }
+        .lp-usecase img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+        .lp-usecase-body { padding: 1.35rem 1.5rem 1.5rem; }
+        .lp-usecase h3 { font-size: 1.08rem; }
+        .lp-usecase-link { display: inline-block; margin-top: 1rem; font-size: .88rem; font-weight: 800; }
+
+        /* FAQ */
+        .lp-faq-group { max-width: 860px; margin: 0 auto 1.75rem; }
+        .lp-faq-group h3 { font-size: .88rem; text-transform: uppercase; letter-spacing: .1em; color: var(--primary-color); margin-bottom: .85rem; }
+        .lp-faq details { background: #fff; border-radius: var(--radius-md); box-shadow: var(--shadow-sm); margin-bottom: .65rem; overflow: hidden; }
+        .lp-faq summary { cursor: pointer; padding: 1.05rem 1.3rem; font-weight: 700; font-size: .98rem; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+        .lp-faq summary::-webkit-details-marker { display: none; }
+        .lp-faq summary::after { content: "\f067"; font-family: "Font Awesome 6 Free"; font-weight: 900; font-size: .8rem; color: var(--primary-color); flex-shrink: 0; }
+        .lp-faq details[open] summary::after { content: "\f068"; }
+        .lp-faq details[open] summary { border-bottom: 1px solid var(--border-color); }
+        .lp-faq details p { padding: 1.05rem 1.3rem 1.15rem; margin: 0; font-size: .94rem; color: var(--text-light); }
+
+        /* Related */
+        .lp-related { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
+        .lp-related a { display: block; background: #fff; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-sm); text-decoration: none !important; transition: var(--transition); }
+        .lp-related a:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+        .lp-related img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+        .lp-related span { display: block; padding: .9rem 1.1rem; font-weight: 700; font-size: .93rem; color: var(--text-dark); }
+
+        @media (max-width: 980px) {
+            .lp-builder-grid, .lp-grid--4, .lp-gallery, .lp-timeline, .lp-related, .lp-process .process-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .lp-grid--3, .lp-compliance, .lp-params { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .lp-proof-badge { left: 0; }
+        }
+        .lp-table-hint { display: none; font-size: .8rem; color: var(--text-muted); margin-bottom: .6rem; }
+        @media (max-width: 640px) {
+            .lp-section { padding: 3.25rem 0; }
+            .lp-builder-grid, .lp-grid--2, .lp-grid--3, .lp-grid--4, .lp-gallery, .lp-glossary, .lp-checklist, .lp-params, .lp-compliance, .lp-timeline, .lp-related, .lp-size-cards.size-cards, .lp-process .process-steps { grid-template-columns: 1fr; }
+            .lp-stats .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .lp-table-hint { display: block; }
+            .hero-content { gap: 2rem; }
+            .header-content { gap: .5rem; }
+            .logo-text { font-size: 1.1rem; }
+            .header-actions { gap: .5rem; flex-shrink: 0; }
+            .header-actions .btn { padding: .5rem .7rem; font-size: .78rem; }
+        }
+    </style>
+
+    <!-- Service Structured Data: B2B custom manufacturing is quote-based with no fixed SKU price.
+         Using Schema.org Service avoids GSC Product snippets / Merchant listings missing-price errors. -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Product",
-        "name": "Metal Patches",
-        "image": "../../imgs/products/metal-patches.jpg",
-        "description": "Premium metal patches with embossed or debossed designs. Perfect for high-end branding, luxury products, and collectible items.",
+        "@type": "Service",
+        "@id": "https://www.chinapatchfactory.com/product/Metal-Patches/index.html#service",
+        "name": "Custom Metal Patch Manufacturing",
+        "serviceType": "Custom Metal Patches",
+        "description": "Custom metal patches & labels in zinc alloy, brass, and stainless steel. Embossed, engraved, or enamel finish, free 12H proof, no minimum order.",
+        "url": "https://www.chinapatchfactory.com/product/Metal-Patches/index.html",
+        "image": [
+            "https://www.chinapatchfactory.com/imgs/products/metal-patches.jpg",
+            "https://www.chinapatchfactory.com/imgs/blog/close-up-metal-patch-embossed-details-metallic-finish-luxury-d75e0037.jpg",
+            "https://www.chinapatchfactory.com/imgs/blog/luxury-metal-patches-premium-branding-embossed-logo-craftsma-ecd02206.jpg"
+        ],
+        "category": "Custom Patches > Metal Patches",
         "brand": {
             "@type": "Brand",
             "name": "ChinaPatchFactory"
-        }
+        },
+        "provider": {
+            "@type": "Organization",
+            "@id": "https://www.chinapatchfactory.com/aboutus.html#organization",
+            "name": "ChinaPatchFactory",
+            "url": "https://www.chinapatchfactory.com/"
+        },
+        "areaServed": "Worldwide"
     }
     </script>
-    
-    <!-- Breadcrumb Structured Data -->
+
+    <!-- FAQPage: questions and answers match the visible FAQ below -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "What alloys are used to make custom metal patches?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Most custom metal patches are produced in zinc alloy (Zamak), solid brass, stainless steel, or anodized aluminum. Zinc alloy is the default for 3D sculpted relief, complex cut-outs, and handbag hardware because it casts cleanly into fine mould cavities. Brass is preferred for sharp die-struck crests and heirloom weight, stainless steel is chosen for corrosion-proof brushed tags, and aluminum works when low garment weight is critical." }
+            },
+            {
+                "@type": "Question",
+                "name": "Will custom metal patches rust, tarnish, or stain garments in the wash?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Base alloys are electroplated and sealed with a clear protective lacquer so they resist moisture, sweat, and everyday oxidation. For garments that go through frequent domestic washing, stainless steel or nickel-free plated zinc alloy with a protective clear coat holds up best. Hand washing or cold gentle cycles inside a mesh bag further protect both the plating finish and surrounding fabric." }
+            },
+            {
+                "@type": "Question",
+                "name": "What is the difference between die-struck and die-cast metal patches?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Die-struck patches are stamped from solid brass, copper, or iron sheet using high-pressure steel dies, producing razor-sharp 2D recessed lines and clean flat edges. Die-cast patches inject molten zinc alloy into a custom steel mould, making it possible to sculpt multi-level 3D contours, deep undercuts, internal cut-outs, and integrated back prongs in a single piece." }
+            },
+            {
+                "@type": "Question",
+                "name": "Can you add Pantone enamel colours or matte black finishes to metal labels?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. Recessed cavities in die-struck or die-cast metal patches can be hand-filled with soft enamel or polished hard enamel matched to Pantone solid coated references. For stealth or minimalist luxury branding, we also offer matte black electroplating, brushed gunmetal, antique brass, and satin nickel finishes with or without recessed colour fill." }
+            },
+            {
+                "@type": "Question",
+                "name": "How are metal patches attached to handbags, denim, and headwear?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Attachment depends on the substrate thickness. Handbags, structured leather goods, and luggage panels typically use fold-over bendable prongs with a slotted metal washer plate or threaded Chicago screw studs. Denim, knitwear, and apparel hems usually take perimeter sew-on holes or end-hole bar-tack plates. Caps and rigid display surfaces can also use 3M industrial adhesive or concealed magnetic backings." }
+            },
+            {
+                "@type": "Question",
+                "name": "Are nickel-free and lead-free custom metal patches available for EU and US compliance?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. We can specify nickel-free plating and low-lead brass or zinc alloy substrates when your apparel or accessory line must meet REACH, RoHS, or CPSIA standards. State your compliance requirements at the quote stage so our foundry selects the compliant alloy and plating bath before cutting the mould." }
+            },
+            {
+                "@type": "Question",
+                "name": "Is there a minimum order quantity, and how quickly do I receive a proof?",
+                "acceptedAnswer": { "@type": "Answer", "text": "There is no minimum order quantity. You can order a small sampling batch for a luxury capsule collection or scale directly to thousands of production units. We deliver a free 2D/3D digital proof showing dimensions, alloy, plating tone, and back hardware within 12 hours, with unlimited revisions before tooling begins." }
+            },
+            {
+                "@type": "Question",
+                "name": "What factors determine the wholesale price of custom metal patches?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Unit cost is driven by base alloy, plate dimensions and thickness, manufacturing method (die-struck, 3D die-cast, or laser engraved), plating finish, enamel colour count, attachment hardware, and order quantity. Because metal badges require a custom steel mould or stamping die, spreading that one-off tooling fee across larger wholesale runs lowers the per-piece price significantly." }
+            }
+        ]
+    }
+    </script>
+
+    <!-- BreadcrumbList -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
+        "@id": "https://www.chinapatchfactory.com/product/Metal-Patches/index.html#breadcrumb",
         "itemListElement": [
-            {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://www.chinapatchfactory.com"
-            },
-            {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Products",
-                "item": "https://www.chinapatchfactory.com/product.html"
-            },
-            {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "Metal Patches",
-                "item": "https://www.chinapatchfactory.com/product/Metal-Patches/index.html"
-            }
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.chinapatchfactory.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.chinapatchfactory.com/product.html" },
+            { "@type": "ListItem", "position": 3, "name": "Custom Metal Patches", "item": "https://www.chinapatchfactory.com/product/Metal-Patches/index.html" }
         ]
+    }
+    </script>
+
+    <!-- WebPage -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://www.chinapatchfactory.com/product/Metal-Patches/index.html#webpage",
+        "url": "https://www.chinapatchfactory.com/product/Metal-Patches/index.html",
+        "name": "Custom Metal Patches | Luxury Badges | ChinaPatchFactory",
+        "description": "Custom metal patches & labels in zinc alloy, brass, and stainless steel. Embossed, engraved, or enamel finish, free 12H proof, no minimum order.",
+        "inLanguage": "en",
+        "isPartOf": {
+            "@type": "WebSite",
+            "@id": "https://www.chinapatchfactory.com/#website",
+            "name": "ChinaPatchFactory"
+        },
+        "about": {
+            "@id": "https://www.chinapatchfactory.com/product/Metal-Patches/index.html#service"
+        },
+        "breadcrumb": {
+            "@id": "https://www.chinapatchfactory.com/product/Metal-Patches/index.html#breadcrumb"
+        },
+        "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://www.chinapatchfactory.com/imgs/products/metal-patches.jpg"
+        }
     }
     </script>
 </head>
@@ -116,7 +364,7 @@
                     </ul>
                 </nav>
                 <div class="header-actions">
-                    <a href="../../index.html#quote" class="btn btn-primary">Get Free Quote</a>
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Get Free Quote</a>
                     <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
                         <span></span>
                         <span></span>
@@ -136,360 +384,801 @@
                     <li class="separator"><i class="fas fa-chevron-right"></i></li>
                     <li><a href="../../product.html">Products</a></li>
                     <li class="separator"><i class="fas fa-chevron-right"></i></li>
-                    <li aria-current="page">Metal Patches</li>
+                    <li aria-current="page">Custom Metal Patches</li>
                 </ol>
             </nav>
         </div>
     </div>
 
-    <!-- Product Detail Section -->
-    <section class="product-detail">
-        <div class="container">
-            <div class="product-detail-grid">
-                <!-- Product Images -->
-                <div class="product-images">
-                    <div class="main-image">
-                        <img src="../../imgs/products/metal-patches.jpg" alt="Metal Patches" id="mainImage">
-                    </div>
-                    <div class="thumbnail-gallery">
-                        <div class="thumbnail active" data-image="../../imgs/products/metal-patches.jpg">
-                            <img src="../../imgs/products/metal-patches.jpg" alt="Metal Patches 1">
-                        </div>
-                        <!--
-                        <div class="thumbnail" data-image="../../imgs/products/embroidered-patches.jpg">
-                        <img src="../../imgs/products/embroidered-patches.jpg" alt="Metal Patches 2">
-                        </div>
-                        -->
-                        <!--
-                        <div class="thumbnail" data-image="../../imgs/products/woven-patches.jpg">
-                        <img src="../../imgs/products/woven-patches.jpg" alt="Metal Patches 3">
-                        </div>
-                        -->
-                        <!--
-                        <div class="thumbnail" data-image="../../imgs/products/leather-patches.jpg">
-                        <img src="../../imgs/products/leather-patches.jpg" alt="Metal Patches 4">
-                        </div>
-                        -->
-                    </div>
-                </div>
+    <main id="main-content" class="lp-body">
 
-                <!-- Product Info -->
-                <div class="product-info-detail">
-                    <div class="product-header">
-                        <span class="product-category-tag">Specialty</span>
+        <!-- 1. Hero -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>Custom Metal Patches<br> <span class="highlight">Built for Luxury</span></h1>
+                        <p class="hero-subtitle">Precision-cast zinc alloy, solid brass, and brushed stainless steel patches engineered for luxury handbags, designer outerwear, headwear, and corporate branding. Crisp embossed relief, hand-finished plating, and hardware backings built to outlast the garment.</p>
+                        <div class="hero-features">
+                            <div class="feature-item"><i class="fas fa-gem"></i><span>Zinc Alloy, Brass &amp; Steel</span></div>
+                            <div class="feature-item"><i class="fas fa-layer-group"></i><span>Embossed, Engraved &amp; Enamel</span></div>
+                            <div class="feature-item"><i class="fas fa-boxes"></i><span>No Minimum Qty</span></div>
+                        </div>
+                        <div class="hero-cta">
+                            <a href="../../index.html#quote" class="btn btn-primary btn-large" data-seo="cta">Get Free Quote <i class="fas fa-arrow-right"></i></a>
+                            <a href="#spec-builder" class="btn btn-secondary btn-large" data-seo="cta">Build Your Metal Spec</a>
+                        </div>
+                        <div class="trust-badges">
+                            <div class="badge"><i class="fas fa-bolt"></i><span>12H Free Proof</span></div>
+                            <div class="badge"><i class="fas fa-industry"></i><span>Factory Direct</span></div>
+                            <div class="badge"><i class="fas fa-shield-alt"></i><span>Anti-Tarnish Seal</span></div>
+                        </div>
                     </div>
-                    
-                    <h1>Metal Patches</h1>
-                    
-                    <p class="product-short-desc">Premium metal patches with embossed or debossed designs. Perfect for high-end branding, luxury products, and collectible items.</p>
-                    
-                    <div class="product-actions">
-                        <a href="../../index.html#quote" class="btn btn-primary btn-large">
-                            <i class="fas fa-calculator"></i> Get Custom Quote
-                        </a>
-                        <a href="../../index.html#quote" class="btn btn-outline btn-large">
-                            <i class="fas fa-paper-plane"></i> Request Free Sample
-                        </a>
-                    </div>
-
-                    <div class="product-benefits">
-                        <div class="benefit-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>No minimum order quantity</span>
-                        </div>
-                        <div class="benefit-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Free digital proof in 12 hours</span>
-                        </div>
-                        <div class="benefit-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Factory direct wholesale prices</span>
-                        </div>
-                        <div class="benefit-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Worldwide shipping via DHL/FedEx</span>
+                    <div class="hero-image">
+                        <div class="hero-image-wrapper">
+                            <img src="../../imgs/products/metal-patches.jpg" alt="Custom metal patches with embossed logo relief and luxury electroplated metallic finish" fetchpriority="high">
+                            <div class="floating-badge lp-proof-badge">
+                                <span class="lp-badge-big">12H</span>
+                                <span class="lp-badge-small">Free digital proof</span>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Product Tabs -->
-    <section class="product-tabs-section">
-        <div class="container">
-            <div class="product-tabs">
-                <div class="tab-nav">
-                    <button class="tab-nav-btn active" data-tab="overview">Overview</button>
-                    <button class="tab-nav-btn" data-tab="specifications">Specifications</button>
-                    <button class="tab-nav-btn" data-tab="reviews">Reviews &amp; Samples</button>
-                    <button class="tab-nav-btn" data-tab="faq">FAQ</button>
+        <!-- 2. Service stats band -->
+        <section class="about-stats lp-stats" aria-label="Service commitments">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item"><span class="stat-number">12H</span><span class="stat-label">Free Digital Proof</span></div>
+                    <div class="stat-item"><span class="stat-number">0</span><span class="stat-label">Minimum Order Qty</span></div>
+                    <div class="stat-item"><span class="stat-number">8+</span><span class="stat-label">Plating Finishes</span></div>
+                    <div class="stat-item"><span class="stat-number">100%</span><span class="stat-label">Factory Direct</span></div>
                 </div>
+            </div>
+        </section>
 
-                <div class="tab-content">
-                    <!-- Overview Tab -->
-                    <div class="tab-panel active" id="overview">
-                        <div class="overview-grid">
-                            <div class="overview-content">
-                                <h2>About Metal Patches</h2>
-                                <p>Metal Patches offer a unique and distinctive solution for your custom patch needs. With premium luxury finish and exceptional quality, these patches are perfect for applications that demand something beyond the ordinary.</p>
-                                
-                                <p>At ChinaPatchFactory, we specialize in creating metal patches with attention to detail and quality craftsmanship. Whether you're looking for luxury brands or premium alcohol, our metal patches deliver outstanding results. Learn more about metalworking on <a href='https://en.wikipedia.org/wiki/Metalworking' target='_blank' rel='noopener noreferrer'>Wikipedia</a>.</p>
-                                
-                                <h3>Key Features</h3>
-                                <ul class="feature-list">
-                                    <li><i class="fas fa-check"></i> <strong>Premium Luxury Finish:</strong> Elevates any product to luxury status</li>
-                                    <li><i class="fas fa-check"></i> <strong>Embossed/Debossed:</strong> Raised or recessed designs for tactile appeal</li>
-                                    <li><i class="fas fa-check"></i> <strong>Multiple Metals:</strong> Brass, copper, nickel, gold, silver options</li>
-                                    <li><i class="fas fa-check"></i> <strong>Exceptional Durability:</strong> Metal construction ensures longevity</li>
-                                    <li><i class="fas fa-check"></i> <strong>Collectible Appeal:</strong> Highly sought after for premium products</li>
-                                    
-                                </ul>
-
-                                <h3>Best Uses</h3>
-                                <div class="use-cases">
-                                    <div class="use-case">
-                                        <i class="fas fa-gem"></i>
-                                        <span>Luxury Brands</span>
-                                    </div>
-                                    <div class="use-case">
-                                        <i class="fas fa-wine-bottle"></i>
-                                        <span>Premium Alcohol</span>
-                                    </div>
-                                    <div class="use-case">
-                                        <i class="fas fa-crown"></i>
-                                        <span>Collectibles & Memorabilia</span>
-                                    </div>
-                                    <div class="use-case">
-                                        <i class="fas fa-suitcase"></i>
-                                        <span>High-End Luggage</span>
-                                    </div>
-                                    <div class="use-case">
-                                        <i class="fas fa-tshirt"></i>
-                                        <span>Designer Apparel</span>
-                                    </div>
-                                    <div class="use-case">
-                                        <i class="fas fa-trophy"></i>
-                                        <span>Awards & Recognition</span>
-                                    </div>
-                                    
-                                </div>
-                            </div>
-                            <div class="overview-image">
-                                <img src="../../imgs/products/metal-patches.jpg" alt="Metal Patches Detail">
-                            </div>
-                        </div>
+        <!-- 3. Why Custom Metal Patches -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Material &amp; Presence</span>
+                    <h2>Why Brands Choose Custom Metal Patches</h2>
+                    <p>When a stitched emblem feels too casual and rubber feels too utilitarian, custom metal patches deliver unmistakable tactile weight. Cast from zinc alloy, stamped from solid <a href="https://en.wikipedia.org/wiki/Brass" target="_blank" rel="noopener">brass</a>, or laser-etched onto stainless steel and aluminum, a metal badge turns a logo into permanent product hardware.</p>
+                </div>
+                <div class="lp-grid lp-grid--4">
+                    <div class="why-us-card">
+                        <div class="why-us-icon"><i class="fas fa-weight-hanging"></i></div>
+                        <h3>Luxury tactile weight</h3>
+                        <p>Customers feel the difference before they read the brand name. Solid metal plates signal craftsmanship on handbags, tailored coats, luggage, and premium spirits packaging.</p>
                     </div>
-
-                    <!-- Specifications Tab -->
-                    <div class="tab-panel" id="specifications">
-                        <h2>Technical Specifications</h2>
-                        <div class="specs-grid">
-                            <div class="spec-card">
-                                <h3>Materials</h3>
-                                <table class="spec-table">
-                                    <tr>
-                                        <td>Base Metal</td>
-                                        <td>Brass, copper, or iron</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Plating</td>
-                                        <td>Gold, silver, nickel, antique finishes</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Thickness</td>
-                                        <td>0.5mm - 1.5mm</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Backing</td>
-                                        <td>Adhesive, pins, or sew-on</td>
-                                    </tr>
-                                    
-                                </table>
-                            </div>
-                            <div class="spec-card">
-                                <h3>Size & Dimensions</h3>
-                                <table class="spec-table">
-                                    <tr>
-                                        <td>Minimum Size</td>
-                                        <td>0.75" x 0.75"</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Maximum Size</td>
-                                        <td>8" x 8"</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Standard Sizes</td>
-                                        <td>1.5", 2", 2.5", 3", 3.5"</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Custom Shapes</td>
-                                        <td>Die-cut to any shape</td>
-                                    </tr>
-                                    
-                                </table>
-                            </div>
-                            <div class="spec-card">
-                                <h3>Decoration Options</h3>
-                                <table class="spec-table">
-                                    <tr>
-                                        <td>Embossed</td>
-                                        <td>Raised design from surface</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Debossed</td>
-                                        <td>Recessed/impressed design</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Enamel Filled</td>
-                                        <td>Colored enamel in recessed areas</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Printed</td>
-                                        <td>Full color printing on metal</td>
-                                    </tr>
-                                    
-                                </table>
-                            </div>
-                            <div class="spec-card">
-                                <h3>Attachment Options</h3>
-                                <table class="spec-table">
-                                    <tr>
-                                        <td>Pin Back</td>
-                                        <td>Butterfly clutch pin</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Adhesive</td>
-                                        <td>3M or industrial adhesive</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Sew-On</td>
-                                        <td>Holes for stitching</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Magnetic</td>
-                                        <td>Magnetic backing</td>
-                                    </tr>
-                                    
-                                </table>
-                            </div>
-                            
-                        </div>
+                    <div class="why-us-card">
+                        <div class="why-us-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h3>Scratch &amp; wear resistance</h3>
+                        <p>Electroplated surfaces sealed with clear protective lacquer resist everyday scuffing, UV fading, and edge fraying. Unlike thread, metal edges never unravel or pill.</p>
                     </div>
-
-                    <!-- Reviews panel: no unverifiable ratings or testimonials are published. -->
-                    <div class="tab-panel" id="reviews">
-                        <h2>Reviews &amp; Samples</h2>
-                        <p style="margin-bottom:1rem;">We do not publish star ratings or customer testimonials until we have verifiable, consented feedback behind them. Instead of a number we cannot substantiate, here is what we can put in your hands before you commit: a free digital proof within 12 hours, a physical pre-production sample on request, and a written spec sheet for your exact size, colours and backing.</p>
-                        <p>Every patch is made to order against an approved proof, so the run you receive matches the sample you signed off. Ask for a sample or a reference job in your quote request.</p>
-                        <a href="../../index.html#quote" class="btn btn-primary">Request a Sample &amp; Quote</a>
+                    <div class="why-us-card">
+                        <div class="why-us-icon"><i class="fas fa-drafting-compass"></i></div>
+                        <h3>Micro-level logo crispness</h3>
+                        <p>CNC-cut steel moulds and precision stamping dies reproduce hairline serifs, recessed borders, and sculpted 3D crests down to 0.3 mm line weights without stitch distortion.</p>
                     </div>
-
-                    <!-- FAQ Tab -->
-                    <div class="tab-panel" id="faq">
-                        <h2>Frequently Asked Questions</h2>
-                        <div class="faq-list">
-                            <div class="faq-item">
-                                <button class="faq-question">
-                                    <span>What is the difference between embossed and debossed?</span>
-                                    <i class="fas fa-chevron-down"></i>
-                                </button>
-                                <div class="faq-answer">
-                                    <p>Embossed means the design is raised from the surface of the metal, creating a three-dimensional effect. Debossed means the design is recessed or pressed into the metal. Both techniques create a tactile, premium appearance.</p>
-                                </div>
-                            </div>
-                            <div class="faq-item">
-                                <button class="faq-question">
-                                    <span>What metals and finishes are available?</span>
-                                    <i class="fas fa-chevron-down"></i>
-                                </button>
-                                <div class="faq-answer">
-                                    <p>We offer base metals including brass, copper, and iron, with plating options such as gold, silver, nickel, black nickel, and various antique finishes. Each finish creates a different aesthetic - from bright and modern to aged and vintage.</p>
-                                </div>
-                            </div>
-                            <div class="faq-item">
-                                <button class="faq-question">
-                                    <span>How do I attach metal patches?</span>
-                                    <i class="fas fa-chevron-down"></i>
-                                </button>
-                                <div class="faq-answer">
-                                    <p>Metal patches can be attached in several ways depending on your application: pin backing with butterfly clutches for temporary attachment, adhesive for permanent application, or holes for sewing. We can recommend the best attachment method based on how you plan to use the patch.</p>
-                                </div>
-                            </div>
-                            <div class="faq-item">
-                                <button class="faq-question">
-                                    <span>Are metal patches durable?</span>
-                                    <i class="fas fa-chevron-down"></i>
-                                </button>
-                                <div class="faq-answer">
-                                    <p>Metal patches are extremely durable! They won't fade, tear, or wear out like fabric patches. With proper care (avoiding harsh chemicals and excessive moisture), metal patches can last for decades and even become heirloom pieces.</p>
-                                </div>
-                            </div>
-                            
-                        </div>
+                    <div class="why-us-card">
+                        <div class="why-us-icon"><i class="fas fa-cubes"></i></div>
+                        <h3>Four base alloys on hand</h3>
+                        <p>Choose zinc alloy for 3D sculpted contours, brass for sharp die-struck crests, stainless steel for brushed minimalist tags, or anodized aluminum when low garment weight matters.</p>
                     </div>
                 </div>
+                <p class="lp-lead lp-center" style="margin-top:2rem;">Exploring how fashion houses and heritage labels integrate metal hardware into their identity? Read our guide on <a href="../../blog/metal-patches-luxury-branding.html">metal patches for luxury branding</a> for real-world positioning insights.</p>
+            </div>
+        </section>
+
+        <!-- 4. Interactive Metal Patch Spec Builder -->
+        <section class="lp-section lp-builder" id="spec-builder">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Interactive Tool</span>
+                    <h2>Build Your Metal Patch Spec</h2>
+                    <p>Metal hardware pricing depends on alloy density, tooling method, plating bath, and back fasteners. Configure your target specification below to see a structured spec sheet, a relative unit-cost indicator, and practical foundry advice before requesting a formal quote.</p>
+                </div>
+                <div class="lp-builder-grid">
+                    <div class="lp-builder-panel">
+                        <h3><i class="fas fa-sliders-h" style="color:var(--primary-color);margin-right:.5rem;"></i> Configure your hardware</h3>
+                        <div class="lp-field">
+                            <label for="lpAlloy">Base alloy</label>
+                            <select id="lpAlloy">
+                                <option value="zinc" selected>Zinc alloy (Zamak) — best for 3D relief &amp; custom shapes</option>
+                                <option value="brass">Solid brass — crisp die-struck detail &amp; heirloom weight</option>
+                                <option value="steel">Stainless steel — corrosion-proof brushed flat plates</option>
+                                <option value="aluminum">Aluminum — lightweight for thin apparel &amp; caps</option>
+                            </select>
+                        </div>
+                        <div class="lp-field">
+                            <label for="lpFinish">Plating &amp; surface finish</label>
+                            <select id="lpFinish">
+                                <option value="antique-brass" selected>Antique brass (hand-relieved)</option>
+                                <option value="polished-gold">Polished gold (mirror lustre)</option>
+                                <option value="brushed-nickel">Brushed satin nickel</option>
+                                <option value="matte-black">Matte black electroplating</option>
+                                <option value="gunmetal">Dark gunmetal / black nickel</option>
+                                <option value="antique-bronze">Antique bronze</option>
+                            </select>
+                        </div>
+                        <div class="lp-field">
+                            <label>Manufacturing process</label>
+                            <div class="lp-seg" id="lpProcess">
+                                <button type="button" class="is-active" data-value="Die-Struck">Die-Struck</button>
+                                <button type="button" data-value="3D Die-Cast">3D Cast</button>
+                                <button type="button" data-value="Laser Engraved">Laser</button>
+                                <button type="button" data-value="Soft Enamel">Enamel</button>
+                            </div>
+                        </div>
+                        <div class="lp-field">
+                            <label for="lpAttach">Attachment hardware</label>
+                            <select id="lpAttach">
+                                <option value="sew-holes" selected>Sew-on perimeter / end holes</option>
+                                <option value="prongs">Bendable prongs + metal backplate</option>
+                                <option value="screw">Chicago screw / threaded rivet studs</option>
+                                <option value="magnetic">Concealed magnetic backing</option>
+                                <option value="3m">Industrial 3M adhesive backing</option>
+                            </select>
+                        </div>
+                        <div class="lp-field">
+                            <label for="lpSize">Plate size (longest side)</label>
+                            <select id="lpSize">
+                                <option value="0.75">0.75 inch (19 mm) — micro hem or pocket tag</option>
+                                <option value="1.5" selected>1.5 inches (38 mm) — handbag, denim or cap plate</option>
+                                <option value="2.5">2.5 inches (63 mm) — outerwear sleeve or luggage crest</option>
+                                <option value="3.5">3.5 inches (89 mm) — oversized statement badge</option>
+                            </select>
+                        </div>
+                        <div class="lp-field">
+                            <label for="lpQty">Order quantity</label>
+                            <select id="lpQty">
+                                <option value="25">1–49 pieces (prototype / capsule run)</option>
+                                <option value="100" selected>50–299 pieces (boutique production)</option>
+                                <option value="500">300–999 pieces (wholesale tier)</option>
+                                <option value="2000">1,000+ pieces (factory bulk run)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="lp-builder-panel">
+                        <h3><i class="fas fa-clipboard-list" style="color:var(--primary-color);margin-right:.5rem;"></i> Your specification</h3>
+                        <pre class="lp-spec-out" id="lpSpecOut" aria-live="polite"></pre>
+                        <div class="lp-index">
+                            <span>Relative unit-cost indicator</span>
+                            <strong id="lpIndex">1.00×</strong>
+                        </div>
+                        <p class="lp-index-note">Disclaimer: This indicator is not a formal price quote. It illustrates how your alloy, process, finish, and volume choices shift relative unit cost compared to a 1.5 inch die-struck zinc alloy patch with sew-on holes in a 50–299 piece run. Final quotes are confirmed from your artwork.</p>
+                        <div class="lp-advice">
+                            <h4><i class="fas fa-lightbulb"></i> Foundry production note</h4>
+                            <p id="lpAdvice"></p>
+                        </div>
+                        <div class="lp-builder-actions">
+                            <button type="button" class="btn btn-outline" id="lpCopy"><i class="fas fa-copy"></i> Copy spec</button>
+                            <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Send spec for a quote <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <p class="lp-index-note" id="lpCopyNote" style="margin-top:.8rem;margin-bottom:0;"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Real Production Gallery -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Production Showcase</span>
+                    <h2>Custom Metal Patches Gallery: Real Foundry Finishes</h2>
+                    <p>Inspect how recessed lettering, brushed grain, antique hand-relieving, and crisp bevelled edges read under real light. Use these production references to decide between flat engraved plates, multi-level cast emblems, and minimalist brand tags.</p>
+                </div>
+                <div class="lp-gallery">
+                    <article class="product-card">
+                        <div class="product-image"><img src="../../imgs/blog/close-up-metal-patch-embossed-details-metallic-finish-luxury-d75e0037.jpg" alt="Close-up of a custom metal patch showing embossed logo details and luxury metallic finish" loading="lazy"></div>
+                        <div class="product-info"><h3>Embossed metallic relief</h3><p>Crisp raised lettering with sharp shoulder walls and satin surface sheen.</p></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="../../imgs/blog/luxury-metal-patches-premium-branding-embossed-logo-craftsma-ecd02206.jpg" alt="Luxury custom metal patches crafted for premium apparel and leather goods branding" loading="lazy"></div>
+                        <div class="product-info"><h3>Luxury handbag &amp; apparel hardware</h3><p>Precision bevels and uniform electroplating tailored for high-end retail lines.</p></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="../../imgs/blog/metal-patch-manufacturing-process-factory-traditional-crafts-ebc63013.jpg" alt="Metal patch manufacturing process inside the factory combining tooling and hand finishing" loading="lazy"></div>
+                        <div class="product-info"><h3>Factory tooling &amp; finishing</h3><p>In-house mould making, hand buffing, and plating quality inspection.</p></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="../../imgs/blog/minimalist-apparel-brand-labels.jpg" alt="Minimalist metal apparel brand labels designed for clean garment hems and pockets" loading="lazy"></div>
+                        <div class="product-info"><h3>Minimalist garment tags</h3><p>Slim sew-on plates engineered for denim waistbands, cuffs, and knit hems.</p></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="../../imgs/blog/corporate-logo-patches-branding-hero.jpg" alt="Corporate logo patches and metal badges for executive uniforms and brand identity" loading="lazy"></div>
+                        <div class="product-info"><h3>Corporate &amp; uniform crests</h3><p>Consistent Pantone-matched enamel and plated emblems for brand teams.</p></div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-image"><img src="../../imgs/blog/fashion-brand-patches-trends-hero.jpg" alt="Contemporary fashion brand patches combining metallic hardware with modern outerwear" loading="lazy"></div>
+                        <div class="product-info"><h3>Designer streetwear &amp; outerwear</h3><p>Matte black, gunmetal, and antique brass finishes built for modern collections.</p></div>
+                    </article>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Request Your Free Proof <i class="fas fa-arrow-right"></i></a>
+                    <span class="lp-cta-note">Free digital proof within 12 hours. Unlimited revisions before mould cutting.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Manufacturing Processes -->
+        <section class="lp-section lp-section--alt">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Metalworking Methods</span>
+                    <h2>Die-Struck vs Die-Cast vs Laser-Engraved vs Enamel Fill</h2>
+                    <p>Selecting the right forming method matters as much as choosing the alloy. Each process produces distinct edge geometry, depth capability, and tooling economics.</p>
+                </div>
+                <div class="lp-grid lp-grid--2">
+                    <div class="lp-card">
+                        <span class="lp-tag">Die-Struck · Crisp 2D Relief</span>
+                        <h3>Die-struck (stamped) metal patches</h3>
+                        <p>A hardened steel die stamps your artwork into solid brass, copper, or iron sheet under heavy hydraulic tonnage. Because the metal is compressed rather than poured, recessed backgrounds and raised metal borders come out razor-sharp with a dense, heirloom feel.</p>
+                        <ul>
+                            <li>Best for flat 2D logos, monograms, and heritage crests</li>
+                            <li>Clean vertical sidewalls and crisp fine typography</li>
+                            <li>Ideal foundation for brushed satin or high-polish plating</li>
+                        </ul>
+                    </div>
+                    <div class="lp-card">
+                        <span class="lp-tag">3D Die-Cast · Sculpted Depth</span>
+                        <h3>3D die-cast zinc alloy patches</h3>
+                        <p>Molten zinc alloy is injected under high pressure into a custom CNC-engraved steel mould through industrial <a href="https://en.wikipedia.org/wiki/Die_casting" target="_blank" rel="noopener">die casting</a>. This unlocks sculpted multi-level contours, curved domes, internal cut-out windows, and integrally cast prongs or screw bosses on the reverse.</p>
+                        <ul>
+                            <li>Best for 3D mascots, emblems, and bespoke silhouettes</li>
+                            <li>Supports open cut-outs without extra punching dies</li>
+                            <li>Cost-effective for intricate luxury handbag hardware</li>
+                        </ul>
+                    </div>
+                    <div class="lp-card">
+                        <span class="lp-tag lp-tag--amber">Laser-Engraved · Minimalist</span>
+                        <h3>Laser-engraved &amp; chemically etched plates</h3>
+                        <p>A precision fibre laser or acid-etching bath marks flat stainless steel, brass, or anodized aluminum blanks. There is no 3D stamping die required for standard rectangular or circular tags, making laser engraving fast for serialised pieces, QR codes, or minimalist wordmarks.</p>
+                        <ul>
+                            <li>Lowest tooling barrier for standard geometric tags</li>
+                            <li>Ultra-fine detail down to micro text and edition numbers</li>
+                            <li>Clean flat profile that never snags delicate knitwear</li>
+                        </ul>
+                    </div>
+                    <div class="lp-card">
+                        <span class="lp-tag lp-tag--amber">Colour Fill · Soft &amp; Hard Enamel</span>
+                        <h3>Enamel-filled metal badges</h3>
+                        <p>Recessed zones in a die-struck or die-cast badge are filled with liquid resin pigment and kiln-cured. Soft enamel leaves a tactile step between raised metal walls and recessed colour; imitation hard enamel (cloisonné style) is ground flat and polished smooth like jewellery.</p>
+                        <ul>
+                            <li>Pantone-matched brand colours locked inside metal cells</li>
+                            <li>Optional clear epoxy dome for extra scratch protection</li>
+                            <li>Combines metallic prestige with high-contrast legibility</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Compare Processes for Your Logo <i class="fas fa-arrow-right"></i></a>
+                    <span class="lp-cta-note">Send your artwork and our engineers will recommend the cleanest forming method.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Plating & Surface Finishes -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Surface Engineering</span>
+                    <h2>Plating &amp; Surface Finishes for Custom Metal Labels</h2>
+                    <p>After forming and tumbling, every metal patch enters our <a href="https://en.wikipedia.org/wiki/Electroplating" target="_blank" rel="noopener">electroplating</a> line. Surface plating defines the visual mood of your brand—from mirror-bright jewellery gold to understated matte black stealth hardware—and is sealed with a clear anti-tarnish coat.</p>
+                </div>
+                <div class="lp-grid lp-grid--3">
+                    <div class="lp-card"><div class="lp-card-icon"><i class="fas fa-crown"></i></div><h3>Polished gold &amp; light gold</h3><p>High-lustre 18K or champagne light-gold plating buffed to a mirror finish. The signature choice for luxury handbags, boutique leather goods, and resort wear.</p></div>
+                    <div class="lp-card"><div class="lp-card-icon"><i class="fas fa-gem"></i></div><h3>Brushed satin nickel &amp; silver</h3><p>Fine directional hairlines mute harsh reflections and hide fingerprints. Ideal for minimalist technical outerwear, luggage, and contemporary streetwear.</p></div>
+                    <div class="lp-card"><div class="lp-card-icon"><i class="fas fa-moon"></i></div><h3>Gunmetal &amp; black nickel</h3><p>Deep smoky charcoal metallic lustre that pairs effortlessly with black denim, ballistic nylon, and dark leather without looking flat or painted.</p></div>
+                    <div class="lp-card"><div class="lp-card-icon"><i class="fas fa-history"></i></div><h3>Antique brass &amp; antique bronze</h3><p>Darkened recessed valleys with hand-relieved warm highlights on the raised artwork. Delivers instant heritage character and high legibility without colour fill.</p></div>
+                    <div class="lp-card"><div class="lp-card-icon"><i class="fas fa-adjust"></i></div><h3>Matte black &amp; matte dye</h3><p>Non-reflective matte black electroplating or electrophoretic e-coating for tonal, low-visibility branding on caps, tactical packs, and modern coats.</p></div>
+                    <div class="lp-card"><div class="lp-card-icon"><i class="fas fa-layer-group"></i></div><h3>Dual-tone &amp; sandblasted</h3><p>Combine a frosted sandblasted recessed background with mirror-polished raised lettering—or mask zones for two-tone gold and silver plating on one badge.</p></div>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Request a Plating Finish Sample <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Terminology Glossary -->
+        <section class="lp-section lp-section--alt">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Buyer's Vocabulary</span>
+                    <h2>Metal Tags, Zinc Alloy Badges &amp; Hardware Terms Explained</h2>
+                    <p>Apparel factories, handbag makers, and promotional buyers use overlapping names for custom metal patches. Use this glossary to write an unambiguous tech pack and avoid quoting mismatches.</p>
+                </div>
+                <dl class="lp-glossary">
+                    <div class="lp-glossary-item"><dt>Metal tags / metal garment labels</dt><dd>Small, slim metal plates (typically 15 mm to 45 mm wide and 1.2 mm to 1.8 mm thick) with two or four perimeter holes stitched directly onto denim pockets, knit hems, or swimwear straps.</dd></div>
+                    <div class="lp-glossary-item"><dt>Zinc alloy badges (Zamak)</dt><dd>Die-cast emblems poured from a zinc-aluminum-magnesium-copper alloy. Zamak fills fine 3D mould cavities cleanly, accepts every standard plating bath, and keeps unit weights balanced.</dd></div>
+                    <div class="lp-glossary-item"><dt>Prong-back labels (fold-over tabs)</dt><dd>Metal plates cast with two or four flat metal legs on the reverse. The prongs pierce the fabric or leather, pass through a slotted metal backing washer, and fold flat to lock permanently.</dd></div>
+                    <div class="lp-glossary-item"><dt>Chicago screw / rivet studs</dt><dd>Threaded female posts soldered or cast onto the back of a metal patch, secured from inside the bag or belt with a flat-head screw. Preferred for thick leather goods and removable hardware.</dd></div>
+                    <div class="lp-glossary-item"><dt>Cloisonné / hard enamel</dt><dd>Enamel colour filled flush to the top of the metal walls and mechanically polished flat. Produces a smooth, jewellery-grade face that resists snagging and surface abrasion.</dd></div>
+                    <div class="lp-glossary-item"><dt>Soft enamel</dt><dd>Enamel filled slightly below the raised metal ridges, leaving a crisp tactile texture you can feel with a fingertip. Often paired with a clear protective epoxy coat when gloss is desired.</dd></div>
+                    <div class="lp-glossary-item"><dt>Antique relieving (hand brushing)</dt><dd>A finishing step where darkened antique plating is lightly buffed off the highest raised surfaces, creating strong shadow contrast around embossed logos without using paint.</dd></div>
+                    <div class="lp-glossary-item"><dt>Electrophoretic clear coat (e-coating)</dt><dd>An invisible protective polymer layer electrically bonded over the finished plating and oven-cured to shield against sweat, salt air, and detergent oxidation.</dd></div>
+                </dl>
+                <div class="info-box">
+                    <h4>Specifying hardware for curved surfaces</h4>
+                    <p>Standard metal patches are cast flat. If your badge is wider than 40 mm and will mount onto a curved cap crown or rigid bottle neck, tell us the surface radius at the proof stage so we can pre-curve the stamping die or mould to sit flush without corner lift.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Sizes & Application Guide -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Sizing &amp; Proportions</span>
+                    <h2>Custom Metal Patch Sizes and Placement Guide</h2>
+                    <p>Unlike flexible fabric or rubber patches, metal hardware adds rigid weight to a garment. Choosing the right footprint and plate thickness keeps your logo prominent without pulling thin fabrics out of shape.</p>
+                </div>
+                <div class="lp-size-visual">
+                    <svg viewBox="0 0 900 165" role="img" aria-label="Custom metal patch size scale from 0.5 inch to 4 inches with typical applications">
+                        <rect x="0" y="0" width="900" height="165" fill="#ffffff"/>
+                        <line x1="50" y1="78" x2="850" y2="78" stroke="#dbeafe" stroke-width="6" stroke-linecap="round"/>
+                        <line x1="50" y1="78" x2="850" y2="78" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+                        <circle cx="50" cy="78" r="9" fill="#2563eb"/><circle cx="250" cy="78" r="9" fill="#2563eb"/><circle cx="450" cy="78" r="9" fill="#2563eb"/><circle cx="650" cy="78" r="9" fill="#2563eb"/><circle cx="850" cy="78" r="9" fill="#2563eb"/>
+                        <text x="50" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">0.5" (13mm)</text>
+                        <text x="250" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">1.2" (30mm)</text>
+                        <text x="450" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">2.0" (50mm)</text>
+                        <text x="650" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">3.0" (76mm)</text>
+                        <text x="850" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">4.0" (100mm)</text>
+                        <text x="50" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#6b7280">Micro hem tag</text>
+                        <text x="250" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#6b7280">Pocket / wallet</text>
+                        <text x="450" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#6b7280">Handbag / cap</text>
+                        <text x="650" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#6b7280">Luggage / sleeve</text>
+                        <text x="850" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#6b7280">Display / plaque</text>
+                        <text x="450" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#9ca3af">Measured on the longest dimension. Standard thickness 1.2 mm to 3.0 mm depending on alloy and relief.</text>
+                    </svg>
+                    <p class="lp-size-figcaption">Recommended size bands for custom metal patches, balanced for visual impact and garment drape.</p>
+                </div>
+                <div class="size-cards lp-size-cards">
+                    <div class="size-card"><div class="size-icon"><i class="fas fa-tag"></i></div><h4>Hem &amp; pocket tags</h4><p class="size-range">0.5" – 1.25"</p><p style="color:var(--text-light);font-size:.9rem;margin:0;">Slim 1.2–1.5 mm plates with two end holes for denim, knitwear, and swimwear.</p></div>
+                    <div class="size-card"><div class="size-icon"><i class="fas fa-shopping-bag"></i></div><h4>Handbag &amp; wallet plates</h4><p class="size-range">1.25" – 2.25"</p><p style="color:var(--text-light);font-size:.9rem;margin:0;">2.0–2.5 mm zinc alloy or brass with prong-back washer or Chicago screws.</p></div>
+                    <div class="size-card"><div class="size-icon"><i class="fas fa-hat-cowboy"></i></div><h4>Headwear &amp; sleeve crests</h4><p class="size-range">1.5" – 2.5"</p><p style="color:var(--text-light);font-size:.9rem;margin:0;">Lightweight aluminum or hollow-back cast zinc to keep cap fronts balanced.</p></div>
+                    <div class="size-card"><div class="size-icon"><i class="fas fa-suitcase"></i></div><h4>Luggage &amp; case plaques</h4><p class="size-range">2.5" – 4.0"</p><p style="color:var(--text-light);font-size:.9rem;margin:0;">Heavy-gauge riveted or 3M-bonded plates built for hardshell suitcases and boxes.</p></div>
+                </div>
+                <p class="lp-lead lp-center" style="margin-top:2rem;">Need help calculating aspect ratios or balancing logo margins before locking your dimensions? Consult our <a href="../../blog/patch-size-guide-dimensions.html">patch size and dimensions guide</a> for measurement formulas.</p>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Get a Size &amp; Weight Recommendation <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Attachment & Backing Options -->
+        <section class="lp-section lp-section--alt">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Hardware &amp; Fasteners</span>
+                    <h2>Attachment &amp; Backing Options for Metal Patches</h2>
+                    <p>Metal patches cannot be ironed onto fabric with standard heat-seal film alone. Instead, mechanical hardware and industrial adhesives lock the badge cleanly to apparel, leather, or rigid cases. Choose your backing before tooling because prongs, holes, and screw bosses are engineered directly into the mould.</p>
+                </div>
+                <p class="lp-table-hint"><i class="fas fa-arrow-right"></i> Swipe sideways to see all columns</p>
+                <div class="lp-table-wrap">
+                    <table class="lp-table">
+                        <thead><tr><th>Attachment type</th><th>How it fastens</th><th>Best suited to</th><th>Engineering note</th></tr></thead>
+                        <tbody>
+                            <tr><td>Sew-on perimeter / end holes</td><td>Hand-stitched or bar-tacked through 2 to 4 drilled or cast holes</td><td>Denim, knitwear, outerwear cuffs, woven straps</td><td>Keep hole diameter 1.2–1.8 mm with smooth chamfered edges so thread does not abrade</td></tr>
+                            <tr><td>Fold-over prongs + backplate</td><td>Two or four bendable legs pierce substrate, pass through a slotted metal washer, and fold flat</td><td>Handbags, wallets, structured caps, leather belts</td><td>Fast assembly on bag lines; specify substrate thickness so prong length (5–10 mm) matches</td></tr>
+                            <tr><td>Chicago screw / rivet studs</td><td>Threaded back posts tightened from inside with matching flat-head screws</td><td>Thick full-grain leather, luxury luggage, modular gear</td><td>Zero wobble and removable for leather restoration; requires lining access during assembly</td></tr>
+                            <tr><td>Concealed magnetic backing</td><td>Neodymium magnet bar paired with a separate interior steel or magnet plate</td><td>Executive blazers, hospitality uniforms, trade-show jackets</td><td>Zero puncture marks on fine wool or silk; remove before dry cleaning or washing</td></tr>
+                            <tr><td>Industrial 3M adhesive</td><td>High-bond 3M VHB or 468MP acrylic transfer tape die-cut to the plate outline</td><td>Hardshell luggage, gift boxes, spirits bottles, electronics</td><td>Instant peel-and-stick on clean rigid surfaces; not recommended for flexible washable fabrics</td></tr>
+                            <tr><td>Butterfly clutch / pin back</td><td>Soldered spur pin with metal butterfly clutch or locking bar pin</td><td>Corporate lapels, ceremonial uniforms, collector badges</td><td>Removable and reusable; add dual pins on badges wider than 30 mm to prevent spinning</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Match Hardware to Your Substrate <i class="fas fa-arrow-right"></i></a>
+                    <span class="lp-cta-note">Tell us your fabric or leather thickness and we will specify the exact leg length or hole size.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. Installation & Care -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Assembly &amp; Longevity</span>
+                    <h2>Mounting, Laundering and Caring for Metal Patches</h2>
+                    <p>Proper installation prevents thread wear, leather tearing, and premature surface scratches. Share these workshop guidelines with your cut-and-sew partner or assembly team.</p>
+                </div>
+                <div class="lp-params">
+                    <div class="lp-param"><span class="lp-param-value">1.2–3.0 mm</span><span class="lp-param-label">Standard plate thickness</span></div>
+                    <div class="lp-param"><span class="lp-param-value">0.3 mm</span><span class="lp-param-label">Min embossed stroke</span></div>
+                    <div class="lp-param"><span class="lp-param-value">Clear Coat</span><span class="lp-param-label">Anti-tarnish e-seal</span></div>
+                </div>
+                <div class="lp-grid lp-grid--2">
+                    <div class="lp-card">
+                        <h3><i class="fas fa-tools" style="color:var(--primary-color);margin-right:.5rem;"></i> Installing prong &amp; screw hardware</h3>
+                        <p>Punch clean slits rather than forcing blunt prongs through leather or canvas. Always seat the supplied metal backing washer between the lining and the folded prongs so tension distributes evenly across the fabric instead of tearing the slits.</p>
+                    </div>
+                    <div class="lp-card">
+                        <h3><i class="fas fa-cut" style="color:var(--primary-color);margin-right:.5rem;"></i> Stitching sew-on metal tags</h3>
+                        <p>Use heavy-duty bonded polyester or nylon thread matched to the garment or plating tone. Avoid over-tightening bar-tack tension against thin knitwear, and back lightweight fabrics with a small piece of woven fusible interfacing on the inside.</p>
+                    </div>
+                    <div class="lp-card">
+                        <h3><i class="fas fa-tint" style="color:var(--accent-color);margin-right:.5rem;"></i> Garment laundering &amp; care</h3>
+                        <p>Turn garments inside out and wash on a cold gentle cycle—ideally inside a mesh laundry bag—so metal faces do not knock against zippers or drum walls. Avoid bleach, harsh optical brighteners, and high-heat tumble drying.</p>
+                    </div>
+                    <div class="lp-card">
+                        <h3><i class="fas fa-box-open" style="color:var(--secondary-color);margin-right:.5rem;"></i> Scratch-free transit &amp; storage</h3>
+                        <p>We pack mirror-plated custom metal patches individually in protective poly sleeves or compartmentalised foam trays. Keep pieces separated until final garment assembly to prevent plate-on-plate transit scuffs.</p>
+                    </div>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Ask About Assembly Specs <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 12. Technical Specification Table -->
+        <section class="lp-section lp-section--alt">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Engineering Sheet</span>
+                    <h2>Custom Metal Patch Technical Specifications</h2>
+                    <p>Standard foundry tolerances and production capabilities across our zinc alloy, brass, stainless steel, and aluminum lines. Custom thicknesses and bespoke curvatures are quoted on request.</p>
+                </div>
+                <p class="lp-table-hint"><i class="fas fa-arrow-right"></i> Swipe sideways to see all columns</p>
+                <div class="lp-table-wrap">
+                    <table class="lp-table">
+                        <thead><tr><th>Parameter</th><th>Standard capability</th><th>Production notes</th></tr></thead>
+                        <tbody>
+                            <tr><td>Base alloys</td><td>Zinc alloy (Zamak 3/5), brass, stainless steel (304), aluminum</td><td>Selected by relief depth, target weight, and wash exposure</td></tr>
+                            <tr><td>Forming processes</td><td>Die-struck, 3D die-cast, laser-engraved, photo-etched</td><td>Custom CNC steel moulds or stamping dies held for repeat runs</td></tr>
+                            <tr><td>Plating finishes</td><td>Gold, light gold, nickel, brushed satin, gunmetal, matte black, antique brass/bronze</td><td>Electroplated with optional clear e-coating anti-tarnish seal</td></tr>
+                            <tr><td>Colour fill</td><td>Soft enamel, imitation hard enamel, UV colour print, epoxy dome</td><td>Pantone Solid Coated (PMS) matching for recessed cavities</td></tr>
+                            <tr><td>Plate thickness</td><td>1.2 mm to 3.0 mm (up to 4.5 mm for 3D cast crests)</td><td>Balanced against plate area so garments drape cleanly</td></tr>
+                            <tr><td>Size range</td><td>0.5 inch (13 mm) to 4.0 inches (100 mm)</td><td>Custom die-cut silhouettes, internal cut-outs, and pre-curved profiles</td></tr>
+                            <tr><td>Backings &amp; fasteners</td><td>Sew-on holes, bendable prongs + washer, Chicago screws, magnetic, 3M adhesive, pin</td><td>Hardware geometry is engineered directly into the digital proof</td></tr>
+                            <tr><td>Min detail tolerance</td><td>0.3 mm raised/recessed stroke; 0.4 mm enamel fill channel</td><td>Finer details can be laser-engraved onto flat steel or brass blanks</td></tr>
+                            <tr><td>Compliance options</td><td>Nickel-free plating, low-lead alloys (REACH / RoHS / CPSIA ready)</td><td>Specify compliance requirements at quote stage before tooling</td></tr>
+                            <tr><td>Digital proof</td><td>Free 2D/3D production proof within 12 hours</td><td>Includes dimensions, finish callouts, and back hardware drawing</td></tr>
+                            <tr><td>Minimum order</td><td>No minimum order quantity</td><td>Supports capsule sampling runs and high-volume wholesale programs</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Send Your Technical Spec <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 13. Artwork Requirements Checklist -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Design Readiness</span>
+                    <h2>Artwork Requirements for Custom Metal Patches</h2>
+                    <p>Metal tooling translates digital vectors into physical steel cavities. Preparing your file against these tolerances ensures crisp embossing, clean enamel fills, and zero surprises on the first off-tool sample.</p>
+                </div>
+                <div class="lp-checklist">
+                    <div class="lp-check"><i class="fas fa-check-circle"></i><div><strong>Minimum stroke width of 0.3 mm</strong><span>Raised metal lines thinner than 0.3 mm risk incomplete alloy flow during casting or rounding during buffing.</span></div></div>
+                    <div class="lp-check"><i class="fas fa-check-circle"></i><div><strong>Recessed depth of 0.3–0.6 mm</strong><span>Standard debossed logos sit 0.3–0.5 mm deep; enamel-filled zones need at least 0.4 mm channel width so pigment settles evenly.</span></div></div>
+                    <div class="lp-check"><i class="fas fa-check-circle"></i><div><strong>Vector artwork preferred (AI, EPS, PDF, SVG)</strong><span>Clean vector paths convert directly into CNC mould code. High-resolution PNG/JPG files are also accepted and redrawn free of charge.</span></div></div>
+                    <div class="lp-check"><i class="fas fa-check-circle"></i><div><strong>Convert all fonts to outlines</strong><span>Outline typography prevents font substitution and lets our engineers verify serif thickness at actual millimetre scale.</span></div></div>
+                    <div class="lp-check"><i class="fas fa-check-circle"></i><div><strong>Specify Pantone Solid Coated codes</strong><span>For enamel-filled badges, list PMS C codes alongside your chosen metal plating tone so contrast is checked on the proof.</span></div></div>
+                    <div class="lp-check"><i class="fas fa-check-circle"></i><div><strong>Mark sew-hole or prong positions</strong><span>Leave at least 1.5 mm of solid metal margin around perimeter sew holes so the edge never cracks under needle stress.</span></div></div>
+                    <div class="lp-check"><i class="fas fa-check-circle"></i><div><strong>Flat vs curved mounting surface</strong><span>If the plate mounts to a curved cap crown or cylindrical container, note the curve radius so we can pre-form the plate.</span></div></div>
+                    <div class="lp-check"><i class="fas fa-check-circle"></i><div><strong>No photographic gradients in die relief</strong><span>Standard embossing and enamel use discrete metal and colour zones. Photographic imagery requires UV printing with a protective dome.</span></div></div>
+                </div>
+                <div class="info-box">
+                    <h4>Translating complex brand marks into metal</h4>
+                    <p>If your existing logo has thin scripts or shaded gradients, our engineering team simplifies line weights and maps raised versus recessed planes during the free 12-hour proof. You can also review our guide on <a href="../../blog/converting-logos-to-patches.html">converting logos to patches</a> to see how vector artwork adapts across different badge materials.</p>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Upload Your Logo for Free Proof <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 14. Material Safety & Compliance -->
+        <section class="lp-section lp-section--alt">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Material &amp; Compliance</span>
+                    <h2>Nickel-Free, Lead-Free &amp; Regulatory Compliance</h2>
+                    <p>European luxury brands, children's apparel labels, and corporate procurement teams require strict heavy-metal and skin-contact controls. Here is how we manage material compliance transparently from the quote stage.</p>
+                </div>
+                <div class="lp-compliance">
+                    <div class="why-us-card">
+                        <div class="why-us-icon"><i class="fas fa-leaf"></i></div>
+                        <h3>Nickel-free &amp; low-lead options</h3>
+                        <p>Standard plating baths can contain trace nickel underlayers. For skin-contact apparel, headwear, and EU retail programs, we specify nickel-free palladium or copper-tin underplating and low-lead brass or Zamak ingots on request.</p>
+                    </div>
+                    <div class="why-us-card">
+                        <div class="why-us-icon"><i class="fas fa-file-alt"></i></div>
+                        <h3>REACH &amp; RoHS alignment</h3>
+                        <p>When your brand requires material declarations aligned with <a href="https://echa.europa.eu/regulations/reach/understanding-reach" target="_blank" rel="noopener">EU REACH</a> nickel-release limits, RoHS, or US CPSIA lead thresholds, notify us at quotation. We confirm compliant alloy lots and can arrange third-party lab testing on your production batch.</p>
+                    </div>
+                    <div class="why-us-card">
+                        <div class="why-us-icon"><i class="fas fa-vial"></i></div>
+                        <h3>Pre-production golden samples</h3>
+                        <p>Before running a full wholesale order, we can produce a physical pre-production sample from the finished steel mould so your QA team can verify plating tone, weight, corrosion resistance, and fastener strength firsthand.</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <h4>Honest compliance documentation</h4>
+                    <p>Compliance depends on the specific alloy ingot and plating bath used for your batch—not a blanket marketing badge. Flagging nickel-free or lead-free requirements before tooling ensures the right raw materials are scheduled from day one.</p>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Request Compliance Specifications <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 15. Ordering Process -->
+        <section class="lp-section lp-process">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">From Artwork to Hardware</span>
+                    <h2>How to Order Custom Metal Patches</h2>
+                    <p>Four straightforward stages from logo submission to tracked worldwide delivery—with direct factory engineers reviewing your tooling plan before you pay a cent.</p>
+                </div>
+                <div class="process-steps">
+                    <div class="process-step">
+                        <span class="step-number">1</span>
+                        <div class="step-icon"><i class="fas fa-paper-plane"></i></div>
+                        <h3>Submit artwork &amp; spec</h3>
+                        <p>Share your logo, target dimensions, preferred alloy and plating finish, backing hardware, and quantity. Rough sketches or reference photos are welcome.</p>
+                    </div>
+                    <i class="fas fa-chevron-right process-arrow"></i>
+                    <div class="process-step">
+                        <span class="step-number">2</span>
+                        <div class="step-icon"><i class="fas fa-drafting-compass"></i></div>
+                        <h3>Approve 12H digital proof</h3>
+                        <p>Receive a detailed blueprint showing raised/recessed levels, thickness, plating tone, Pantone enamel callouts, and back fastener placement with unlimited revisions.</p>
+                    </div>
+                    <i class="fas fa-chevron-right process-arrow"></i>
+                    <div class="process-step">
+                        <span class="step-number">3</span>
+                        <div class="step-icon"><i class="fas fa-industry"></i></div>
+                        <h3>Tooling, casting &amp; plating</h3>
+                        <p>We cut the steel mould or stamping die, form and polish the metal blanks, apply electroplating and enamel fill, and inspect every piece under studio lighting.</p>
+                    </div>
+                    <i class="fas fa-chevron-right process-arrow"></i>
+                    <div class="process-step">
+                        <span class="step-number">4</span>
+                        <div class="step-icon"><i class="fas fa-shipping-fast"></i></div>
+                        <h3>Protective packing &amp; dispatch</h3>
+                        <p>Badges are packed in individual poly sleeves or foam trays to prevent transit scratches and dispatched worldwide via DHL or FedEx with live tracking.</p>
+                    </div>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Start Step One <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 16. Lead Time Timeline -->
+        <section class="lp-section lp-section--alt">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Production Schedule</span>
+                    <h2>Metal Patch Turnaround &amp; Foundry Lead Time</h2>
+                    <p>Metal hardware involves CNC steel tooling, multi-stage polishing, and electroplating baths—so honest scheduling beats unrealistic rush promises. Here is how each phase progresses.</p>
+                </div>
+                <div class="lp-timeline">
+                    <div class="lp-tl"><div class="lp-tl-time">Within 12 hours</div><h3>Engineering proof</h3><p>Vector conversion, relief depth mapping, plating callouts, and hardware placement sent for your approval with unlimited edits.</p></div>
+                    <div class="lp-tl"><div class="lp-tl-time">After approval</div><h3>Mould &amp; die cutting</h3><p>CNC engraving of hardened steel moulds or stamping dies. 3D sculpted reliefs take slightly longer than flat 2D plates; moulds are archived for future reorders.</p></div>
+                    <div class="lp-tl"><div class="lp-tl-time">Production</div><h3>Cast, plate &amp; QC</h3><p>Casting or stamping, tumbling, hand-polishing, electroplating, optional enamel curing, anti-tarnish sealing, and 100% visual surface inspection.</p></div>
+                    <div class="lp-tl"><div class="lp-tl-time">Dispatch</div><h3>Express courier</h3><p>Scratch-protected export cartons shipped via DHL or FedEx door-to-door with full tracking and commercial documentation.</p></div>
+                </div>
+                <p class="lp-lead lp-center" style="margin-top:2rem;">Because complex 3D reliefs, dual-tone plating, and pre-production golden samples each affect the schedule, we confirm a concrete delivery window with your exact quote rather than guessing a flat number.</p>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Confirm Your Delivery Window <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 17. Wholesale Cost Drivers -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Factory Direct Economics</span>
+                    <h2>Wholesale Pricing &amp; Cost Drivers for Custom Metal Patches</h2>
+                    <p>Working directly with our foundry removes trading-company markups and gives you transparent control over the two components of every order: one-off steel tooling and per-piece production cost.</p>
+                </div>
+                <div class="lp-grid lp-grid--2">
+                    <div class="lp-card">
+                        <h3>What drives unit cost</h3>
+                        <ul>
+                            <li>Base alloy: stainless steel and solid brass cost more per gram than zinc alloy or aluminum</li>
+                            <li>Plate area &amp; thickness: heavier gauge plates consume more raw alloy and plating surface area</li>
+                            <li>Forming complexity: 3D sculpted moulds and internal cut-outs require longer CNC tooling</li>
+                            <li>Finish &amp; enamel: dual-tone plating, hand-relieved antiques, and hard enamel add manual labour</li>
+                            <li>Back hardware: Chicago screws and neodymium magnets add secondary component assembly</li>
+                            <li>Order volume: amortising the one-off steel mould across larger batches drops unit cost rapidly</li>
+                        </ul>
+                    </div>
+                    <div class="lp-card">
+                        <h3>How wholesale tiers behave</h3>
+                        <p>Every order is quoted individually from your artwork and spec sheet, but volume consistently shapes the economics across four tiers:</p>
+                        <ul>
+                            <li>1–49 pieces: prototype and capsule runs where the steel mould fee makes up most of the total</li>
+                            <li>50–299 pieces: boutique brand launches with balanced tooling amortisation</li>
+                            <li>300–999 pieces: standard wholesale tier with strong per-piece savings</li>
+                            <li>1,000+ pieces: factory-floor bulk pricing, archived moulds, and priority plating slots</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="lp-table-hint"><i class="fas fa-arrow-right"></i> Swipe sideways to see all columns</p>
+                <div class="lp-table-wrap" style="margin-top:1.75rem;">
+                    <table class="lp-table">
+                        <thead><tr><th>Cost factor</th><th>Small / capsule run</th><th>Wholesale / bulk run</th></tr></thead>
+                        <tbody>
+                            <tr><td>Steel mould amortisation</td><td>Higher share per piece on first run</td><td>Minimal share per piece; free reuse on repeat orders</td></tr>
+                            <tr><td>Best suited to</td><td>Luxury sample validation, limited drops, awards</td><td>Seasonal apparel lines, handbag programs, corporate fleets</td></tr>
+                            <tr><td>Repeat orders</td><td>Zero new mould fee when design is unchanged</td><td>Zero new mould fee plus locked wholesale tier</td></tr>
+                            <tr><td>Minimum order</td><td>None</td><td>None</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="info-box">
+                    <h4>Why we quote by specification rather than a generic "from $0.XX" banner</h4>
+                    <p>A 15 mm laser-etched aluminum hem tag and a 65 mm 3D die-cast brass handbag crest with Chicago screws are completely different engineered parts. Use the spec builder above to see how each choice affects relative cost, then request an exact factory quote in 12 hours.</p>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Get an Exact Factory Quote <i class="fas fa-arrow-right"></i></a>
+                    <span class="lp-cta-note">Moulds are archived for your future reorders—never pay tooling twice for the same design.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 18. Use Cases Matrix -->
+        <section class="lp-section lp-section--alt">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Industry Applications</span>
+                    <h2>Custom Metal Patches Across Luxury &amp; Commercial Sectors</h2>
+                    <p>Each product category demands a different balance of alloy weight, plating tone, and back fastener. Here is how brands typically configure our custom metal patches across six core markets.</p>
+                </div>
+                <div class="lp-grid lp-grid--3">
+                    <div class="lp-card lp-usecase">
+                        <img src="../../imgs/blog/luxury-metal-patches-premium-branding-embossed-logo-craftsma-ecd02206.jpg" alt="Luxury custom metal patches mounted on designer handbags and leather luggage" loading="lazy">
+                        <div class="lp-usecase-body"><h3>Luxury handbags &amp; luggage</h3><p>2.0–2.5 mm zinc alloy or solid brass in polished light gold or brushed nickel, anchored with fold-over prongs and backing washers or threaded Chicago screws.</p><a class="lp-usecase-link" href="../../index.html#quote" data-seo="cta">Spec handbag hardware →</a></div>
+                    </div>
+                    <div class="lp-card lp-usecase">
+                        <img src="../../imgs/blog/minimalist-apparel-brand-labels.jpg" alt="Minimalist sew-on metal tags for denim jeans and luxury outerwear" loading="lazy">
+                        <div class="lp-usecase-body"><h3>Denim, knitwear &amp; outerwear</h3><p>Slim 1.2–1.5 mm stainless steel or antique-brass sew-on plates with smooth chamfered end holes, built for coin pockets, back yokes, and sleeve cuffs.</p><a class="lp-usecase-link" href="../../index.html#quote" data-seo="cta">Spec apparel metal tags →</a></div>
+                    </div>
+                    <div class="lp-card lp-usecase">
+                        <img src="../../imgs/blog/fashion-brand-patches-trends-hero.jpg" alt="Fashion brand metal badges styled on contemporary headwear and streetwear" loading="lazy">
+                        <div class="lp-usecase-body"><h3>Headwear &amp; structured caps</h3><p>Lightweight aluminum or hollow-back die-cast badges in matte black or gunmetal, pre-curved to sit flush across structured cap crowns without sagging.</p><a class="lp-usecase-link" href="../../index.html#quote" data-seo="cta">Spec headwear metal badges →</a></div>
+                    </div>
+                    <div class="lp-card lp-usecase">
+                        <img src="../../imgs/blog/corporate-logo-patches-branding-hero.jpg" alt="Corporate uniform metal crests and executive logo badges" loading="lazy">
+                        <div class="lp-usecase-body"><h3>Corporate uniforms &amp; security</h3><p>Die-struck brass crests with Pantone-matched hard enamel and concealed magnetic or dual-pin backings for sharp presentation without fabric damage.</p><a class="lp-usecase-link" href="../../index.html#quote" data-seo="cta">Spec corporate crests →</a></div>
+                    </div>
+                    <div class="lp-card lp-usecase">
+                        <img src="../../imgs/blog/close-up-metal-patch-embossed-details-metallic-finish-luxury-d75e0037.jpg" alt="Embossed luxury metal plaques for hospitality amenities and premium packaging" loading="lazy">
+                        <div class="lp-usecase-body"><h3>Hospitality &amp; rigid packaging</h3><p>Embossed metal plaques backed with industrial 3M adhesive for hotel key folios, collector spirits bottles, watch boxes, and VIP gift tins.</p><a class="lp-usecase-link" href="../../index.html#quote" data-seo="cta">Spec packaging plaques →</a></div>
+                    </div>
+                    <div class="lp-card lp-usecase">
+                        <img src="../../imgs/blog/metal-patch-manufacturing-process-factory-traditional-crafts-ebc63013.jpg" alt="Bespoke metal patch craftsmanship for collector drops and fashion accessories" loading="lazy">
+                        <div class="lp-usecase-body"><h3>Bespoke accessories &amp; drops</h3><p>Limited-edition laser-serialised badges, dual-tone metallic emblems, and collector hardware for footwear, belts, and collaborative capsule releases.</p><a class="lp-usecase-link" href="../../index.html#quote" data-seo="cta">Spec bespoke accessories →</a></div>
+                    </div>
+                </div>
+                <p class="lp-lead lp-center" style="margin-top:2rem;">Tracking how hardware accents are evolving across upcoming apparel collections? See our seasonal overview of <a href="../../blog/fashion-brand-patches-trends.html">fashion brand patch trends</a>.</p>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Describe Your Application <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 19. Metal vs Leather vs PVC Comparison -->
+        <section class="lp-section">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">Material Comparison</span>
+                    <h2>Metal vs Leather vs PVC Patches: Choosing the Right Medium</h2>
+                    <p>Metal patches excel at luxury positioning and permanent hardware feel, but they are rigid and heavier than leather or rubber. Compare all three materials side by side before locking your collection spec.</p>
+                </div>
+                <p class="lp-table-hint"><i class="fas fa-arrow-right"></i> Swipe sideways to see all columns</p>
+                <div class="lp-table-wrap">
+                    <table class="lp-table">
+                        <thead><tr><th>Decision factor</th><th>Custom metal patches</th><th>Custom leather patches</th><th>Custom PVC patches</th></tr></thead>
+                        <tbody>
+                            <tr><td>Visual positioning</td><td>Luxury hardware, metallic sheen, heirloom weight</td><td>Heritage, artisanal, warm organic grain</td><td>Modern, athletic, technical, high-contrast</td></tr>
+                            <tr><td>Flexibility</td><td>Rigid (can be pre-curved in tooling)</td><td>Semi-flexible, conforms to curved panels</td><td>Fully flexible soft rubber (60–80A Shore)</td></tr>
+                            <tr><td>Fine detail</td><td>Razor-sharp down to 0.3 mm strokes</td><td>Best with bold debossed or laser-etched marks</td><td>Crisp moulded lines down to 0.5 mm</td></tr>
+                            <tr><td>Colour options</td><td>8+ electroplated finishes + Pantone enamel</td><td>Natural hide tones, dyed leather, foil stamp</td><td>Up to 12 solid Pantone rubber cavities</td></tr>
+                            <tr><td>Water &amp; abrasion</td><td>Scratch-resistant plated surface with clear seal</td><td>Genuine leather patinates; avoid soaking</td><td>100% waterproof, mud-proof, wipes clean</td></tr>
+                            <tr><td>Attachment methods</td><td>Sew holes, prongs + washer, screws, magnet, 3M</td><td>Sew-on perimeter, heat-seal, 3M adhesive</td><td>Sew-on groove, iron-on, hook and loop, 3M</td></tr>
+                            <tr><td>Best applications</td><td>Handbags, luxury outerwear, denim tags, plaques</td><td>Beanies, heritage denim, workwear, caps</td><td>Tactical gear, outdoor packs, rain shells</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="lp-lead lp-center" style="margin-top:2rem;">Because we manufacture metal, leather, PVC, woven, and embroidered patches under one roof, we can also pair a metal emblem mounted onto a stitched leather base for mixed-media luxury badges.</p>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Ask Which Material Fits Best <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 20. FAQ -->
+        <section class="lp-section lp-section--alt">
+            <div class="lp-wrap">
+                <div class="section-header">
+                    <span class="lp-eyebrow">FAQ</span>
+                    <h2>Custom Metal Patches: Frequently Asked Questions</h2>
+                    <p>Clear answers on base alloys, forming methods, plating finishes, mounting hardware, compliance, and wholesale ordering.</p>
+                </div>
+                <div class="lp-faq">
+                    <div class="lp-faq-group">
+                        <h3>Materials &amp; Durability</h3>
+                        <details open>
+                            <summary>What alloys are used to make custom metal patches?</summary>
+                            <p>Most custom metal patches are produced in zinc alloy (Zamak), solid brass, stainless steel, or anodized aluminum. Zinc alloy is the default for 3D sculpted relief, complex cut-outs, and handbag hardware because it casts cleanly into fine mould cavities. Brass is preferred for sharp die-struck crests and heirloom weight, stainless steel is chosen for corrosion-proof brushed tags, and aluminum works when low garment weight is critical.</p>
+                        </details>
+                        <details>
+                            <summary>Will custom metal patches rust, tarnish, or stain garments in the wash?</summary>
+                            <p>Base alloys are electroplated and sealed with a clear protective lacquer so they resist moisture, sweat, and everyday oxidation. For garments that go through frequent domestic washing, stainless steel or nickel-free plated zinc alloy with a protective clear coat holds up best. Hand washing or cold gentle cycles inside a mesh bag further protect both the plating finish and surrounding fabric.</p>
+                        </details>
+                        <details>
+                            <summary>Are nickel-free and lead-free custom metal patches available for EU and US compliance?</summary>
+                            <p>Yes. We can specify nickel-free plating and low-lead brass or zinc alloy substrates when your apparel or accessory line must meet REACH, RoHS, or CPSIA standards. State your compliance requirements at the quote stage so our foundry selects the compliant alloy and plating bath before cutting the mould.</p>
+                        </details>
+                    </div>
+                    <div class="lp-faq-group">
+                        <h3>Craft, Finishes &amp; Hardware</h3>
+                        <details>
+                            <summary>What is the difference between die-struck and die-cast metal patches?</summary>
+                            <p>Die-struck patches are stamped from solid brass, copper, or iron sheet using high-pressure steel dies, producing razor-sharp 2D recessed lines and clean flat edges. Die-cast patches inject molten zinc alloy into a custom steel mould, making it possible to sculpt multi-level 3D contours, deep undercuts, internal cut-outs, and integrated back prongs in a single piece.</p>
+                        </details>
+                        <details>
+                            <summary>Can you add Pantone enamel colours or matte black finishes to metal labels?</summary>
+                            <p>Yes. Recessed cavities in die-struck or die-cast metal patches can be hand-filled with soft enamel or polished hard enamel matched to Pantone solid coated references. For stealth or minimalist luxury branding, we also offer matte black electroplating, brushed gunmetal, antique brass, and satin nickel finishes with or without recessed colour fill.</p>
+                        </details>
+                        <details>
+                            <summary>How are metal patches attached to handbags, denim, and headwear?</summary>
+                            <p>Attachment depends on the substrate thickness. Handbags, structured leather goods, and luggage panels typically use fold-over bendable prongs with a slotted metal washer plate or threaded Chicago screw studs. Denim, knitwear, and apparel hems usually take perimeter sew-on holes or end-hole bar-tack plates. Caps and rigid display surfaces can also use 3M industrial adhesive or concealed magnetic backings.</p>
+                        </details>
+                    </div>
+                    <div class="lp-faq-group">
+                        <h3>Ordering &amp; Pricing</h3>
+                        <details>
+                            <summary>Is there a minimum order quantity, and how quickly do I receive a proof?</summary>
+                            <p>There is no minimum order quantity. You can order a small sampling batch for a luxury capsule collection or scale directly to thousands of production units. We deliver a free 2D/3D digital proof showing dimensions, alloy, plating tone, and back hardware within 12 hours, with unlimited revisions before tooling begins.</p>
+                        </details>
+                        <details>
+                            <summary>What factors determine the wholesale price of custom metal patches?</summary>
+                            <p>Unit cost is driven by base alloy, plate dimensions and thickness, manufacturing method (die-struck, 3D die-cast, or laser engraved), plating finish, enamel colour count, attachment hardware, and order quantity. Because metal badges require a custom steel mould or stamping die, spreading that one-off tooling fee across larger wholesale runs lowers the per-piece price significantly.</p>
+                        </details>
+                    </div>
+                </div>
+                <div class="lp-cta-row lp-cta" data-seo="cta">
+                    <a href="../../index.html#quote" class="btn btn-primary" data-seo="cta">Still Have a Question? Ask Our Engineers <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Related Products (outside article body) -->
+    <section class="lp-section" aria-label="Related products">
+        <div class="lp-wrap">
+            <div class="section-header"><h2 style="font-size:1.9rem;">Explore Other Custom Patch Types</h2></div>
+            <div class="lp-related">
+                <a href="../../product/Leather-Patches/index.html"><img src="../../imgs/products/leather-patches.jpg" alt="Custom leather patches" loading="lazy"><span>Leather Patches</span></a>
+                <a href="../../product/Woven-Patches/index.html"><img src="../../imgs/products/woven-patches.jpg" alt="Custom woven patches" loading="lazy"><span>Woven Patches</span></a>
+                <a href="../../product/Chenille-Patches/index.html"><img src="../../imgs/products/chenille-patches.jpg" alt="Custom chenille patches" loading="lazy"><span>Chenille Patches</span></a>
+                <a href="../../product/PVC-Silicone-Patches/index.html"><img src="../../imgs/products/pvc-patches.jpg" alt="Custom PVC patches" loading="lazy"><span>PVC &amp; Silicone Patches</span></a>
             </div>
         </div>
     </section>
 
-    <!-- Related Products -->
-    <section class="related-products">
-        <div class="container">
-            <h2>Related Products</h2>
-            <div class="products-grid">
-                <article class="product-card">
-                    <div class="product-image">
-                        <img src="../../imgs/products/embroidered-patches.jpg" alt="Embroidered Patches" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <h3>Embroidered Patches</h3>
-                        <p>Classic embroidered patches</p>
-                        <a href="../Embroidered-Patches/index.html" class="btn btn-outline">View Details</a>
-                    </div>
-                </article>
-                <article class="product-card">
-                    <div class="product-image">
-                        <img src="../../imgs/products/leather-patches.jpg" alt="Leather Patches" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <h3>Leather Patches</h3>
-                        <p>Premium genuine leather</p>
-                        <a href="../Leather-Patches/index.html" class="btn btn-outline">View Details</a>
-                    </div>
-                </article>
-                <article class="product-card">
-                    <div class="product-image">
-                        <img src="../../imgs/products/pvc-patches.jpg" alt="PVC Patches" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <h3>PVC Patches</h3>
-                        <p>Durable & waterproof</p>
-                        <a href="../PVC-Silicone-Patches/index.html" class="btn btn-outline">View Details</a>
-                    </div>
-                </article>
-                <article class="product-card">
-                    <div class="product-image">
-                        <img src="../../imgs/products/woven-patches.jpg" alt="Woven Patches" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <h3>Woven Patches</h3>
-                        <p>High detail, thinner profile</p>
-                        <a href="../Woven-Patches/index.html" class="btn btn-outline">View Details</a>
-                    </div>
-                </article>
-                
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
+    <!-- Final CTA -->
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
-                <h2>Ready to Order Your Metal Patches?</h2>
-                <p>Get a free quote with digital proof within 12 hours. No minimum order required!</p>
-                <a href="../../index.html#quote" class="btn btn-primary btn-large">Get Free Quote <i class="fas fa-arrow-right"></i></a>
+                <h2>Ready to Craft Your Custom Metal Patches?</h2>
+                <p>Send your logo, target dimensions, preferred plating finish, and backing hardware. We will reply within 12 hours with a free digital engineering proof and factory direct quote—no minimum order required.</p>
+                <a href="../../index.html#quote" class="btn btn-white btn-large" data-seo="cta">Get Free Quote <i class="fas fa-arrow-right"></i></a>
             </div>
         </div>
     </section>
@@ -513,10 +1202,14 @@
                     <h4>Products</h4>
                     <ul>
                         <li><a href="../../product/Embroidered-Patches/index.html">Embroidered Patches</a></li>
+                        <li><a href="../../product/3D-Puff-Embroidered-Patches/index.html">3D Puff Patches</a></li>
                         <li><a href="../../product/Woven-Patches/index.html">Woven Patches</a></li>
                         <li><a href="../../product/PVC-Silicone-Patches/index.html">PVC Patches</a></li>
                         <li><a href="../../product/Leather-Patches/index.html">Leather Patches</a></li>
                         <li><a href="../../product/Printed-Patches/index.html">Printed Patches</a></li>
+                        <li><a href="../../product/Chenille-Patches/index.html">Chenille Patches</a></li>
+                        <li><a href="../../product/Metal-Patches/index.html">Metal Patches</a></li>
+                        <li><a href="../../product/Sequin-Patches/index.html">Sequin Patches</a></li>
                     </ul>
                 </div>
                 <div class="footer-links">
@@ -552,29 +1245,145 @@
 
     <script src="../../js/main.js"></script>
     <script>
-        // Product Image Gallery
-        document.querySelectorAll('.thumbnail').forEach(thumb => {
-            thumb.addEventListener('click', function() {
-                const newImage = this.getAttribute('data-image');
-                document.getElementById('mainImage').src = newImage;
-                
-                document.querySelectorAll('.thumbnail').forEach(t => t.classList.remove('active'));
-                this.classList.add('active');
+    (function () {
+        var $ = function (id) { return document.getElementById(id); };
+        var alloy = $('lpAlloy'), finish = $('lpFinish'), attach = $('lpAttach'), size = $('lpSize'), qty = $('lpQty');
+        var procButtons = document.querySelectorAll('#lpProcess button');
+        var proc = 'Die-Struck';
+        var out = $('lpSpecOut'), indexEl = $('lpIndex'), advice = $('lpAdvice'), note = $('lpCopyNote');
+
+        var alloyLabel = {
+            'zinc': 'Zinc alloy (Zamak)',
+            'brass': 'Solid brass',
+            'steel': 'Stainless steel (304)',
+            'aluminum': 'Anodized aluminum'
+        };
+        var finishLabel = {
+            'antique-brass': 'Antique brass (hand-relieved)',
+            'polished-gold': 'Polished gold (mirror lustre)',
+            'brushed-nickel': 'Brushed satin nickel',
+            'matte-black': 'Matte black electroplating',
+            'gunmetal': 'Dark gunmetal / black nickel',
+            'antique-bronze': 'Antique bronze'
+        };
+        var attachLabel = {
+            'sew-holes': 'Sew-on perimeter / end holes',
+            'prongs': 'Bendable prongs + metal backplate',
+            'screw': 'Chicago screw / threaded rivet studs',
+            'magnetic': 'Concealed magnetic backing',
+            '3m': 'Industrial 3M adhesive'
+        };
+        var sizeLabel = {
+            '0.75': '0.75 inch (19 mm)',
+            '1.5': '1.5 inches (38 mm)',
+            '2.5': '2.5 inches (63 mm)',
+            '3.5': '3.5 inches (89 mm)'
+        };
+        var qtyLabel = {
+            '25': '1–49 pieces (prototype / capsule)',
+            '100': '50–299 pieces (boutique run)',
+            '500': '300–999 pieces (wholesale)',
+            '2000': '1,000+ pieces (factory bulk)'
+        };
+
+        var alloyFactor = { 'zinc': 1.00, 'brass': 1.24, 'steel': 1.18, 'aluminum': 0.92 };
+        var finishFactor = { 'antique-brass': 1.00, 'polished-gold': 1.06, 'brushed-nickel': 1.00, 'matte-black': 1.05, 'gunmetal': 1.04, 'antique-bronze': 1.02 };
+        var procFactor = { 'Die-Struck': 1.00, '3D Die-Cast': 1.18, 'Laser Engraved': 0.88, 'Soft Enamel': 1.15 };
+        var attachFactor = { 'sew-holes': 1.00, 'prongs': 1.06, 'screw': 1.18, 'magnetic': 1.28, '3m': 1.04 };
+        var sizeFactor = { '0.75': 0.82, '1.5': 1.00, '2.5': 1.38, '3.5': 1.85 };
+        var qtyFactor = { '25': 1.48, '100': 1.00, '500': 0.78, '2000': 0.62 };
+
+        function buildAdvice() {
+            var tips = [];
+            var inch = parseFloat(size.value);
+            if (proc === '3D Die-Cast' && alloy.value !== 'zinc') {
+                tips.push('3D sculpted casting is almost always poured in zinc alloy (Zamak); brass and stainless steel are better suited to die-struck or laser-engraved plates.');
+            }
+            if (alloy.value === 'steel' && proc === 'Die-Struck') {
+                tips.push('Stainless steel is hard to stamp deeply—laser engraving or chemical etching yields cleaner typography at lower tooling cost.');
+            }
+            if (attach.value === 'prongs' && inch < 1.0) {
+                tips.push('On micro tags under 1 inch, sew-on end holes keep the reverse flatter and easier to align than fold-over prongs.');
+            }
+            if (attach.value === 'screw' && alloy.value === 'aluminum') {
+                tips.push('For threaded Chicago screw studs, zinc alloy or solid brass provides stronger boss retention than thin aluminum.');
+            }
+            if (attach.value === 'magnetic') {
+                tips.push('Magnetic backings prevent fabric punctures on tailored uniforms, but should be removed before washing or dry cleaning.');
+            }
+            if (attach.value === '3m') {
+                tips.push('Industrial 3M adhesive excels on hardshell luggage, gift boxes, and bottles; choose sew-on holes or prongs for washable textiles.');
+            }
+            if (inch >= 2.5 && (alloy.value === 'brass' || alloy.value === 'zinc')) {
+                tips.push('Larger plates over 2.5 inches carry noticeable weight. Ask for a recessed hollow-back cavity if mounting onto caps or light jackets.');
+            }
+            if (qty.value === '25') {
+                tips.push('On capsule runs under 50 pieces, the one-off steel mould dominates unit cost—the same archived mould makes future reorders substantially cheaper.');
+            }
+            if (qty.value === '2000') {
+                tips.push('At 1,000+ units we archive dedicated multi-cavity moulds and schedule continuous plating batches for strict finish consistency.');
+            }
+            if (!tips.length) {
+                tips.push('Well-balanced hardware specification: clean foundry tolerances, reliable plating adhesion, and straightforward assembly.');
+            }
+            return tips.join(' ');
+        }
+
+        function render() {
+            var spec = [
+                'Product     : Custom Metal Patches',
+                'Base Alloy  : ' + alloyLabel[alloy.value],
+                'Finish      : ' + finishLabel[finish.value],
+                'Process     : ' + proc,
+                'Attachment  : ' + attachLabel[attach.value],
+                'Plate Size  : ' + sizeLabel[size.value],
+                'Quantity    : ' + qtyLabel[qty.value],
+                'Proof       : Free digital proof within 12 hours',
+                'Minimum     : None'
+            ].join('\n');
+            out.textContent = spec;
+            var factor = alloyFactor[alloy.value] * finishFactor[finish.value] * procFactor[proc] * attachFactor[attach.value] * sizeFactor[size.value] * qtyFactor[qty.value];
+            indexEl.textContent = factor.toFixed(2) + '×';
+            advice.textContent = buildAdvice();
+            note.textContent = '';
+            return spec;
+        }
+
+        [alloy, finish, attach, size, qty].forEach(function (el) { el.addEventListener('change', render); });
+        procButtons.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                procButtons.forEach(function (b) { b.classList.remove('is-active'); });
+                btn.classList.add('is-active');
+                proc = btn.getAttribute('data-value');
+                render();
             });
         });
 
-        // Product Tabs
-        document.querySelectorAll('.tab-nav-btn').forEach(btn => {
-            btn.addEventListener('click', function() {
-                const tabId = this.getAttribute('data-tab');
-                
-                document.querySelectorAll('.tab-nav-btn').forEach(b => b.classList.remove('active'));
-                document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-                
-                this.classList.add('active');
-                document.getElementById(tabId).classList.add('active');
-            });
+        $('lpCopy').addEventListener('click', function () {
+            var text = render();
+            var done = function () { note.textContent = 'Spec copied. Paste it into the Project Details field of the quote form.'; };
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
+            } else {
+                fallbackCopy(text, done);
+            }
         });
+
+        function fallbackCopy(text, done) {
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'absolute';
+            ta.style.left = '-9999px';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); done(); }
+            catch (e) { note.textContent = 'Copy was blocked by the browser. Select the spec text above and copy it manually.'; }
+            document.body.removeChild(ta);
+        }
+
+        render();
+    })();
     </script>
 </body>
 </html>
