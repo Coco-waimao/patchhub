@@ -3770,3 +3770,7 @@ html[lang="de"] .hero-cta .btn-large {
 .product-info p {
     flex: 1;
 }
+
+.product-info .btn {
+    margin-top: auto;
+}
