@@ -181,12 +181,35 @@ function initQuoteForm() {
     const form = document.getElementById('quoteForm');
     if (!form) return;
     
+    const lang = (document.documentElement.lang || 'en').toLowerCase().slice(0, 2);
+    const messages = {
+        en: {
+            sending: 'Sending...',
+            required: 'Please fill in all required fields',
+            invalidEmail: 'Please enter a valid email address',
+            success: 'Thank you! Your quote request has been sent. We will contact you within 12 hours.'
+        },
+        es: {
+            sending: 'Enviando...',
+            required: 'Por favor, completa todos los campos obligatorios.',
+            invalidEmail: 'Por favor, introduce una dirección de correo electrónico válida.',
+            success: '¡Gracias! Tu solicitud de presupuesto ha sido enviada. Te responderemos en un plazo de 12 horas.'
+        },
+        de: {
+            sending: 'Wird gesendet...',
+            required: 'Bitte füllen Sie alle Pflichtfelder aus.',
+            invalidEmail: 'Bitte geben Sie eine gültige E-Mail-Adresse ein.',
+            success: 'Vielen Dank! Ihre Angebotsanfrage wurde gesendet. Wir melden uns innerhalb von 12 Stunden bei Ihnen.'
+        }
+    };
+    const msg = messages[lang] || messages.en;
+    
     form.addEventListener('submit', function(e) {
-        // Form will be submitted to Formspree
+        // Form will be submitted to Web3Forms
         // Show loading state
         const submitBtn = form.querySelector('button[type="submit"]');
         const originalText = submitBtn.innerHTML;
-        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> ' + msg.sending;
         submitBtn.disabled = true;
         
         // Get form data for validation
@@ -196,7 +219,7 @@ function initQuoteForm() {
         // Basic validation
         if (!data.name || !data.email) {
             e.preventDefault();
-            showNotification('Please fill in all required fields', 'error');
+            showNotification(msg.required, 'error');
             submitBtn.innerHTML = originalText;
             submitBtn.disabled = false;
             return;
@@ -206,16 +229,16 @@ function initQuoteForm() {
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         if (!emailRegex.test(data.email)) {
             e.preventDefault();
-            showNotification('Please enter a valid email address', 'error');
+            showNotification(msg.invalidEmail, 'error');
             submitBtn.innerHTML = originalText;
             submitBtn.disabled = false;
             return;
         }
         
         // Show success message before form submission
-        showNotification('Thank you! Your quote request has been sent. We will contact you within 12 hours.', 'success');
+        showNotification(msg.success, 'success');
         
-        // Form will submit normally to Formspree
+        // Form will submit normally
         // Reset button after a short delay
         setTimeout(() => {
             submitBtn.innerHTML = originalText;
