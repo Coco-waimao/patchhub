@@ -403,15 +403,39 @@ const optimizedScroll = throttle(function() {
 window.addEventListener('scroll', optimizedScroll);
 
 /**
- * Analytics Tracking (placeholder)
+ * GA4 Analytics Tracking (CTAs, Quote Leads, Contact Clicks, AI Referrals)
  */
 function trackEvent(eventName, eventData) {
-    // In production, integrate with Google Analytics or similar
     if (typeof gtag !== 'undefined') {
         gtag('event', eventName, eventData);
     }
-    console.log('Event tracked:', eventName, eventData);
 }
+
+// Track AI engine referral visits (ChatGPT, Perplexity, Claude, Gemini, Copilot, etc.)
+(function trackAIReferral() {
+    const ref = document.referrer || '';
+    if (!ref) return;
+    const aiHosts = [
+        'chatgpt.com',
+        'chat.openai.com',
+        'perplexity.ai',
+        'claude.ai',
+        'gemini.google.com',
+        'copilot.microsoft.com',
+        'you.com',
+        'phind.com'
+    ];
+    try {
+        const host = new URL(ref).hostname.toLowerCase();
+        const matched = aiHosts.find(h => host === h || host.endsWith('.' + h));
+        if (matched) {
+            trackEvent('ai_referral', {
+                ai_source: matched,
+                landing_page: window.location.pathname
+            });
+        }
+    } catch (e) {}
+})();
 
 // Track CTA clicks
 document.querySelectorAll('.btn-primary').forEach(btn => {
@@ -423,12 +447,31 @@ document.querySelectorAll('.btn-primary').forEach(btn => {
     });
 });
 
-// Track form interactions
+// Track WhatsApp & email inquiry clicks
+document.querySelectorAll('a[href^="mailto:"], a[href*="wa.me"]').forEach(link => {
+    link.addEventListener('click', function() {
+        const href = this.getAttribute('href') || '';
+        trackEvent('contact_click', {
+            channel: href.startsWith('mailto:') ? 'email' : 'whatsapp',
+            page_location: window.location.pathname
+        });
+    });
+});
+
+// Track quote form focus and lead submission
 const quoteForm = document.getElementById('quoteForm');
 if (quoteForm) {
     quoteForm.addEventListener('focusin', function() {
         trackEvent('form_focus', {
-            form_name: 'quote_form'
+            form_name: 'quote_form',
+            page_location: window.location.pathname
         });
     }, { once: true });
+
+    quoteForm.addEventListener('submit', function() {
+        trackEvent('generate_lead', {
+            form_name: 'quote_form',
+            page_location: window.location.pathname
+        });
+    });
 }
