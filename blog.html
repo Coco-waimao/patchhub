@@ -945,11 +945,27 @@
                         <a href="blog/security-company-patches.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </article>
+
+                <article class="blog-card" data-category="design-tips">
+                    <div class="blog-image">
+                        <img src="imgs/blog/minimalist-patch-design-trends-hero.jpg" alt="Minimalist patch design showcase with leather, woven, and metal tags" loading="lazy">
+                        <span class="blog-category">Design Tips</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> December 29, 2026</span>
+                            <span><i class="far fa-clock"></i> 10 min</span>
+                        </div>
+                        <h3><a href="blog/minimalist-patch-design-trends.html">Minimalist Patch Design: Modern Trends</a></h3>
+                        <p>Monochrome woven crests, blind-debossed leather, tonal matte PVC, micro-text tolerances, unit pricing, and factory production tips...</p>
+                        <a href="blog/minimalist-patch-design-trends.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
             </div>
 
             <!-- Pagination -->
             <div class="pagination">
-                <span class="page-info">Showing 1-48 of 48 articles</span>
+                <span class="page-info">Showing 1-49 of 49 articles</span>
             </div>
         </div>
     </section>
@@ -1153,7 +1169,7 @@
                     if (pageInfo) {
                         const totalCount = matchingCards.length + (filter === 'all' || filter === 'product-guide' ? 1 : 0);
                         if (filter === 'all') {
-                            pageInfo.textContent = `Showing 1-46 of 46 articles`;
+                            pageInfo.textContent = `Showing 1-49 of 49 articles`;
                         } else {
                             pageInfo.textContent = `Showing ${totalCount} article${totalCount > 1 ? 's' : ''} for ${categoryLabel}`;
                         }
